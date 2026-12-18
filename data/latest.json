@@ -1,26 +1,47 @@
 {
-  "checkedAt": "2026-12-18T01:19:28Z",
-  "sourceCount": 456,
+  "checkedAt": "2026-12-18T05:31:08Z",
+  "sourceCount": 457,
   "sourceUnknownCount": 248,
-  "count": 456,
-  "knownCount": 208,
+  "count": 457,
+  "knownCount": 209,
   "unknownCount": 248,
   "firstDisclosure": "2003-01-01",
-  "lastDisclosure": "2026-12-16",
-  "sourceDate": "2026-12-16",
-  "recordsSha256": "c35ccb5fb122e1d02335876d4396b417db03c673de8b7ef778f824fbd7f81e87",
+  "lastDisclosure": "2026-12-17",
+  "sourceDate": "2026-12-17",
+  "recordsSha256": "8c68e25daf0858b4540ebe68b5b1ea2c115c7eeed59befc261c79deb7fb1bc16",
   "source": "https://cybersecuritynews.ca/breaches",
   "attribution": "CybersecurityNews.ca breach tracker",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
-  "csvSha256": "0572f7089a0a867310ca97505eefc6ba841d1ff9fb01dc03e237b01f222e86ab",
+  "csvSha256": "8d4d716456a1fa9ff4620018647250329407592b90de2cd02c61a4b0f119357a",
   "delta": {
     "initial": false,
-    "added": [],
-    "revised": [],
+    "added": [
+      "energir-customer-portal-breach"
+    ],
+    "revised": [
+      "government-alberta-personal-information-accessed-it-systems-breach"
+    ],
     "removed": []
   },
   "records": [
+    {
+      "organization_incident": "Énergir customer portal breach",
+      "disclosed": "2026-12-17",
+      "sector": "Energy and utilities",
+      "province_or_territory": "Quebec",
+      "users_affected": 100000,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Unauthorized access to customer accounts through some of Énergir's online portals, including its Customer Space, affected the personal information of approximately 100,000 residential and commercial accounts. The information includes names, mailing and service addresses, email addresses, phone numbers, account and contract numbers, natural gas consumption history, amounts invoiced and paid, and deposit and subsidy information. Énergir says passwords and sensitive banking information were not compromised. It confirmed the unauthorized access on December 3, 2026, closed the affected portals as a precaution, and began notifying customers on December 17. The Customer Space reopened on December 9 with limited features. Énergir warns that the information could be used for phishing, impersonation of the company and diversion of payments. It has not said who was responsible or how they got in.",
+      "sources": [
+        "https://energir.com/en/about/media/news/energir-provides-an-update-on-a-cyber-security-incident",
+        "https://energir.com/en/cyber-security-incident"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/energir-customer-portal-breach",
+      "record_updated": "2026-12-17",
+      "id": "energir-customer-portal-breach"
+    },
     {
       "organization_incident": "Sault Ste. Marie Police Service auction user names possibly accessed through website",
       "disclosed": "2026-12-16",
@@ -46,13 +67,14 @@
       "users_affected": null,
       "cause": "Not disclosed",
       "status": "Confirmed",
-      "summary": "Some personal information of Albertans was accessed in a breach of provincial government IT systems, Technology and Innovation Minister Nate Glubish confirmed on December 16, 2026. Two days earlier he had said there was no evidence confirming that Albertans' information was breached. The province has not said what kinds of information were involved, who was responsible or how many people are affected. It says it will notify them. The Canadian Centre for Cyber Security is assisting.",
+      "summary": "Names, addresses, birthdates, provincial health-care numbers and social insurance numbers belonging to some Albertans were stolen from provincial government systems and posted online, the province confirmed on December 17, 2026. The attackers reached several systems, including a training system that held a mix of real and invented records. About 500 GB of data was taken. The province says it has no evidence that health information beyond health-care numbers was accessed. It does not yet know how many people are affected and says it will contact them directly. The Canadian Centre for Cyber Security alerted the province on December 12. A group calling itself Azur Group claimed the theft, but the province has not named those responsible. Privacy commissioner Diane McLeod said on December 17 that her office had not received formal notice.",
       "sources": [
-        "https://ca.news.yahoo.com/personal-information-accessed-alberta-government-183800150.html",
+        "https://ca.news.yahoo.com/sin-health-care-numbers-breached-213451985.html",
+        "https://www.bnnbloomberg.ca/business/technology/2026/12/17/alberta-to-provide-details-on-cybersecurity-breach/",
         "https://www.ctvnews.ca/edmonton/article/province-confirms-cybersecurity-breach-hours-after-smith-says-alberta-at-the-forefront-of-patching/"
       ],
       "url": "https://cybersecuritynews.ca/breaches/government-alberta-personal-information-accessed-it-systems-breach",
-      "record_updated": "2026-12-16",
+      "record_updated": "2026-12-17",
       "id": "government-alberta-personal-information-accessed-it-systems-breach"
     },
     {
