@@ -1,0 +1,2217 @@
+{
+  "source": "Office of the Privacy Commissioner of Canada",
+  "reference": "A-2026-00044",
+  "released": "2026-12-18",
+  "firstReceipt": "2023-04-03",
+  "lastReceipt": "2026-11-16",
+  "lastMonthPartial": true,
+  "total": 2622,
+  "months": [
+    {
+      "month": "2023-04",
+      "total": 73,
+      "breach": {
+        "Unauthorized access": 55,
+        "Unauthorized disclosure": 13,
+        "Theft": 3,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 73,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 73,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 36,
+        "Unlikely": 21,
+        "Not applicable": 16,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 34,
+        "Unlikely": 6,
+        "Not applicable": 16,
+        "Not recorded": 17
+      },
+      "effort": {
+        "Effort 1": 36,
+        "Effort 2": 25,
+        "Effort 3": 8,
+        "Effort 4": 4,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 58,
+        "Influence 1": 13,
+        "Influence 2": 2,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-05",
+      "total": 52,
+      "breach": {
+        "Unauthorized access": 37,
+        "Unauthorized disclosure": 13,
+        "Theft": 1,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 52,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 52,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 24,
+        "Unlikely": 12,
+        "Not applicable": 16,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 24,
+        "Unlikely": 2,
+        "Not applicable": 19,
+        "Not recorded": 7
+      },
+      "effort": {
+        "Effort 1": 38,
+        "Effort 2": 8,
+        "Effort 3": 2,
+        "Effort 4": 4,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 43,
+        "Influence 1": 8,
+        "Influence 2": 1,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-06",
+      "total": 60,
+      "breach": {
+        "Unauthorized access": 49,
+        "Unauthorized disclosure": 9,
+        "Theft": 0,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 60,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 60,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 37,
+        "Unlikely": 6,
+        "Not applicable": 17,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 41,
+        "Unlikely": 1,
+        "Not applicable": 15,
+        "Not recorded": 3
+      },
+      "effort": {
+        "Effort 1": 37,
+        "Effort 2": 13,
+        "Effort 3": 7,
+        "Effort 4": 3,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 51,
+        "Influence 1": 7,
+        "Influence 2": 2,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-07",
+      "total": 61,
+      "breach": {
+        "Unauthorized access": 47,
+        "Unauthorized disclosure": 9,
+        "Theft": 3,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 61,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 61,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 34,
+        "Unlikely": 7,
+        "Not applicable": 20,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 27,
+        "Unlikely": 6,
+        "Not applicable": 22,
+        "Not recorded": 6
+      },
+      "effort": {
+        "Effort 1": 39,
+        "Effort 2": 10,
+        "Effort 3": 12,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 43,
+        "Influence 1": 17,
+        "Influence 2": 1,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-08",
+      "total": 64,
+      "breach": {
+        "Unauthorized access": 50,
+        "Unauthorized disclosure": 9,
+        "Theft": 3,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 64,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 64,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 28,
+        "Unlikely": 17,
+        "Not applicable": 19,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 27,
+        "Unlikely": 1,
+        "Not applicable": 18,
+        "Not recorded": 18
+      },
+      "effort": {
+        "Effort 1": 46,
+        "Effort 2": 13,
+        "Effort 3": 5,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 57,
+        "Influence 1": 5,
+        "Influence 2": 2,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-09",
+      "total": 37,
+      "breach": {
+        "Unauthorized access": 27,
+        "Unauthorized disclosure": 5,
+        "Theft": 1,
+        "Loss": 4,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 37,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 37,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 18,
+        "Unlikely": 11,
+        "Not applicable": 8,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 17,
+        "Unlikely": 2,
+        "Not applicable": 9,
+        "Not recorded": 9
+      },
+      "effort": {
+        "Effort 1": 23,
+        "Effort 2": 8,
+        "Effort 3": 5,
+        "Effort 4": 1,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 29,
+        "Influence 1": 5,
+        "Influence 2": 1,
+        "Influence 3": 2,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-10",
+      "total": 55,
+      "breach": {
+        "Unauthorized access": 45,
+        "Unauthorized disclosure": 6,
+        "Theft": 2,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 55,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 55,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 26,
+        "Unlikely": 14,
+        "Not applicable": 15,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 29,
+        "Unlikely": 1,
+        "Not applicable": 10,
+        "Not recorded": 15
+      },
+      "effort": {
+        "Effort 1": 43,
+        "Effort 2": 5,
+        "Effort 3": 4,
+        "Effort 4": 3,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 47,
+        "Influence 1": 4,
+        "Influence 2": 2,
+        "Influence 3": 2,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-11",
+      "total": 49,
+      "breach": {
+        "Unauthorized access": 34,
+        "Unauthorized disclosure": 12,
+        "Theft": 2,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 49,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 49,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 17,
+        "Unlikely": 13,
+        "Not applicable": 19,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 16,
+        "Unlikely": 1,
+        "Not applicable": 8,
+        "Not recorded": 24
+      },
+      "effort": {
+        "Effort 1": 40,
+        "Effort 2": 5,
+        "Effort 3": 4,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 43,
+        "Influence 1": 6,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2023-12",
+      "total": 62,
+      "breach": {
+        "Unauthorized access": 52,
+        "Unauthorized disclosure": 8,
+        "Theft": 0,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 62,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 62,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 30,
+        "Unlikely": 22,
+        "Not applicable": 10,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 30,
+        "Unlikely": 2,
+        "Not applicable": 14,
+        "Not recorded": 16
+      },
+      "effort": {
+        "Effort 1": 41,
+        "Effort 2": 17,
+        "Effort 3": 4,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 48,
+        "Influence 1": 12,
+        "Influence 2": 1,
+        "Influence 3": 1,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-01",
+      "total": 57,
+      "breach": {
+        "Unauthorized access": 40,
+        "Unauthorized disclosure": 11,
+        "Theft": 4,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 57,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 57,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 32,
+        "Unlikely": 10,
+        "Not applicable": 15,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 31,
+        "Unlikely": 3,
+        "Not applicable": 7,
+        "Not recorded": 16
+      },
+      "effort": {
+        "Effort 1": 45,
+        "Effort 2": 10,
+        "Effort 3": 2,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 49,
+        "Influence 1": 5,
+        "Influence 2": 1,
+        "Influence 3": 2,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-02",
+      "total": 61,
+      "breach": {
+        "Unauthorized access": 44,
+        "Unauthorized disclosure": 15,
+        "Theft": 2,
+        "Loss": 0,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 61,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 61,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 27,
+        "Unlikely": 23,
+        "Not applicable": 11,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 26,
+        "Unlikely": 0,
+        "Not applicable": 23,
+        "Not recorded": 12
+      },
+      "effort": {
+        "Effort 1": 38,
+        "Effort 2": 19,
+        "Effort 3": 4,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 52,
+        "Influence 1": 6,
+        "Influence 2": 0,
+        "Influence 3": 3,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-03",
+      "total": 61,
+      "breach": {
+        "Unauthorized access": 42,
+        "Unauthorized disclosure": 14,
+        "Theft": 3,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 60,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 61,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 25,
+        "Unlikely": 17,
+        "Not applicable": 19,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 25,
+        "Unlikely": 1,
+        "Not applicable": 25,
+        "Not recorded": 10
+      },
+      "effort": {
+        "Effort 1": 36,
+        "Effort 2": 19,
+        "Effort 3": 5,
+        "Effort 4": 0,
+        "Not recorded": 1
+      },
+      "influence": {
+        "Influence 0": 53,
+        "Influence 1": 6,
+        "Influence 2": 0,
+        "Influence 3": 1,
+        "Not recorded": 1
+      }
+    },
+    {
+      "month": "2024-04",
+      "total": 50,
+      "breach": {
+        "Unauthorized access": 39,
+        "Unauthorized disclosure": 9,
+        "Theft": 2,
+        "Loss": 0,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 49,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 50,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 26,
+        "Unlikely": 14,
+        "Not applicable": 10,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 21,
+        "Unlikely": 4,
+        "Not applicable": 9,
+        "Not recorded": 16
+      },
+      "effort": {
+        "Effort 1": 28,
+        "Effort 2": 21,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 41,
+        "Influence 1": 7,
+        "Influence 2": 1,
+        "Influence 3": 1,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-05",
+      "total": 73,
+      "breach": {
+        "Unauthorized access": 54,
+        "Unauthorized disclosure": 18,
+        "Theft": 0,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 72,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 73,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 42,
+        "Unlikely": 15,
+        "Not applicable": 16,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 29,
+        "Unlikely": 14,
+        "Not applicable": 19,
+        "Not recorded": 11
+      },
+      "effort": {
+        "Effort 1": 50,
+        "Effort 2": 15,
+        "Effort 3": 4,
+        "Effort 4": 4,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 51,
+        "Influence 1": 19,
+        "Influence 2": 2,
+        "Influence 3": 1,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-06",
+      "total": 67,
+      "breach": {
+        "Unauthorized access": 51,
+        "Unauthorized disclosure": 6,
+        "Theft": 7,
+        "Loss": 3,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 67,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 67,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 39,
+        "Unlikely": 7,
+        "Not applicable": 21,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 40,
+        "Unlikely": 7,
+        "Not applicable": 12,
+        "Not recorded": 8
+      },
+      "effort": {
+        "Effort 1": 47,
+        "Effort 2": 16,
+        "Effort 3": 2,
+        "Effort 4": 2,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 49,
+        "Influence 1": 14,
+        "Influence 2": 2,
+        "Influence 3": 2,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-07",
+      "total": 57,
+      "breach": {
+        "Unauthorized access": 47,
+        "Unauthorized disclosure": 7,
+        "Theft": 1,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 56,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 57,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 29,
+        "Unlikely": 9,
+        "Not applicable": 19,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 33,
+        "Unlikely": 2,
+        "Not applicable": 9,
+        "Not recorded": 13
+      },
+      "effort": {
+        "Effort 1": 42,
+        "Effort 2": 12,
+        "Effort 3": 3,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 46,
+        "Influence 1": 10,
+        "Influence 2": 1,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-08",
+      "total": 59,
+      "breach": {
+        "Unauthorized access": 51,
+        "Unauthorized disclosure": 6,
+        "Theft": 0,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 59,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 59,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 38,
+        "Unlikely": 9,
+        "Not applicable": 12,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 42,
+        "Unlikely": 2,
+        "Not applicable": 7,
+        "Not recorded": 8
+      },
+      "effort": {
+        "Effort 1": 46,
+        "Effort 2": 13,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 46,
+        "Influence 1": 13,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-09",
+      "total": 48,
+      "breach": {
+        "Unauthorized access": 36,
+        "Unauthorized disclosure": 6,
+        "Theft": 1,
+        "Loss": 5,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 48,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 48,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 27,
+        "Unlikely": 8,
+        "Not applicable": 13,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 29,
+        "Unlikely": 2,
+        "Not applicable": 8,
+        "Not recorded": 9
+      },
+      "effort": {
+        "Effort 1": 33,
+        "Effort 2": 14,
+        "Effort 3": 0,
+        "Effort 4": 1,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 39,
+        "Influence 1": 8,
+        "Influence 2": 0,
+        "Influence 3": 1,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2024-10",
+      "total": 58,
+      "breach": {
+        "Unauthorized access": 47,
+        "Unauthorized disclosure": 6,
+        "Theft": 3,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 55,
+        "Active": 3
+      },
+      "category": {
+        "Breach Report": 57,
+        "P&E Breach": 1,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 32,
+        "Unlikely": 7,
+        "Not applicable": 19,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 35,
+        "Unlikely": 1,
+        "Not applicable": 14,
+        "Not recorded": 8
+      },
+      "effort": {
+        "Effort 1": 34,
+        "Effort 2": 20,
+        "Effort 3": 2,
+        "Effort 4": 0,
+        "Not recorded": 2
+      },
+      "influence": {
+        "Influence 0": 44,
+        "Influence 1": 10,
+        "Influence 2": 1,
+        "Influence 3": 0,
+        "Not recorded": 3
+      }
+    },
+    {
+      "month": "2024-11",
+      "total": 62,
+      "breach": {
+        "Unauthorized access": 53,
+        "Unauthorized disclosure": 5,
+        "Theft": 1,
+        "Loss": 3,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 57,
+        "Active": 5
+      },
+      "category": {
+        "Breach Report": 62,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 35,
+        "Unlikely": 15,
+        "Not applicable": 12,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 34,
+        "Unlikely": 3,
+        "Not applicable": 13,
+        "Not recorded": 12
+      },
+      "effort": {
+        "Effort 1": 43,
+        "Effort 2": 13,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 5
+      },
+      "influence": {
+        "Influence 0": 46,
+        "Influence 1": 11,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 5
+      }
+    },
+    {
+      "month": "2024-12",
+      "total": 47,
+      "breach": {
+        "Unauthorized access": 38,
+        "Unauthorized disclosure": 9,
+        "Theft": 0,
+        "Loss": 0,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 45,
+        "Active": 2
+      },
+      "category": {
+        "Breach Report": 47,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 25,
+        "Unlikely": 10,
+        "Not applicable": 12,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 22,
+        "Unlikely": 6,
+        "Not applicable": 17,
+        "Not recorded": 2
+      },
+      "effort": {
+        "Effort 1": 31,
+        "Effort 2": 13,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 2
+      },
+      "influence": {
+        "Influence 0": 37,
+        "Influence 1": 8,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 2
+      }
+    },
+    {
+      "month": "2025-01",
+      "total": 50,
+      "breach": {
+        "Unauthorized access": 46,
+        "Unauthorized disclosure": 4,
+        "Theft": 0,
+        "Loss": 0,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 50,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 49,
+        "P&E Breach": 0,
+        "CMU Breach": 1
+      },
+      "risk": {
+        "Likely": 17,
+        "Unlikely": 11,
+        "Not applicable": 22,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 29,
+        "Unlikely": 0,
+        "Not applicable": 15,
+        "Not recorded": 6
+      },
+      "effort": {
+        "Effort 1": 43,
+        "Effort 2": 6,
+        "Effort 3": 0,
+        "Effort 4": 1,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 42,
+        "Influence 1": 7,
+        "Influence 2": 0,
+        "Influence 3": 1,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2025-02",
+      "total": 44,
+      "breach": {
+        "Unauthorized access": 36,
+        "Unauthorized disclosure": 4,
+        "Theft": 2,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 42,
+        "Active": 2
+      },
+      "category": {
+        "Breach Report": 44,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 26,
+        "Unlikely": 7,
+        "Not applicable": 11,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 26,
+        "Unlikely": 4,
+        "Not applicable": 13,
+        "Not recorded": 1
+      },
+      "effort": {
+        "Effort 1": 31,
+        "Effort 2": 10,
+        "Effort 3": 2,
+        "Effort 4": 0,
+        "Not recorded": 1
+      },
+      "influence": {
+        "Influence 0": 33,
+        "Influence 1": 8,
+        "Influence 2": 2,
+        "Influence 3": 0,
+        "Not recorded": 1
+      }
+    },
+    {
+      "month": "2025-03",
+      "total": 68,
+      "breach": {
+        "Unauthorized access": 54,
+        "Unauthorized disclosure": 11,
+        "Theft": 1,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 66,
+        "Active": 2
+      },
+      "category": {
+        "Breach Report": 68,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 38,
+        "Unlikely": 7,
+        "Not applicable": 23,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 39,
+        "Unlikely": 4,
+        "Not applicable": 23,
+        "Not recorded": 2
+      },
+      "effort": {
+        "Effort 1": 42,
+        "Effort 2": 20,
+        "Effort 3": 4,
+        "Effort 4": 0,
+        "Not recorded": 2
+      },
+      "influence": {
+        "Influence 0": 54,
+        "Influence 1": 10,
+        "Influence 2": 2,
+        "Influence 3": 0,
+        "Not recorded": 2
+      }
+    },
+    {
+      "month": "2025-04",
+      "total": 67,
+      "breach": {
+        "Unauthorized access": 46,
+        "Unauthorized disclosure": 13,
+        "Theft": 4,
+        "Loss": 4,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 66,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 65,
+        "P&E Breach": 2,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 37,
+        "Unlikely": 9,
+        "Not applicable": 21,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 45,
+        "Unlikely": 1,
+        "Not applicable": 20,
+        "Not recorded": 1
+      },
+      "effort": {
+        "Effort 1": 45,
+        "Effort 2": 17,
+        "Effort 3": 4,
+        "Effort 4": 0,
+        "Not recorded": 1
+      },
+      "influence": {
+        "Influence 0": 54,
+        "Influence 1": 8,
+        "Influence 2": 2,
+        "Influence 3": 2,
+        "Not recorded": 1
+      }
+    },
+    {
+      "month": "2025-05",
+      "total": 55,
+      "breach": {
+        "Unauthorized access": 43,
+        "Unauthorized disclosure": 8,
+        "Theft": 1,
+        "Loss": 3,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 54,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 50,
+        "P&E Breach": 4,
+        "CMU Breach": 1
+      },
+      "risk": {
+        "Likely": 31,
+        "Unlikely": 12,
+        "Not applicable": 12,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 33,
+        "Unlikely": 3,
+        "Not applicable": 10,
+        "Not recorded": 9
+      },
+      "effort": {
+        "Effort 1": 42,
+        "Effort 2": 9,
+        "Effort 3": 3,
+        "Effort 4": 0,
+        "Not recorded": 1
+      },
+      "influence": {
+        "Influence 0": 41,
+        "Influence 1": 11,
+        "Influence 2": 2,
+        "Influence 3": 0,
+        "Not recorded": 1
+      }
+    },
+    {
+      "month": "2025-06",
+      "total": 56,
+      "breach": {
+        "Unauthorized access": 45,
+        "Unauthorized disclosure": 9,
+        "Theft": 1,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 55,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 49,
+        "P&E Breach": 6,
+        "CMU Breach": 1
+      },
+      "risk": {
+        "Likely": 38,
+        "Unlikely": 3,
+        "Not applicable": 15,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 37,
+        "Unlikely": 6,
+        "Not applicable": 8,
+        "Not recorded": 5
+      },
+      "effort": {
+        "Effort 1": 35,
+        "Effort 2": 12,
+        "Effort 3": 8,
+        "Effort 4": 1,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 42,
+        "Influence 1": 11,
+        "Influence 2": 2,
+        "Influence 3": 0,
+        "Not recorded": 1
+      }
+    },
+    {
+      "month": "2025-07",
+      "total": 48,
+      "breach": {
+        "Unauthorized access": 38,
+        "Unauthorized disclosure": 7,
+        "Theft": 3,
+        "Loss": 0,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 48,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 44,
+        "P&E Breach": 4,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 32,
+        "Unlikely": 6,
+        "Not applicable": 10,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 35,
+        "Unlikely": 1,
+        "Not applicable": 12,
+        "Not recorded": 0
+      },
+      "effort": {
+        "Effort 1": 28,
+        "Effort 2": 18,
+        "Effort 3": 2,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 39,
+        "Influence 1": 8,
+        "Influence 2": 1,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2025-08",
+      "total": 37,
+      "breach": {
+        "Unauthorized access": 29,
+        "Unauthorized disclosure": 8,
+        "Theft": 0,
+        "Loss": 0,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 37,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 36,
+        "P&E Breach": 1,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 19,
+        "Unlikely": 7,
+        "Not applicable": 11,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 20,
+        "Unlikely": 4,
+        "Not applicable": 11,
+        "Not recorded": 2
+      },
+      "effort": {
+        "Effort 1": 23,
+        "Effort 2": 14,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 31,
+        "Influence 1": 6,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2025-09",
+      "total": 49,
+      "breach": {
+        "Unauthorized access": 38,
+        "Unauthorized disclosure": 7,
+        "Theft": 3,
+        "Loss": 0,
+        "Other": 1,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 49,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 46,
+        "P&E Breach": 3,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 24,
+        "Unlikely": 8,
+        "Not applicable": 17,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 30,
+        "Unlikely": 5,
+        "Not applicable": 13,
+        "Not recorded": 1
+      },
+      "effort": {
+        "Effort 1": 34,
+        "Effort 2": 13,
+        "Effort 3": 2,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 32,
+        "Influence 1": 17,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2025-10",
+      "total": 74,
+      "breach": {
+        "Unauthorized access": 64,
+        "Unauthorized disclosure": 7,
+        "Theft": 0,
+        "Loss": 1,
+        "Other": 2,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 72,
+        "Active": 2
+      },
+      "category": {
+        "Breach Report": 65,
+        "P&E Breach": 9,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 43,
+        "Unlikely": 12,
+        "Not applicable": 19,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 45,
+        "Unlikely": 9,
+        "Not applicable": 14,
+        "Not recorded": 6
+      },
+      "effort": {
+        "Effort 1": 45,
+        "Effort 2": 24,
+        "Effort 3": 3,
+        "Effort 4": 0,
+        "Not recorded": 2
+      },
+      "influence": {
+        "Influence 0": 46,
+        "Influence 1": 23,
+        "Influence 2": 0,
+        "Influence 3": 3,
+        "Not recorded": 2
+      }
+    },
+    {
+      "month": "2025-11",
+      "total": 56,
+      "breach": {
+        "Unauthorized access": 45,
+        "Unauthorized disclosure": 10,
+        "Theft": 0,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 56,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 52,
+        "P&E Breach": 4,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 34,
+        "Unlikely": 7,
+        "Not applicable": 15,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 33,
+        "Unlikely": 7,
+        "Not applicable": 14,
+        "Not recorded": 2
+      },
+      "effort": {
+        "Effort 1": 35,
+        "Effort 2": 20,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 34,
+        "Influence 1": 19,
+        "Influence 2": 1,
+        "Influence 3": 2,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2025-12",
+      "total": 82,
+      "breach": {
+        "Unauthorized access": 67,
+        "Unauthorized disclosure": 10,
+        "Theft": 3,
+        "Loss": 1,
+        "Other": 1,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 82,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 79,
+        "P&E Breach": 3,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 53,
+        "Unlikely": 13,
+        "Not applicable": 16,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 52,
+        "Unlikely": 10,
+        "Not applicable": 15,
+        "Not recorded": 5
+      },
+      "effort": {
+        "Effort 1": 42,
+        "Effort 2": 39,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 50,
+        "Influence 1": 32,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2026-01",
+      "total": 61,
+      "breach": {
+        "Unauthorized access": 48,
+        "Unauthorized disclosure": 10,
+        "Theft": 2,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 60,
+        "Active": 1
+      },
+      "category": {
+        "Breach Report": 60,
+        "P&E Breach": 1,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 31,
+        "Unlikely": 15,
+        "Not applicable": 15,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 38,
+        "Unlikely": 5,
+        "Not applicable": 15,
+        "Not recorded": 3
+      },
+      "effort": {
+        "Effort 1": 34,
+        "Effort 2": 26,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 44,
+        "Influence 1": 16,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 1
+      }
+    },
+    {
+      "month": "2026-02",
+      "total": 48,
+      "breach": {
+        "Unauthorized access": 36,
+        "Unauthorized disclosure": 10,
+        "Theft": 1,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 48,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 48,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 22,
+        "Unlikely": 9,
+        "Not applicable": 17,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 31,
+        "Unlikely": 2,
+        "Not applicable": 11,
+        "Not recorded": 4
+      },
+      "effort": {
+        "Effort 1": 30,
+        "Effort 2": 18,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 33,
+        "Influence 1": 13,
+        "Influence 2": 1,
+        "Influence 3": 1,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2026-03",
+      "total": 67,
+      "breach": {
+        "Unauthorized access": 49,
+        "Unauthorized disclosure": 14,
+        "Theft": 3,
+        "Loss": 0,
+        "Other": 1,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 64,
+        "Active": 3
+      },
+      "category": {
+        "Breach Report": 63,
+        "P&E Breach": 4,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 41,
+        "Unlikely": 8,
+        "Not applicable": 18,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 35,
+        "Unlikely": 12,
+        "Not applicable": 17,
+        "Not recorded": 3
+      },
+      "effort": {
+        "Effort 1": 41,
+        "Effort 2": 23,
+        "Effort 3": 0,
+        "Effort 4": 1,
+        "Not recorded": 2
+      },
+      "influence": {
+        "Influence 0": 35,
+        "Influence 1": 26,
+        "Influence 2": 3,
+        "Influence 3": 1,
+        "Not recorded": 2
+      }
+    },
+    {
+      "month": "2026-04",
+      "total": 58,
+      "breach": {
+        "Unauthorized access": 40,
+        "Unauthorized disclosure": 13,
+        "Theft": 3,
+        "Loss": 1,
+        "Other": 1,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 58,
+        "Active": 0
+      },
+      "category": {
+        "Breach Report": 56,
+        "P&E Breach": 2,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 33,
+        "Unlikely": 7,
+        "Not applicable": 18,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 32,
+        "Unlikely": 8,
+        "Not applicable": 17,
+        "Not recorded": 1
+      },
+      "effort": {
+        "Effort 1": 36,
+        "Effort 2": 21,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 0
+      },
+      "influence": {
+        "Influence 0": 27,
+        "Influence 1": 30,
+        "Influence 2": 1,
+        "Influence 3": 0,
+        "Not recorded": 0
+      }
+    },
+    {
+      "month": "2026-05",
+      "total": 72,
+      "breach": {
+        "Unauthorized access": 54,
+        "Unauthorized disclosure": 15,
+        "Theft": 1,
+        "Loss": 1,
+        "Other": 1,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 66,
+        "Active": 6
+      },
+      "category": {
+        "Breach Report": 68,
+        "P&E Breach": 4,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 33,
+        "Unlikely": 14,
+        "Not applicable": 25,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 43,
+        "Unlikely": 8,
+        "Not applicable": 16,
+        "Not recorded": 5
+      },
+      "effort": {
+        "Effort 1": 39,
+        "Effort 2": 27,
+        "Effort 3": 1,
+        "Effort 4": 0,
+        "Not recorded": 5
+      },
+      "influence": {
+        "Influence 0": 40,
+        "Influence 1": 24,
+        "Influence 2": 3,
+        "Influence 3": 0,
+        "Not recorded": 5
+      }
+    },
+    {
+      "month": "2026-06",
+      "total": 83,
+      "breach": {
+        "Unauthorized access": 68,
+        "Unauthorized disclosure": 11,
+        "Theft": 1,
+        "Loss": 2,
+        "Other": 1,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 72,
+        "Active": 11
+      },
+      "category": {
+        "Breach Report": 81,
+        "P&E Breach": 2,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 34,
+        "Unlikely": 16,
+        "Not applicable": 30,
+        "Not recorded": 3
+      },
+      "notification": {
+        "Likely": 49,
+        "Unlikely": 6,
+        "Not applicable": 17,
+        "Not recorded": 11
+      },
+      "effort": {
+        "Effort 1": 54,
+        "Effort 2": 18,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 11
+      },
+      "influence": {
+        "Influence 0": 43,
+        "Influence 1": 29,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 11
+      }
+    },
+    {
+      "month": "2026-07",
+      "total": 53,
+      "breach": {
+        "Unauthorized access": 36,
+        "Unauthorized disclosure": 12,
+        "Theft": 3,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 24,
+        "Active": 29
+      },
+      "category": {
+        "Breach Report": 51,
+        "P&E Breach": 2,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 28,
+        "Unlikely": 15,
+        "Not applicable": 7,
+        "Not recorded": 3
+      },
+      "notification": {
+        "Likely": 25,
+        "Unlikely": 2,
+        "Not applicable": 3,
+        "Not recorded": 23
+      },
+      "effort": {
+        "Effort 1": 22,
+        "Effort 2": 7,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 24
+      },
+      "influence": {
+        "Influence 0": 20,
+        "Influence 1": 7,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 26
+      }
+    },
+    {
+      "month": "2026-08",
+      "total": 68,
+      "breach": {
+        "Unauthorized access": 55,
+        "Unauthorized disclosure": 9,
+        "Theft": 2,
+        "Loss": 2,
+        "Other": 0,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 26,
+        "Active": 42
+      },
+      "category": {
+        "Breach Report": 67,
+        "P&E Breach": 1,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 41,
+        "Unlikely": 7,
+        "Not applicable": 20,
+        "Not recorded": 0
+      },
+      "notification": {
+        "Likely": 30,
+        "Unlikely": 5,
+        "Not applicable": 8,
+        "Not recorded": 25
+      },
+      "effort": {
+        "Effort 1": 28,
+        "Effort 2": 6,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 34
+      },
+      "influence": {
+        "Influence 0": 23,
+        "Influence 1": 10,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 35
+      }
+    },
+    {
+      "month": "2026-09",
+      "total": 80,
+      "breach": {
+        "Unauthorized access": 62,
+        "Unauthorized disclosure": 12,
+        "Theft": 4,
+        "Loss": 1,
+        "Other": 1,
+        "Not recorded": 0
+      },
+      "status": {
+        "Closed": 39,
+        "Active": 41
+      },
+      "category": {
+        "Breach Report": 79,
+        "P&E Breach": 1,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 39,
+        "Unlikely": 16,
+        "Not applicable": 18,
+        "Not recorded": 7
+      },
+      "notification": {
+        "Likely": 38,
+        "Unlikely": 3,
+        "Not applicable": 17,
+        "Not recorded": 22
+      },
+      "effort": {
+        "Effort 1": 37,
+        "Effort 2": 2,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 41
+      },
+      "influence": {
+        "Influence 0": 32,
+        "Influence 1": 7,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 41
+      }
+    },
+    {
+      "month": "2026-10",
+      "total": 85,
+      "breach": {
+        "Unauthorized access": 78,
+        "Unauthorized disclosure": 5,
+        "Theft": 0,
+        "Loss": 0,
+        "Other": 0,
+        "Not recorded": 2
+      },
+      "status": {
+        "Closed": 31,
+        "Active": 54
+      },
+      "category": {
+        "Breach Report": 85,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 38,
+        "Unlikely": 20,
+        "Not applicable": 16,
+        "Not recorded": 11
+      },
+      "notification": {
+        "Likely": 39,
+        "Unlikely": 1,
+        "Not applicable": 8,
+        "Not recorded": 37
+      },
+      "effort": {
+        "Effort 1": 26,
+        "Effort 2": 6,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 53
+      },
+      "influence": {
+        "Influence 0": 22,
+        "Influence 1": 10,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 53
+      }
+    },
+    {
+      "month": "2026-11",
+      "total": 48,
+      "breach": {
+        "Unauthorized access": 39,
+        "Unauthorized disclosure": 3,
+        "Theft": 1,
+        "Loss": 1,
+        "Other": 0,
+        "Not recorded": 4
+      },
+      "status": {
+        "Closed": 5,
+        "Active": 43
+      },
+      "category": {
+        "Breach Report": 48,
+        "P&E Breach": 0,
+        "CMU Breach": 0
+      },
+      "risk": {
+        "Likely": 18,
+        "Unlikely": 5,
+        "Not applicable": 10,
+        "Not recorded": 15
+      },
+      "notification": {
+        "Likely": 21,
+        "Unlikely": 1,
+        "Not applicable": 4,
+        "Not recorded": 22
+      },
+      "effort": {
+        "Effort 1": 6,
+        "Effort 2": 1,
+        "Effort 3": 0,
+        "Effort 4": 0,
+        "Not recorded": 41
+      },
+      "influence": {
+        "Influence 0": 7,
+        "Influence 1": 0,
+        "Influence 2": 0,
+        "Influence 3": 0,
+        "Not recorded": 41
+      }
+    }
+  ],
+  "cross": {
+    "risk": {
+      "notification": {
+        "Likely": {
+          "Likely": 1099,
+          "Unlikely": 161,
+          "Not applicable": 23,
+          "Not recorded": 94
+        },
+        "Unlikely": {
+          "Likely": 148,
+          "Unlikely": 6,
+          "Not applicable": 197,
+          "Not recorded": 150
+        },
+        "Not applicable": {
+          "Likely": 161,
+          "Unlikely": 7,
+          "Not applicable": 375,
+          "Not recorded": 162
+        },
+        "Not recorded": {
+          "Likely": 9,
+          "Unlikely": 0,
+          "Not applicable": 0,
+          "Not recorded": 30
+        }
+      }
+    },
+    "status": {
+      "notification": {
+        "Closed": {
+          "Likely": 1324,
+          "Unlikely": 156,
+          "Not applicable": 592,
+          "Not recorded": 297
+        },
+        "Active": {
+          "Likely": 93,
+          "Unlikely": 18,
+          "Not applicable": 3,
+          "Not recorded": 139
+        }
+      },
+      "risk": {
+        "Closed": {
+          "Likely": 1216,
+          "Unlikely": 465,
+          "Not applicable": 688,
+          "Not recorded": 0
+        },
+        "Active": {
+          "Likely": 161,
+          "Unlikely": 36,
+          "Not applicable": 17,
+          "Not recorded": 39
+        }
+      }
+    },
+    "breach": {
+      "risk": {
+        "Unauthorized access": {
+          "Likely": 1188,
+          "Unlikely": 296,
+          "Not applicable": 541,
+          "Not recorded": 29
+        },
+        "Unauthorized disclosure": {
+          "Likely": 104,
+          "Unlikely": 176,
+          "Not applicable": 126,
+          "Not recorded": 2
+        },
+        "Theft": {
+          "Likely": 44,
+          "Unlikely": 9,
+          "Not applicable": 23,
+          "Not recorded": 2
+        },
+        "Loss": {
+          "Likely": 39,
+          "Unlikely": 18,
+          "Not applicable": 10,
+          "Not recorded": 0
+        },
+        "Other": {
+          "Likely": 2,
+          "Unlikely": 2,
+          "Not applicable": 5,
+          "Not recorded": 0
+        },
+        "Not recorded": {
+          "Likely": 0,
+          "Unlikely": 0,
+          "Not applicable": 0,
+          "Not recorded": 6
+        }
+      },
+      "notification": {
+        "Unauthorized access": {
+          "Likely": 1174,
+          "Unlikely": 153,
+          "Not applicable": 419,
+          "Not recorded": 308
+        },
+        "Unauthorized disclosure": {
+          "Likely": 164,
+          "Unlikely": 13,
+          "Not applicable": 141,
+          "Not recorded": 90
+        },
+        "Theft": {
+          "Likely": 40,
+          "Unlikely": 2,
+          "Not applicable": 18,
+          "Not recorded": 18
+        },
+        "Loss": {
+          "Likely": 34,
+          "Unlikely": 5,
+          "Not applicable": 16,
+          "Not recorded": 12
+        },
+        "Other": {
+          "Likely": 5,
+          "Unlikely": 1,
+          "Not applicable": 1,
+          "Not recorded": 2
+        },
+        "Not recorded": {
+          "Likely": 0,
+          "Unlikely": 0,
+          "Not applicable": 0,
+          "Not recorded": 6
+        }
+      }
+    }
+  }
+}

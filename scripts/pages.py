@@ -6,6 +6,7 @@ import re
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+import opc_page
 import protection
 import refresh
 import trends
@@ -225,6 +226,13 @@ def generate(stage, root, tool, template, render_page):
         if view == 'protect':
             page = page.replace('<script type="module" src="{{ASSET_PREFIX}}app.mjs"></script>',
                                 '<script defer src="{{ASSET_PREFIX}}checklist.js"></script>')
+        if view == 'opc':
+            page = page.replace('<!-- page-style -->', '<link rel="stylesheet" href="../opc.css">')
+            page = page.replace('{{ASSET_PREFIX}}app.mjs', '{{ASSET_PREFIX}}opc.mjs')
+            page = re.sub(r'<img class="illustration"[^>]+>', '', page)
+            page = re.sub(r'<p>Records adapted from .*?</p>',
+                          '<p>Source · Office of the Privacy Commissioner of Canada, A-2026-00044. '
+                          'Independent analysis by CoolCode. <a href="#sources">Methods and limits</a></p>', page)
         if view == 'trends':
             page = page.replace('<!-- page-style -->','<link rel="stylesheet" href="../trends.css">')
         if suffix:
@@ -242,6 +250,9 @@ def generate(stage, root, tool, template, render_page):
           'Explore public reports by year, region and sector. Follow Canadian privacy updates and see where the data is incomplete.',
           ('<p role="status">The latest regulator check failed. The headlines below are from the earlier dated copy.</p>'
            if status['opcStatus']=='retained' else '') + trends.render(data,opc,cases))
+    write('opc', 'opc/', 'OPC Breach Reporting Explorer',
+          'Explore 2,622 records received by the Office of the Privacy Commissioner of Canada. Compare receipt dates, breach types and assessments separately from public incident notices.',
+          opc_page.publish(stage, root, pack))
     records = {r['id']:r for r in data['records']}
     for case in cases:
         write('case','cases/'+case['id']+'/',case['title']+(' privacy notice' if case['id']=='sault' else ' data breach'),

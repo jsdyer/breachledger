@@ -178,6 +178,91 @@ def check(browser, url, width, pictures, local):
     page.close()
 
 
+def check_opc(browser, url, width, pictures, local):
+    page = browser.new_page(viewport={'width':width, 'height':920})
+    errors = []
+    page.on('pageerror', lambda e:errors.append(str(e)))
+    page.set_default_timeout(10000)
+    page.route('**/assets/tool-metrics.js', lambda r:r.fulfill(content_type='text/javascript',body=''))
+
+    def fits():
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), (page.url, width)
+
+    page.goto(url+'trends/')
+    page.click('nav a[data-tab=opc]')
+    page.wait_for_selector('#interactive')
+    assert page.locator('#chart button').count()==44 and page.is_visible('#partial')
+    assert page.inner_text('#selected-total strong')=='2,622'
+    assert page.inner_text('#matrix tbody tr:first-child td:first-of-type')=='1,099'
+    fits()
+    page.click('.compare-link')
+    page.wait_for_selector('#chart .prior')
+    assert '386 → 499 (+113, +29.3%)' in page.inner_text('#comparison')
+    assert page.locator('#chart button').count()==7
+    page.locator('#chart button').last.press('Home')
+    assert 'Apr 2026' in page.inner_text('#reading')
+    page.keyboard.press('ArrowRight')
+    assert 'May 2026' in page.inner_text('#reading')
+    page.keyboard.press('End')
+    assert 'Oct 2026' in page.inner_text('#reading')
+    page.mouse.move(0,0)
+    page.screenshot(path=pictures/f'opc-{width}.png')
+    page.click('#choices button:nth-child(2)')
+    assert '303 → 393' in page.inner_text('#comparison')
+    assert page.url.endswith('#from=2026-04&to=2026-10&by=breach&value=0')
+    page.reload()
+    page.wait_for_selector('#chart .prior')
+    assert page.inner_text('#selected-total strong')=='393'
+    with page.expect_download() as download:
+        page.click('#download')
+    import csv
+    with download.value.path().open(encoding='utf-8',newline='') as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows)==7 and sum(int(r['rows']) for r in rows)==393
+    assert sum(int(r['prior_series_rows']) for r in rows)==303
+    page.evaluate("Object.defineProperty(navigator,'clipboard',{value:undefined, configurable:true})")
+    page.click('#share')
+    assert page.input_value('#manual-link') == page.url
+    page.click('.paths a:last-child')
+    page.wait_for_selector('#series:text("Breach Report")')
+    assert '355 → 487' in page.inner_text('#comparison')
+    for key in ('status','effort','influence','risk','notification'):
+        page.select_option('#by',key)
+        page.locator('#choices button').last.click()
+        assert page.inner_text('#matrix tfoot td:last-child')=='2,622'
+        fits()
+    page.select_option('#pair','status-notification')
+    assert page.inner_text('#matrix tbody tr:first-child td:nth-child(5)') == '297'
+    page.select_option('#mode','percent')
+    assert page.inner_text('#matrix tbody tr:first-child td:nth-child(5)') == '12.5%'
+    page.select_option('#from','2026-11')
+    assert page.input_value('#to')=='2026-11' and page.is_visible('#filter-note')
+    assert not page.locator('#chart .prior').count() and page.is_visible('#partial')
+    page.click('#monthly summary')
+    assert 'Nov 16' in page.inner_text('#rows')
+    fits()
+    page.click('#reset')
+    assert page.locator('#rows tbody tr').count()==44
+    page.click('.fy:nth-child(3)')
+    page.wait_for_selector('#chart .prior')
+    assert page.inner_text('#selected-total strong')=='683'
+    page.click('a[href="#sources"]')
+    assert page.inner_text('#selected-total strong')=='683'
+    page.emulate_media(media='print')
+    assert page.is_visible('#matrix') and not page.is_visible('#download')
+    page.emulate_media(media='screen')
+    page.goto(url+'opc/#from=2023-04&to=2026-10&by=__proto__')
+    page.wait_for_selector('#filter-note')
+    assert page.inner_text('#selected-total strong')=='2,622'
+    assert not errors,errors
+    page.close()
+    static = browser.new_page(java_script_enabled=False,viewport={'width':width,'height':800})
+    static.goto(url+'opc/')
+    assert static.is_visible('#load-note') and '2,054' in static.inner_text('main')
+    assert not static.is_visible('#interactive') and static.is_visible('#sources')
+    static.close()
+
+
 def main():
     pictures = ROOT / 'browser-checks'
     pictures.mkdir(exist_ok=True)
@@ -192,6 +277,7 @@ def main():
                 url = 'https://coolcode.ca/breachledger/' if live else f'http://127.0.0.1:{server.server_port}/breachledger/'
                 for width in (1280,360):
                     check(browser,url,width,pictures,not live)
+                    check_opc(browser,url,width,pictures,not live)
                     print(f'{width}px visitor checks passed')
                 browser.close()
         finally:

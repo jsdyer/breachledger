@@ -109,6 +109,8 @@ def render(dataset, opc, cases):
       <p><a href="../">Search all records →</a></p>
   </section>
   <section id="regulator"><h2>Office of the Privacy Commissioner of Canada</h2>
+    <p><a href="../opc/">Explore 2,622 OPC records received from April 2023 to November 2026 →</a>
+    Compare monthly receipts, harm assessments and notification compliance. These separate figures are excluded from the tracker counts above.</p>
     {regulator(opc)}
     <p><a href="https://www.priv.gc.ca/en/rss-feeds/">Official feeds</a> · <a href="https://coolcode.ca/pipeda-findings/">Explore PIPEDA findings</a></p>
   </section>

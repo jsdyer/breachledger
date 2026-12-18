@@ -64,6 +64,32 @@ class BuildTests(unittest.TestCase):
                              (self.dist / "data" / name).read_bytes())
         self.assertTrue((self.root / "dist/.nojekyll").exists())
 
+    def test_opc_publication_has_only_reviewed_monthly_counts_and_tables(self):
+        build(self.root)
+        source = self.read("editorial/opc-receipts.json")
+        self.assertEqual(self.read("dist/data/opc-receipts.json"),source)
+        payload = self.payload("opc")
+        self.assertEqual(set(payload.pop("fields")),set(source["months"][0])-{"month","total"})
+        self.assertEqual(payload,source)
+        self.assertIn('src="../opc.mjs"',self.page("opc"))
+        self.assertNotIn('src="../app.mjs"',self.page("opc"))
+        self.assertIn('href="./opc/"',self.page())
+        self.assertIn('href="../opc/"',self.page("trends"))
+        previous = self.page("opc")
+        for extension in ("xlsx", "PDF", "zip", "csv"):
+            path = self.root / "web" / ("private."+extension)
+            path.write_text("must not publish")
+            with self.assertRaisesRegex(ValueError, "outside web/"):
+                build(self.root)
+            path.unlink()
+            self.assertEqual(previous,self.page("opc"))
+            self.assertFalse((self.dist / path.name).exists())
+        source["months"][0]["records"] = ["PRIVATE"]
+        self.write("editorial/opc-receipts.json",source)
+        with self.assertRaisesRegex(ValueError, "OPC aggregate"):
+            build(self.root)
+        self.assertEqual(previous,self.page("opc"))
+
     def test_reporting_is_scoped_to_initialized_coolcode_tools(self):
         for owner, slug, enabled in [
             ("jsdyer", "coolcode-tool-template", False),
@@ -205,7 +231,7 @@ class BuildTests(unittest.TestCase):
         root = "https://coolcode.ca/breachledger/"
         sitemap = ElementTree.parse(self.dist / "sitemap.xml")
         locations = [t.text for t in sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        routes = ["", "protect/", "trends/"] + [f'cases/{c["id"]}/' for c in cases]
+        routes = ["", "protect/", "trends/", "opc/"] + [f'cases/{c["id"]}/' for c in cases]
         self.assertCountEqual(locations, [root + path for path in routes])
         for case in cases:
             path = f'cases/{case["id"]}/'

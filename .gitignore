@@ -7,3 +7,8 @@ node_modules/
 .env.*
 !.env.example
 /browser-checks/
+# Source disclosures belong outside this public repository.
+*.[xX][lL][sS]*
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+/private/

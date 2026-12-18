@@ -267,3 +267,7 @@ footer.wrap p{margin-top:11px;max-width:92ch}
  .paper span{flex:1;padding:13pt 0 3pt;border-bottom:1px solid #777}
  .credit{font-size:8.5pt;margin-top:12px}
 }
+@media screen and (max-width:535px){
+ .nav{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;text-align:center}
+ .nav a{padding:11px 0 8px;min-height:44px}
+}

@@ -104,6 +104,11 @@ def build(root=ROOT):
     web = root / "web"
     if web.is_symlink() or any(p.is_symlink() for p in web.rglob("*")):
         raise ValueError("web/ must not contain symlinks")
+    # A local preview also copies ignored files under web/. Fail closed if a
+    # source disclosure or working copy is accidentally placed there.
+    if any(p.is_file() and p.suffix.lower() in {'.xlsx', '.xls', '.xlsm', '.pdf', '.zip', '.ods', '.csv'}
+           for p in web.rglob('*')):
+        raise ValueError("Source documents and tables must stay outside web/")
     with tempfile.TemporaryDirectory(prefix="coolcode-tool-") as temporary:
         stage = Path(temporary) / "site"
         shutil.copytree(web, stage)

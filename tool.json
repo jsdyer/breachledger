@@ -17,7 +17,12 @@
     "NEXCOL",
     "Interac",
     "cybersecurity",
-    "identity theft"
+    "identity theft",
+    "OPC breach reports",
+    "PIPEDA",
+    "RROSH",
+    "notification compliance",
+    "A-2026-00044"
   ],
   "icon": "shield-alert",
   "url": "/breachledger/",
@@ -26,7 +31,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "cadence": "Twice daily",
-    "detail": "CybersecurityNews.ca breach tracker records, official notices and Canadian Cyber Centre guidance. Some public reports are still under investigation."
+    "cadence": "Twice daily for notices, fixed December 2026 OPC release",
+    "detail": "CybersecurityNews.ca public tracker, official notices and Cyber Centre guidance. A separate OPC release covers 2,622 records received from April 2023 through November 16, 2026."
   }
 }
