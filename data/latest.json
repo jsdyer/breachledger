@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T00:58:35Z",
+  "checkedAt": "2026-12-18T01:19:28Z",
   "sourceCount": 456,
   "sourceUnknownCount": 248,
   "count": 456,
@@ -15,7 +15,7 @@
   "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
   "csvSha256": "0572f7089a0a867310ca97505eefc6ba841d1ff9fb01dc03e237b01f222e86ab",
   "delta": {
-    "initial": true,
+    "initial": false,
     "added": [],
     "revised": [],
     "removed": []
