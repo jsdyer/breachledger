@@ -120,7 +120,7 @@
     "records": ["bell-canada-enterprise-customer-data-stolen"],
     "reviewed": "2026-12-17",
     "ai": "reported",
-    "summary": "Bell says some customers’ contact details, account information and last payment date and amount may have been accessed. Bell ruled out credit card numbers and bank account information.",
+    "summary": "Bell says some customers’ contact details, account information and last payment date and amount may have been accessed. Bell ruled out credit card numbers and bank account information. The tracker entry focuses on enterprise accounts. Check your own notice to see which details apply to you.",
     "action": "If a caller knows your last payment, still verify the request through a Bell contact you already trust. Never give an unsolicited caller your PIN or password.",
     "timeline": [
       {"date": "2026-11-17", "text": "Bell says someone gained unauthorized access to a system containing customer information.", "source": "bell"},

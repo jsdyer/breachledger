@@ -69,7 +69,7 @@ function school() {
     $('reference').textContent=evidence.label+' ↗';
     $('reference').href=evidence.url;
     $('reference').hidden=false;
-    const related={'toronto':'province=ON&query=Toronto+DSB','cape-breton':'province=NS&query=Cape+Breton+Victoria'}[group.id];
+    const related={'toronto':'province=ON&board=Toronto+DSB','cape-breton':'province=NS&board=Cape+Breton+Victoria+Regional+Centre+for+Education'}[group.id];
     $('schools').hidden=!related;
     if(related) $('schools').href='/schoolcompass/?'+related;
   }
@@ -135,6 +135,9 @@ async function search() {
   if(snap.count!==snap.records.length || !snap.count) throw new Error('Incomplete index');
   if(snap.checkedAt!==cfg.checkedAt) {
     $('dates').textContent='Showing the index checked '+dateLabel(snap.checkedAt)+' UTC. A publication is in progress. Reload to get the matching charts.';
+  }
+  if(Date.now()-Date.parse(snap.checkedAt)>3*86400000) {
+    $('dates').textContent+=' · This copy is over three days old. Check the original source for recent reports.';
   }
   const rows=prepare(snap.records,cfg.cases);
   for(const [id,column] of Object.entries({region:'province_or_territory',sector:'sector',year:'year',cause:'cause',status:'status'})){

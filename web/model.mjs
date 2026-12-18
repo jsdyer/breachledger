@@ -12,6 +12,7 @@ export function prepare(records, cases) {
 }
 export function matches(row, term) {
   const normalized = fold(term);
+  if(normalized==='ai') return !!row.guide?.ai || /(?:^| )ai(?: |$)|artificial intelligence/.test(row.terms);
   return !term.trim() || (!!normalized && normalized.split(' ').every(part => row.terms.includes(part)));
 }
 export function filter(rows, {q='', region='', year='', sector='', cause='', status='', ai='',watch=null}={}) {

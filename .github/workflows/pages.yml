@@ -3,15 +3,21 @@ on:
   pull_request:
   push:
     branches: [main]
+  schedule:
+    - cron: '24 3,15 * * *'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: breachledger-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
       publish: ${{ steps.identity.outputs.publish }}
+      snapshots: ${{ steps.snapshots.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -22,6 +28,11 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
+      - name: Refresh public notices
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 scripts/refresh.py
+      - name: Validate saved public notices offline
+        run: python3 scripts/refresh.py --check
       - name: Test the application
         run: node --test tests/*.test.mjs
       - name: Test the builder
@@ -65,20 +76,80 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
-  deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.build.outputs.publish == 'true'
+      - name: Save checked snapshots for the baseline
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        id: snapshots
+        uses: actions/upload-artifact@v7
+        with:
+          name: checked-snapshots
+          path: |
+            data/latest.json
+            data/opc.json
+            data/status.json
+          if-no-files-found: error
+          retention-days: 2
+  baseline:
     needs: build
+    if: >-
+      github.ref == 'refs/heads/main' && needs.build.outputs.publish == 'true' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.save.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          artifact-ids: ${{ needs.build.outputs.snapshots }}
+          path: ${{ runner.temp }}/checked
+          merge-multiple: true
+      - name: Validate the exact files to commit
+        run: |
+          cp "$RUNNER_TEMP/checked/"{latest,opc,status}.json data/
+          python3 scripts/refresh.py --check
+      - name: Save the next comparison baseline
+        id: save
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- data/latest.json data/opc.json data/status.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh public breach notices and OPC links'
+            # A concurrent main update must fail this push before publication.
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+          fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: [build, baseline]
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' && needs.build.result == 'success' &&
+      needs.build.outputs.publish == 'true' && (github.event_name == 'push' || needs.baseline.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency:
       group: github-pages
       cancel-in-progress: false
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.publish.outputs.page_url }}
     steps:
+      - name: Prevent older runs from publishing over a newer main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.baseline.outputs.revision || github.sha }}
+        run: |
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          test "$head" = "$EXPECTED"
       - uses: actions/deploy-pages@v5
         id: publish

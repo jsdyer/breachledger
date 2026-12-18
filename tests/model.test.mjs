@@ -24,6 +24,7 @@ test('all breakdowns reconcile to current records',()=>{
   }
 });
 test('AI evidence never inferred from a headline',()=>{
+  assert.equal(filter([{terms:'airline email claims',organization_incident:'Airline'}],{q:'AI'}).length,0);
   assert.ok(filter(rows,{ai:'confirmed'}).some(r=>r.guide.id==='interac'));
   assert.equal(filter(rows,{ai:'confirmed'}).some(r=>r.guide.id==='bell'),false);
   assert.equal(filter(rows,{ai:'any'}).length,cases.filter(c=>c.ai).flatMap(c=>c.records).length);

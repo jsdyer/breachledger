@@ -126,6 +126,7 @@ def home(data, status, cases, config):
           <a href="./trends/">Explore trends →</a></div>
         <p class="fine" id="dates">Latest disclosure {day(data['lastDisclosure'])} · Checked {stamp(status['checkedAt'])}</p>
         <p id="sortnote" class="fine">Sorted by disclosure date. A listing cannot confirm your personal exposure.</p>
+        <p class="fine">Saved edition · <a href="https://cybersecuritynews.ca/breaches">Check the publisher for newer reports</a></p>
         <noscript>Enable JavaScript to filter reports. The case guides and protection checklist work without it.</noscript>
         <div id="results">Loading the public index…</div><button hidden id="more">Show more</button>
       </section>
@@ -241,7 +242,7 @@ def case_page(case, records):
           </div>
           <div class="box"><h2>Sources &amp; follow-up</h2><ul class="guides">{evidence}{reports}{more}
             <li><a href="/pipeda-findings/">Explore Canadian privacy findings</a></li>
-            <li><a id="schools" href="/schoolcompass/" hidden>Find schools and verify their board</a></li></ul></div>
+            <li><a id="schools" href="/schoolcompass/" hidden>Find schools in this board</a></li></ul></div>
         </aside>
       </div>'''
 
@@ -275,10 +276,11 @@ def generate(stage, root, tool, template, render_page):
           protection(doc,cfg))
     write('trends','trends/', 'Trends and sources',
           'Explore public reports by year, region and sector. Follow Canadian privacy updates and see where the data is incomplete.',
-          trends.render(data,opc,cases))
+          ('<p role="status">The latest regulator check failed. The headlines below are from the earlier dated copy.</p>'
+           if status['opcStatus']=='retained' else '') + trends.render(data,opc,cases))
     records = {r['id']:r for r in data['records']}
     for case in cases:
-        write('case','cases/'+case['id']+'/',case['title']+' data breach',
+        write('case','cases/'+case['id']+'/',case['title']+(' privacy notice' if case['id']=='sault' else ' data breach'),
               'See who may be affected, what changed and how to verify a notice with the organization.',
               case_page(case,records))
     (stage/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+

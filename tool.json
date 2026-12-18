@@ -26,6 +26,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
+    "cadence": "Twice daily",
     "detail": "CybersecurityNews.ca breach tracker records, official notices and Canadian Cyber Centre guidance. Some public reports are still under investigation."
   }
 }
