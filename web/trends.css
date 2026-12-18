@@ -5,7 +5,7 @@
   overflow-wrap: anywhere;
 }
 .trends :is(h2,h3,p,ul) { margin: 0 }
-.trends :is(p,ul,details) + p, .trends h2 + p { margin-top: .65rem }
+.trends :is(p,ul,details,h2,.section-head) + p { margin-top: .65rem }
 .trends p { max-width: 85ch; color: var(--sub) }
 .trends .chart-intro .caution {
   padding: .85rem 1rem;
@@ -13,13 +13,12 @@
   background: var(--mint);
   color: var(--ink);
 }
-.trends .breakdowns, .trends .editorial-grid {
+.trends .breakdowns, .trends .ai-cases {
   display: grid;
   grid-template-columns: repeat(3,minmax(0,1fr));
   gap: 1rem;
 }
-.trends .editorial-grid { grid-template-columns: repeat(auto-fit,minmax(min(21rem,100%),1fr)) }
-.trends .breakdown {
+.trends .breakdown, .trends .ai-cases li {
   padding: 1.15rem;
   border: 1px solid var(--line);
   border-radius: 1rem;
@@ -53,14 +52,18 @@
 .trends ul { list-style: none; padding: 0 }
 .trends li { padding: .55rem 0 }
 .trends li + li { border-top: 1px solid var(--line) }
-.trends .ai-cases span, .trends time { display: block; color: var(--sub); font-size: .89rem }
-.trends .ai-cases { margin-top: .55rem }
+.trends time { display: block; color: var(--sub); font-size: .89rem }
+.trends .ai-cases { margin-top: 1rem }
+.trends .ai-cases li { display: flex; flex-direction: column; gap: .6rem }
+.trends .confidence { color: var(--teal); font-size: .88rem; font-weight: 700 }
+.trends .ai-cases p { color: var(--ink); font-size: .96rem }
+.trends .ai-cases .fine { margin-top: auto }
 .trends #regulator li { display: grid; grid-template-columns: 8rem 1fr; gap: .25rem }
 @media (min-width: 901px) {
   .trends .breakdown p { min-height: 4.65em }
 }
 @media (max-width: 900px) {
-  .trends .breakdowns { grid-template-columns: 1fr }
+  .trends .breakdowns, .trends .ai-cases { grid-template-columns: 1fr }
   .trends .breakdown { padding: 1rem }
   .trends .bar-row { grid-template-columns: minmax(0,42%) 1fr auto }
   .trends .bar-row b { grid-column: 3; grid-row: 1; min-width: 3ch; text-align: right }
@@ -73,7 +76,7 @@
   .trends .track { grid-column: 1/-1; grid-row: 2 }
 }
 @media print {
-  .trends .breakdowns { display: block }
+  .trends .breakdowns, .trends .ai-cases { display: block }
   .trends :is(li,.bar-row) { break-inside: avoid }
   .trends .bar-row { min-height: auto; padding: .15rem 0; grid-template-columns: 1fr auto }
   .trends .track { display: none }

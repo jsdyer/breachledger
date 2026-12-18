@@ -6,6 +6,7 @@ import re
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+import protection
 import refresh
 import trends
 
@@ -73,10 +74,13 @@ def check(cases, records, guide, config):
             for group in labelled(c['groups']).values():
                 for role in labelled(group['roles']).values():
                     require(role['source'] in links and role['summary'] and role['action'], 'Missing group source')
+    protection.validate(guide)
     sources = guide['sources']
     for ref in sources.values():
         url(ref['url'])
     sections = labelled(guide['sections'])
+    require({'notice','fraud','during','backups','outages','accounts'} <= set(sections)
+            and not {'all','prepare'}.intersection(sections), 'Missing or reserved checklist section')
     require(set(sections) == set(config['shortcuts']), 'Checklist sections must match shortcuts')
     items = labelled([step for s in sections.values() for step in s['items']])
     for step in items.values():
@@ -86,6 +90,8 @@ def check(cases, records, guide, config):
 
 def home(data, status, cases, config):
     links = ''.join(f'<a href="./cases/{key}/">{e(title)}</a>' for key, title in config['features'].items())
+    if any(c['ai'] for c in cases):
+        links += '<a href="./trends/#ai">AI evidence →</a>'
     public = [dict(id=c['id'], title=c['title'], ai=c['ai'], records=c['records'],
                    terms=c.get('terms', [])+config['searchTerms'].get(c['id'], [])) for c in cases]
     guides = ''.join(f'<li><a href="./cases/{c["id"]}/">{e(c["title"])}</a></li>'
@@ -136,9 +142,10 @@ def home(data, status, cases, config):
           <h2>Protect yourself</h2>
           <a href="./protect/#notice">I received a breach notice <span>→</span></a>
           <a href="./protect/#fraud">I suspect fraud <span>→</span></a>
+          <a href="./protect/#during">A payment froze <span>→</span></a>
           <a href="./protect/#outages">Prepare for an outage <span>→</span></a>
           <a href="./protect/#backups">Test an offline backup <span>→</span></a>
-          <a class="action" href="./protect/">Printable checklist →</a>
+          <a class="action" href="./protect/">Print or save offline →</a>
         </div>
         <div class="box"><h2>Who was affected?</h2><p>Read the timeline and guidance in each case.</p>
         <ul class="guides">{guides}</ul></div>
@@ -147,53 +154,6 @@ def home(data, status, cases, config):
       </aside>
     </div>
     ''' + pack(dict(pageSize=config['pageSize'], cases=public, count=data['count'], checkedAt=data['checkedAt']))
-
-
-def protection(doc, cfg):
-    sections = []
-    for section in doc['sections']:
-        steps = []
-        refs = {}
-        for item in section['items']:
-            for ref in item['sources']:
-                refs[ref] = doc['sources'][ref]
-            steps.append(f'''<li><label><input type="checkbox" id="step-{item['id']}" value="{item['id']}">
-                <span><strong>{e(item['title'])}</strong>{e(item['detail'])}</span></label></li>''')
-        evidence = ' · '.join(f'<a href="{url(ref["url"])}">{e(ref["name"])}</a>' for ref in refs.values())
-        sid = section['id']
-        kind = 'If something happens' if sid in ('notice', 'fraud') else 'Prepare ahead'
-        sections.append(f'''<section id="{sid}" class="stepgroup box">
-          <div class="section-head"><p class="kicker">{kind}</p><span class="counter"></span></div>
-          <h2>{e(section["title"])}</h2>
-          <ul>{"".join(steps)}</ul><p class="fine refs">{evidence}</p></section>''')
-    jumps = ''.join(f'<a href="#{k}">{e(v)}</a>' for k,v in cfg['shortcuts'].items())
-    return f'''
-      <section class="box planbar">
-        <nav class="picks" aria-label="Go to a checklist">{jumps}</nav>
-        <div class="tools"><button id="print" class="primary">Print or save PDF</button>
-        <label class="check"><input id="remember" type="checkbox"> Remember on this device</label>
-        <button class="quiet" id="clear">Clear ticks</button></div>
-        <div id="feedback" role="status">Ticks stay in this page unless you choose to save them. No personal details needed.</div>
-      </section>
-      <div class="columns plan">
-        <div class="steps">{''.join(sections)}</div>
-        <aside class="side">
-          <div class="kit"><p class="kicker">Canadian Cyber Centre</p><h2>Keep a paper copy</h2>
-            <p>Print this page now, while your devices and internet work. Keep the copy somewhere secure.</p>
-            <a href="{url(doc['sources']['checklist']['url'])}">Original federal checklist ↗</a>
-            <a href="https://www.cyber.gc.ca/sites/default/files/digital-disruption-checklist.pdf">Federal PDF ↗</a>
-          </div>
-          <div class="box"><h2>Related tools</h2>
-            <ul class="guides"><li><a href="../">Find a breach notice</a></li>
-            <li><a href="/scamtrace/">Check Canadian scam warnings</a></li>
-            <li><a href="/pwncheck-kanon/">Password Exposure Check</a></li>
-            <li><a href="/backupledger/">Review restic backup logs</a></li>
-            <li><a href="/fraudpulse/">See Canadian fraud trends</a></li></ul>
-          </div>
-        </aside>
-      </div>
-      <p class="fine credit">Independent CoolCode summary of federal guidance · Reviewed {day(doc['reviewed'])}.
-      The agencies linked here do not endorse this tool.</p>'''
 
 
 def case_page(case, records):
@@ -224,7 +184,7 @@ def case_page(case, records):
         <div class="steps">
           <section class="box case">
             <div class="section-head"><p class="kicker">Reviewed {day(case['reviewed'])}</p>
-            {f'<a href="../../trends/">{badge}</a>' if badge else ''}</div>
+            {f'<a href="../../trends/#ai">{badge}</a>' if badge else ''}</div>
             <h2>Does this notice apply to me?</h2>
             {controls}
             <div aria-live="polite"><p id="summary">{e(case['summary'])}</p>
@@ -262,6 +222,9 @@ def generate(stage, root, tool, template, render_page):
         target.mkdir(exist_ok=True, parents=True)
         page = template.replace('data-view="home"', f'data-view="{view}"')
         page = page.replace(f'data-tab="{view}"', f'data-tab="{view}" aria-current="page"')
+        if view == 'protect':
+            page = page.replace('<script type="module" src="{{ASSET_PREFIX}}app.mjs"></script>',
+                                '<script defer src="{{ASSET_PREFIX}}checklist.js"></script>')
         if view == 'trends':
             page = page.replace('<!-- page-style -->','<link rel="stylesheet" href="../trends.css">')
         if suffix:
@@ -272,8 +235,9 @@ def generate(stage, root, tool, template, render_page):
         routes.append('https://coolcode.ca'+info['url'])
     write('home', '', tool['title'], tool['description'], home(data,status,cases,cfg))
     write('protect','protect/', 'Your digital disruption checklist',
-          'Prepare for an outage, protect your accounts or respond to a breach notice. Print the steps you may need offline.',
-          protection(doc,cfg))
+          'Choose your situation. Print the steps you need or download the whole checklist to use without internet.',
+          protection.render(doc,cfg,day(doc['reviewed'])))
+    protection.write_download(stage,doc,cfg,day(doc['reviewed']))
     write('trends','trends/', 'Trends and sources',
           'Explore public reports by year, region and sector. Follow Canadian privacy updates and see where the data is incomplete.',
           ('<p role="status">The latest regulator check failed. The headlines below are from the earlier dated copy.</p>'

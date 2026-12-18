@@ -25,39 +25,6 @@ function store(key, items) {
     return true;
   } catch {return false;}
 }
-function protection() {
-  const boxes=[...document.querySelectorAll('.stepgroup input')];
-  const remember=$('remember'), key='checklist-v1';
-  const saved=stored(key);
-  remember.checked=saved.length>0;
-  for(const box of boxes) box.checked=saved.includes(box.value);
-  function update() {
-    document.querySelectorAll('.stepgroup').forEach(group => {
-      group.querySelector('.counter').textContent=group.querySelectorAll('input:checked').length+
-        ' of '+group.querySelectorAll('input').length+' checked';
-    });
-  }
-  function persist() {
-    update();
-    const checked=boxes.filter(b=>b.checked).map(b=>b.value);
-    const ok=store(key,remember.checked?checked:null);
-    $('feedback').textContent=ok
-      ? (remember.checked?'Ticks saved on this browser. Uncheck “Remember” to remove the saved copy.':'Ticks are only on this page. No saved copy on this browser.')
-      : 'Browser storage is unavailable. Changes may not be saved or cleared. You can still print this page.';
-  }
-  update();
-  if(remember.checked) $('feedback').textContent='Restored your saved ticks. Uncheck “Remember” to remove the saved copy.';
-  for(const box of boxes) box.addEventListener('change',persist);
-  remember.onchange=persist;
-  $('print').onclick=()=>window.print();
-  $('clear').onclick=()=>{
-    if(boxes.some(b=>b.checked) && !confirm('Clear all checklist ticks on this browser?')) return;
-    for(const box of boxes) box.checked=false;
-    remember.checked=false;
-    persist();
-  };
-}
-
 function school() {
   const c=data();
   const board=$('board'), role=$('role');
@@ -94,6 +61,10 @@ function record(row) {
   const titleText=tag('span',undefined,'headline');
   const meta=tag('span',row.province_or_territory+' · '+row.sector,'meta');
   if(row.guide) meta.append(tag('span','Case guide','badge'));
+  if(row.guide?.ai) {
+    const labels={confirmed:'AI use confirmed',reported:'AI use reported',suspected:'Possible AI link'};
+    meta.append(tag('span',labels[row.guide.ai],'ai-badge'));
+  }
   if(row.status==='Under investigation') meta.append(tag('span','Under investigation','pending'));
   titleText.append(meta,tag('strong',row.organization_incident));
   title.append(tag('time',dateLabel(row.disclosed)),titleText);
@@ -243,4 +214,3 @@ if($('results')) search().catch(()=>{
   document.querySelectorAll('.finder input,.finder button,.finder select').forEach(control=>control.disabled=true);
 });
 if($('groups')) school();
-if($('remember')) protection();

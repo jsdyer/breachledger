@@ -2,7 +2,7 @@
   "pageSize": 12,
   "features": {"bell":"Bell Canada", "interac":"Interac", "powerschool":"PowerSchool", "nexcol":"NEXCOL"},
   "shortcuts": {
-    "accounts": "Accounts", "backups": "Backups", "outages": "Outages", "notice": "Breach notice", "fraud": "Fraud"
+    "accounts": "Accounts", "backups": "Backups", "outages": "Household plan", "during": "Outage now", "notice": "Breach notice", "fraud": "Fraud"
   },
   "searchTerms": {
     "powerschool": ["TDSB", "Toronto District School Board", "Cape Breton Victoria", "Nova Scotia"],

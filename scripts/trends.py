@@ -44,21 +44,35 @@ def regulator(opc):
 
 
 def ai_cases(cases):
-    labels = {"reported": "Reported", "suspected": "Suspected", "confirmed": "Confirmed by the organization"}
-    items = []
+    labels = {"confirmed": "Confirmed by the organization", "reported": "Reported", "suspected": "Suspected"}
+    groups = {key: [] for key in labels}
     for case in cases:
-        if not case["ai"]:
+        level = case["ai"]
+        evidence = [step for step in case["timeline"] if step.get("aiEvidence") is True]
+        if level is None and not evidence:
             continue
+        if level not in labels or len(evidence) != 1 or not evidence[0]["text"].strip():
+            raise ValueError("Each AI label needs one sourced timeline entry for " + case["id"])
         if not re.fullmatch("[a-z0-9-]+", case["id"]):
             raise ValueError("Unsafe case ID")
-        items.append(f'<li><a href="../cases/{case["id"]}/">{esc(case["title"])}</a>'
-                     f'<span>{labels[case["ai"]]} · Reviewed {day(case["reviewed"])}</span></li>')
+        event = evidence[0]
+        source = next((link for link in case["links"] if link["id"] == event["source"]), None)
+        if not source or not source["label"].strip() or not source["url"].startswith("https://"):
+            raise ValueError("Missing AI source for " + case["id"])
+        row = (f'<li><strong class="confidence">{labels[level]}</strong>'
+               f'<h3><a href="../cases/{case["id"]}/">{esc(case["title"])}</a></h3>'
+               f'<p>{esc(event["text"])}</p>'
+               f'<div class="fine"><a href="{esc(source["url"])}">{esc(source["label"])}</a>'
+               f' · {day(event["date"])}<br>Reviewed {day(case["reviewed"])}</div></li>')
+        groups[level].append(row)
+    items = ''.join(row for rows in groups.values() for row in rows)
     if not items:
         return ''
-    return ('<section><h2>Where did AI come up?</h2>'
-            '<p>These selected cases have a public source that mentions possible or confirmed AI use. '
-            'Most notices don’t address AI, so we can’t estimate its prevalence.</p>'
-            '<ul class="ai-cases">' + ''.join(items) + '</ul></section>')
+    return ('<section id="ai"><div class="section-head"><h2>Did the attackers use AI?</h2>'
+            '<a href="../?ai=any">See all reports with AI evidence →</a></div>'
+            '<p>These labels reflect what each source says. Many notices say nothing about AI, '
+            'so these cases can’t tell us how often attackers use it.</p>'
+            '<ul class="ai-cases">' + items + '</ul></section>')
 
 
 def render(dataset, opc, cases):
@@ -72,10 +86,12 @@ def render(dataset, opc, cases):
     sectors = Counter(r["sector"] for r in records)
     regions = Counter(r["province_or_territory"] for r in records)
     start, end = min(years), max(years)
+    comparison = ai_cases(cases)
     return f"""
 <div class="trends">
   <section class="chart-intro">
-    <h2>{total:,} public records · {start}–{end}</h2>
+    <div class="section-head"><h2>{total:,} public records · {start}–{end}</h2>
+    {'<a href="#ai">Compare AI evidence ↓</a>' if comparison else ''}</div>
     <p>Choose a row to read the matching notices. Each view counts each tracker record once.
     A longer bar means more records in that view. Coverage varies by year and place, so these counts cannot tell you how risky a service is or how fast attacks are growing.</p>
     <p class="caution"><strong>{unknown:,} of {total:,}</strong> records have no published count in the tracker.
@@ -86,14 +102,12 @@ def render(dataset, opc, cases):
     {breakdown('Sector', 'sector', sectors, 'Each record uses the sector assigned by the tracker.')}
     {breakdown('Location', 'region', regions, 'The tracker lists national reports separately from individual provinces and territories.')}
   </div>
-  <div class="editorial-grid">
-    {ai_cases(cases)}
-    <section><h2>Follow an organization</h2>
+  {comparison}
+  <section><h2>Follow an organization</h2>
       <p>Try <a href="../?q=Bell+Canada">Bell Canada</a> or <a href="../?q=Global+Affairs+Canada">Global Affairs Canada</a>.
       Compare dates and notices to see what changed. A name can appear in several reports about one event, or in a report about a supplier.</p>
       <p><a href="../">Search all records →</a></p>
-    </section>
-  </div>
+  </section>
   <section id="regulator"><h2>Office of the Privacy Commissioner of Canada</h2>
     {regulator(opc)}
     <p><a href="https://www.priv.gc.ca/en/rss-feeds/">Official feeds</a> · <a href="https://coolcode.ca/pipeda-findings/">Explore PIPEDA findings</a></p>

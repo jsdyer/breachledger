@@ -166,6 +166,38 @@ class BuildTests(unittest.TestCase):
         self.assertIn('id="print"', page)
         self.assertNotIn("checked", re.search(r'<input [^>]*id="remember"[^>]*>', page)[0])
 
+    def test_download_is_a_self_contained_copy_without_shared_scripts_or_tracking(self):
+        build(self.root)
+        page = self.page('protect')
+        name = 'breach-ledger-checklist.html'
+        self.assertIn(f'download="{name}"', page)
+        offline = (self.dist/'protect'/name).read_text()
+        self.assertIn('data-no-coolcode-layout', offline)
+        self.assertIn('Content-Security-Policy', offline)
+        self.assertNotRegex(offline, r'<(?:script|img)[^>]+ src=|<link |tool-(?:finder|metrics)|id="remember"')
+        self.assertIn('noindex',offline)
+        self.assertEqual(re.findall(r'id="step-([^"]+)"', page),
+                         re.findall(r'id="step-([^"]+)"', offline))
+        guide = self.read('editorial/protect.json')
+        for topic, label in guide['topics'].items():
+            self.assertIn(f'data-topic="{topic}"',offline)
+            self.assertIn(escape(label), offline)
+        for group in guide['sections']:
+            for item in group['items']:
+                self.assertIn(escape(item['detail']),offline)
+
+    def test_notice_topics_must_be_valid_and_connected_to_an_action(self):
+        doc = self.read('editorial/protect.json')
+        doc['topics']['made-up'] = 'No matching steps'
+        self.write('editorial/protect.json',doc)
+        with self.assertRaisesRegex(ValueError, 'topic'):
+            build(self.root)
+        del doc['topics']['made-up']
+        doc['sections'][0]['items'][0]['topic'] = 'contact'
+        self.write('editorial/protect.json',doc)
+        with self.assertRaisesRegex(ValueError, 'topic'):
+            build(self.root)
+
     def test_case_pages_link_real_records_sources_and_response_steps(self):
         build(self.root)
         records = {r["id"]: r for r in self.read("data/latest.json")["records"]}
