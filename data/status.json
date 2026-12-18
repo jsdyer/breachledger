@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-18T00:58:35Z",
+  "sourceCount": 456,
+  "sourceUnknownCount": 248,
+  "count": 456,
+  "knownCount": 208,
+  "unknownCount": 248,
+  "firstDisclosure": "2003-01-01",
+  "lastDisclosure": "2026-12-16",
+  "sourceDate": "2026-12-16",
+  "recordsSha256": "c35ccb5fb122e1d02335876d4396b417db03c673de8b7ef778f824fbd7f81e87",
+  "source": "https://cybersecuritynews.ca/breaches",
+  "attribution": "CybersecurityNews.ca breach tracker",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
+  "csvSha256": "0572f7089a0a867310ca97505eefc6ba841d1ff9fb01dc03e237b01f222e86ab",
+  "delta": {
+    "initial": true,
+    "added": 0,
+    "revised": 0,
+    "removed": 0
+  },
+  "opcStatus": "current",
+  "opcCheckedAt": "2026-12-18T00:58:35Z",
+  "opcCount": 12
+}

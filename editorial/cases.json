@@ -1,0 +1,230 @@
+[
+  {
+    "id": "powerschool",
+    "title": "PowerSchool",
+    "terms": ["Power School", "TDSB", "Toronto District School Board", "Ontario", "Cape Breton Victoria Regional Centre for Education", "CBVRCE", "Nova Scotia", "student", "parent", "employee", "staff", "teacher", "SIN", "social insurance number", "health card", "medical information", "credit monitoring"],
+    "records": ["powerschool-breach-canadian-school-boards"],
+    "reviewed": "2026-12-17",
+    "ai": null,
+    "summary": "The December 2024 incident involved different records at different schools. Toronto ruled out social insurance numbers (SINs). Nova Scotia identified about 250 staff in Cape Breton–Victoria whose SINs were exposed.",
+    "action": "Check the school system that held your records at the time. If you changed boards, check each one.",
+    "timeline": [
+      {"date": "2025-01-07", "text": "PowerSchool notified Toronto about the December 22–28, 2024 incident.", "source": "tdsb"},
+      {"date": "2025-01-10", "text": "Nova Scotia identified the pre-2010 staff group whose records included SINs.", "source": "ns-notice"},
+      {"date": "2025-02-27", "text": "Nova Scotia said it sent letters offering five years of credit monitoring and identity protection to people whose SINs were exposed.", "source": "ns"},
+      {"date": "2025-05-07", "text": "Toronto reported a new ransom demand involving the same data. Earlier assurances of deletion had proved unreliable.", "source": "tdsb-update"},
+      {"date": "2026-12-10", "text": "Canada’s Privacy Commissioner said PowerSchool had fulfilled its commitment to improve security.", "source": "opc"}
+    ],
+    "links": [
+      {"id": "tdsb", "label": "Toronto board records by year", "url": "https://www.tdsb.on.ca/About-Us/PowerSchool-Cyber-Incident"},
+      {"id": "tdsb-update", "label": "Toronto’s May update", "url": "https://www.tdsb.on.ca/home/ctl/Details/mid/43823/itemid/473"},
+      {"id": "ns-notice", "label": "Nova Scotia SIN notice", "url": "https://news.novascotia.ca/en/2025/01/10/update-impacts-powerschool-cybersecurity-breach"},
+      {"id": "ns", "label": "Nova Scotia letters and offers", "url": "https://novascotia.ca/privacy-breach/"},
+      {"id": "opc", "label": "Privacy Commissioner’s update", "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261210/"}
+    ],
+    "groups": [
+      {
+        "id": "toronto",
+        "label": "Toronto District School Board",
+        "roles": [
+          {
+            "id": "recent-student",
+            "label": "Student, Sep 2017–Dec 2024",
+            "summary": "From September 1, 2017 to December 28, 2024, the Toronto board lists possible exposure of health card numbers, contact details, some medical information and principal’s notes. It ruled out SINs and report card marks.",
+            "action": "Check the board’s medical information section if you reported an allergy, injury or condition to the school.",
+            "source": "tdsb"
+          },
+          {
+            "id": "former-student",
+            "label": "Student, Sep 1985–Aug 2017",
+            "summary": "For September 3, 1985 to August 31, 2017, Toronto lists possible exposure of details including names, birth dates, home addresses and health card numbers. The board ruled out SINs.",
+            "action": "Check the earlier student list in the board’s notice. If you stayed into September 2017, review the later list too.",
+            "source": "tdsb"
+          },
+          {
+            "id": "contact",
+            "label": "Parent or emergency contact",
+            "summary": "For students enrolled in 2017–18 or later through the incident, the board lists names, phone numbers, addresses, emails and relationship to the student for parents, caregivers and emergency contacts.",
+            "action": "Check the student section separately for the child’s records. Ask the board if your only connection was before 2017–18.",
+            "source": "tdsb"
+          },
+          {
+            "id": "staff",
+            "label": "School staff",
+            "summary": "Toronto lists names, gender, employee numbers and school email addresses for certain roles. A smaller group had a personal number or home address on file. The board ruled out SINs.",
+            "action": "Check the board’s job list. It specifically excludes caretakers, lunchroom supervisors and school-based safety monitors.",
+            "source": "tdsb"
+          }
+        ]
+      },
+      {
+        "id": "cape-breton",
+        "label": "Cape Breton–Victoria, NS",
+        "roles": [
+          {
+            "id": "staff-before",
+            "label": "Staff before 2010",
+            "summary": "About 250 employees had their social insurance numbers exposed. All had worked at the centre before 2010. A start date alone cannot confirm whether your SIN was included.",
+            "action": "Check for the province’s February 2025 letter about credit protection. Review bank activity and report unfamiliar transactions to your bank.",
+            "source": "ns"
+          },
+          {
+            "id": "staff-after",
+            "label": "Staff who started after 2010",
+            "summary": "The province ruled out SINs for staff who started after 2010. It said some staff records contained personnel or teacher numbers, and the information varied by person.",
+            "action": "Check the May 14, 2025 update about letters to affected staff and the offer of two years of credit monitoring and identity protection.",
+            "source": "ns"
+          },
+          {
+            "id": "staff-uncertain",
+            "label": "Started in 2010 or unsure",
+            "summary": "The province said employees whose SINs were exposed had worked there before 2010. Its summary does not give an individual list or identify all other data held for each employee.",
+            "action": "Use the provincial contact information to confirm your records, especially if you worked for the centre in more than one period.",
+            "source": "ns"
+          },
+          {
+            "id": "student",
+            "label": "Student or former student",
+            "summary": "The province ruled out student SINs. Other records included school, grade, birth date and medical alerts. The exact details varied by student.",
+            "action": "Look for the May 2025 student notice. For students under 19, it went to a parent or guardian and described identity protection for minors.",
+            "source": "ns"
+          },
+          {
+            "id": "parent",
+            "label": "Parent or guardian",
+            "summary": "Nova Scotia identified about 3,500 parents and guardians in the data and ruled out parents’ SINs. A notice addressed to a parent may also concern a child.",
+            "action": "Read which person the notice names. Nova Scotia says it will never request banking details, a SIN or money in a breach notice.",
+            "source": "ns"
+          }
+        ]
+      },
+      {
+        "id": "other",
+        "label": "Another school board",
+        "roles": [
+          {
+            "id": "other",
+            "label": "Any role",
+            "summary": "Coverage here is limited to Toronto District School Board and Cape Breton–Victoria. Other school systems held different information. Your board’s status is unknown here.",
+            "action": "Look for the PowerSchool notice on your board’s official website. Check every board where you studied or worked, including previous ones.",
+            "source": "opc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bell",
+    "title": "Bell Canada",
+    "terms": ["Bell Business", "last payment", "account number", "Privacy Commissioner", "investigation", "AI"],
+    "records": ["bell-canada-enterprise-customer-data-stolen"],
+    "reviewed": "2026-12-17",
+    "ai": "reported",
+    "summary": "Bell says some customers’ contact details, account information and last payment date and amount may have been accessed. Bell ruled out credit card numbers and bank account information.",
+    "action": "If a caller knows your last payment, still verify the request through a Bell contact you already trust. Never give an unsolicited caller your PIN or password.",
+    "timeline": [
+      {"date": "2026-11-17", "text": "Bell says someone gained unauthorized access to a system containing customer information.", "source": "bell"},
+      {"date": "2026-11-23", "text": "Bell notified the federal privacy regulator.", "source": "opc"},
+      {"date": "2026-12-17", "text": "Canada’s Privacy Commissioner announced an investigation and described AI use as reported. The investigation was still open.", "source": "opc"}
+    ],
+    "links": [
+      {"id": "bell", "label": "Bell’s customer notice", "url": "https://business.bell.ca/shop/medium-large/cybersecurity/cybernotice"},
+      {"id": "opc", "label": "Privacy Commissioner’s announcement", "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217/"}
+    ],
+    "groups": []
+  },
+  {
+    "id": "nexcol",
+    "title": "Global Affairs Canada · NEXCOL",
+    "terms": ["GAC", "New Export Controls Online", "export permit", "federal government", "AI"],
+    "records": ["global-affairs-canada-export-permit-system-nexcol-breached"],
+    "reviewed": "2026-12-17",
+    "ai": "suspected",
+    "summary": "The federal export controls service identified about 4,600 affected individuals or organizations. The separate estimate of 125,000 counts documents. One applicant could have multiple files.",
+    "action": "If you used NEXCOL, check with the person who handled the application. Global Affairs says it contacted all affected people and organizations directly.",
+    "timeline": [
+      {"date": "2026-11-25", "text": "Global Affairs learned of the breach affecting the export controls service.", "source": "statement"},
+      {"date": "2026-11-28", "text": "The department restored the service.", "source": "statement"},
+      {"date": "2026-11-30", "text": "The minister described possible AI use in the wider federal network activity that brought the incident to light.", "source": "statement"},
+      {"date": "2026-12-02", "text": "Global Affairs reported the scope of the breach and said it had contacted affected parties.", "source": "update"}
+    ],
+    "links": [
+      {"id": "statement", "label": "Minister’s first statement", "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"},
+      {"id": "update", "label": "Global Affairs impact update", "url": "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html"}
+    ],
+    "groups": []
+  },
+  {
+    "id": "interac",
+    "title": "Interac",
+    "terms": ["Interac Debit", "Interac e-Transfer", "Interac eTransfer", "Interac Verified", "financial institutions", "AI"],
+    "records": ["interac-administrative-reporting-tools-accessed"],
+    "reviewed": "2026-12-17",
+    "ai": "confirmed",
+    "summary": "Interac says the incident affected reporting tools used by financial institutions. Information included some customer and staff contact details and limited card numbers separate from names. Debit, e-Transfer and Verified services were unaffected.",
+    "action": "Interac recommends no special action for this incident. Ignore unexpected requests for banking details and check concerns directly with your financial institution.",
+    "timeline": [
+      {"date": "2026-11-23", "text": "Interac detected the incident and said it contained it within 24 hours.", "source": "interac"},
+      {"date": "2026-12-05", "text": "Interac confirmed AI-assisted activity in its statement. It reported fewer than 3,600 customers and fewer than 4,300 financial institution employees involved.", "source": "interac"}
+    ],
+    "links": [
+      {"id": "interac", "label": "Interac’s statement and service list", "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/"}
+    ],
+    "groups": []
+  },
+  {
+    "id": "mcmaster",
+    "title": "McMaster University",
+    "terms": ["McMaster University", "Hamilton", "students", "employees", "credit monitoring", "Equifax"],
+    "records": ["mcmaster-university-personal-information-posted-online"],
+    "reviewed": "2026-12-17",
+    "ai": null,
+    "summary": "McMaster said personal information appeared online. Some current and former students and employees may be affected. The university was still determining whose details were involved.",
+    "action": "Use the university’s incident page to verify a message. McMaster says it will offer 24 months of Equifax credit monitoring to people whose sensitive information may have been affected.",
+    "timeline": [
+      {"date": "2026-11-27", "text": "The university first learned of a possible incident.", "source": "mcmaster"},
+      {"date": "2026-12-10", "text": "McMaster published a notice about the investigation.", "source": "mcmaster"},
+      {"date": "2026-12-17", "text": "The updated notice described plans for direct notifications and credit monitoring for eligible people.", "source": "mcmaster"}
+    ],
+    "links": [
+      {"id": "mcmaster", "label": "McMaster’s notice and support options", "url": "https://news.mcmaster.ca/incident-december-2026/"}
+    ],
+    "groups": []
+  },
+  {
+    "id": "sault",
+    "title": "Sault Ste. Marie Police auctions",
+    "terms": ["Sault Police", "Sault Saint Marie", "auction registration"],
+    "records": ["sault-ste-marie-police-service-auction-user-names-possibly-accessed-through-website"],
+    "reviewed": "2026-12-17",
+    "ai": null,
+    "summary": "Police said names of nearly 5,000 registered auction users may have been accessed. Their website provider ruled out email addresses and phone numbers. Visiting the police website alone does not establish exposure.",
+    "action": "Check whether you registered for the auction. If you receive an unexpected message about it, contact the police service through its official website to verify it.",
+    "timeline": [
+      {"date": "2026-12-16", "text": "Police reported a possible breach to Ontario’s privacy commissioner and said the website issue had been fixed.", "source": "sault"}
+    ],
+    "links": [
+      {"id": "sault", "label": "Sault Police notice", "url": "https://saultpolice.ca/sault-police-report-potential-privacy-breach-to-information-and-privacy-commissioner-of-ontario/"}
+    ],
+    "groups": []
+  },
+  {
+    "id": "translink",
+    "title": "TransLink",
+    "terms": ["Metro Vancouver", "TaxiSaver", "Compass Card", "Access Transit", "Coast Mountain Bus Company", "BC Rapid Transit Company", "West Coast Express", "Transit Police", "payroll", "SIN", "social insurance number"],
+    "records": ["translink-ransomware-attack"],
+    "reviewed": "2026-12-17",
+    "ai": null,
+    "summary": "TransLink ruled out Compass fare payment data. The 2020 incident involved staff payroll and benefits records, some spouses’ information and scans of personal cheques used to buy TaxiSavers.",
+    "action": "If you wrote a TaxiSaver cheque for someone else, your details could be on the scan. Check TransLink’s instructions for missing letters and discuss concerns about bank information with your bank.",
+    "timeline": [
+      {"date": "2020-12-04", "text": "TransLink confirmed a ransomware incident and explained how it handled fare payments.", "source": "statement"},
+      {"date": "2021-03-02", "text": "TransLink held information sessions for employees, including former and retired workers.", "source": "translink"}
+    ],
+    "links": [
+      {"id": "translink", "label": "TransLink’s review and TaxiSaver questions", "url": "https://www.translink.ca/about-us/about-translink/cyber-incident"},
+      {"id": "statement", "label": "TransLink’s December statement", "url": "https://www.translink.ca/news/2020/december/statement%20from%20translink%20ceo%20kevin%20desmond"}
+    ],
+    "groups": []
+  }
+]

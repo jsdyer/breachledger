@@ -1,16 +1,31 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
+  "id": "breachledger",
+  "title": "Breach Ledger Canada",
+  "description": "Search public breach notices, check who may be affected and make a plan for account theft or a digital outage.",
   "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "tags": [
+    "Canadian data breach tracker",
+    "cyber attacks",
+    "privacy",
+    "what to do after a data breach",
+    "digital disruption checklist",
+    "offline backups",
+    "cash",
+    "AI",
+    "Bell Canada",
+    "PowerSchool",
+    "NEXCOL",
+    "Interac",
+    "cybersecurity",
+    "identity theft"
+  ],
+  "icon": "shield-alert",
+  "url": "/breachledger/",
+  "source": "https://github.com/jsdyer/breachledger",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "mixed",
+    "detail": "CybersecurityNews.ca breach tracker records, official notices and Canadian Cyber Centre guidance. Some public reports are still under investigation."
   }
 }

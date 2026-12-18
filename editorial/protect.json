@@ -1,0 +1,191 @@
+{
+  "reviewed": "2026-12-17",
+  "sections": [
+    {
+      "id": "accounts",
+      "title": "Secure your accounts and devices",
+      "items": [
+        {
+          "id": "unique-passwords",
+          "title": "Give each account a different password",
+          "detail": "Start with your email and bank. A password manager can create and remember long, unique passwords for you.",
+          "sources": ["checklist"]
+        },
+        {
+          "id": "second-step",
+          "title": "Add a second sign-in step",
+          "detail": "Turn on multi-factor authentication wherever available. Never give a caller a sign-in code or password, even during an outage.",
+          "sources": ["checklist"]
+        },
+        {
+          "id": "automatic-updates",
+          "title": "Turn on automatic updates",
+          "detail": "Check your phone, computer and connected home devices. Keep your screen lock and encryption on if services go down.",
+          "sources": ["checklist"]
+        },
+        {
+          "id": "family-check",
+          "title": "Agree on a family safe word",
+          "detail": "AI can imitate a familiar voice. If someone urgently asks for money, pause and verify their identity using your agreed word or a number you already trust.",
+          "sources": ["disruption"]
+        }
+      ]
+    },
+    {
+      "id": "backups",
+      "title": "Keep a copy you can use offline",
+      "items": [
+        {
+          "id": "offline-backup",
+          "title": "Make an encrypted offline backup",
+          "detail": "Regularly copy important documents and photos to an encrypted external drive. Safely eject it, unplug it and store it securely between backups.",
+          "sources": ["checklist"]
+        },
+        {
+          "id": "restore-test",
+          "title": "Try restoring one file",
+          "detail": "Restore a recent file into a separate folder and open it. Check that the contents are what you expected. Repeat this test regularly.",
+          "sources": ["checklist"]
+        },
+        {
+          "id": "paper-records",
+          "title": "Keep essential contacts on paper",
+          "detail": "Print key phone numbers, insurance and banking details, medical information and utility contacts. Store them securely where you can reach them offline. Update them when they change.",
+          "sources": ["checklist"]
+        }
+      ]
+    },
+    {
+      "id": "outages",
+      "title": "Plan for a digital outage",
+      "items": [
+        {
+          "id": "cash",
+          "title": "Have a second way to pay",
+          "detail": "If you can, set aside a small amount of cash in small bills for essentials. Card terminals and bank machines can go down together.",
+          "sources": ["checklist", "disruption"]
+        },
+        {
+          "id": "contact-plan",
+          "title": "Choose a meeting place and check-in time",
+          "detail": "Pick someone outside your area who can pass on messages. Give everyone their number on paper and practise your plan.",
+          "sources": ["checklist"]
+        },
+        {
+          "id": "offline-test",
+          "title": "Test what works without internet",
+          "detail": "Try a downloaded map with Wi-Fi and mobile data off on your phone. Check your power bank and keep a physical key handy if you use a smart lock.",
+          "sources": ["disruption"]
+        },
+        {
+          "id": "household-kit",
+          "title": "Prepare for at least 72 hours",
+          "detail": "Check your household emergency supplies. Ask your care or service provider about backup arrangements for powered medical devices, refrigerated medicines, accessibility aids or home care.",
+          "sources": ["checklist", "disruption"]
+        },
+        {
+          "id": "payment-check",
+          "title": "Check a stalled payment before retrying",
+          "detail": "A frozen screen can hide a successful transfer. Note the time and reference number. Confirm the status directly with your bank before trying again. Review transactions when service returns.",
+          "sources": ["disruption"]
+        }
+      ]
+    },
+    {
+      "id": "notice",
+      "title": "If you received a breach notice",
+      "items": [
+        {
+          "id": "verify-notice",
+          "title": "Verify the notice independently",
+          "detail": "Leave links in an unexpected message alone. Go directly to the organization’s official site or call a number from a statement. Ask whether your records were involved.",
+          "sources": ["disruption", "notice"]
+        },
+        {
+          "id": "save-notice",
+          "title": "Check which details were exposed",
+          "detail": "Keep a secure copy of the verified notice. Review its recommended steps and note any deadline to enrol in protection the organization offers.",
+          "sources": ["notice"]
+        },
+        {
+          "id": "change-passwords",
+          "title": "Change affected passwords right away",
+          "detail": "Use the official site or app. If you reused a password, change it on each account that shares it. Choose a different one for each.",
+          "sources": ["notice", "disruption"]
+        },
+        {
+          "id": "monitor-accounts",
+          "title": "Set a reminder to review your accounts",
+          "detail": "Check bank and card statements now and over the coming weeks and months. Review your credit reports for unfamiliar accounts. Report errors or unauthorized transactions immediately.",
+          "sources": ["notice", "finance"]
+        },
+        {
+          "id": "sin-exposure",
+          "title": "If your social insurance number was exposed",
+          "detail": "Watch for unfamiliar employers in My Service Canada Account, unexpected tax reassessments and credit inquiries you don’t recognize. Follow Service Canada’s guidance if you spot misuse.",
+          "sources": ["sin"]
+        }
+      ]
+    },
+    {
+      "id": "fraud",
+      "title": "If you suspect fraud or identity theft",
+      "items": [
+        {
+          "id": "bank-contact",
+          "title": "Contact your bank immediately",
+          "detail": "Use a trusted number from your card or statement. Report unauthorized payments and tell any other company whose account was compromised.",
+          "sources": ["finance", "disruption"]
+        },
+        {
+          "id": "police-report",
+          "title": "Save evidence and report to local police",
+          "detail": "Keep receipts, emails, texts and transaction details. Ask police for a file number and keep it with your records.",
+          "sources": ["fraud"]
+        },
+        {
+          "id": "report-fraud",
+          "title": "Report fraud to the Canadian Anti-Fraud Centre",
+          "detail": "Use the national reporting service at reportcyberandfraud.canada.ca or call 1-888-495-8501. Be wary of anyone asking for an upfront fee to recover lost money.",
+          "sources": ["report", "fraud"]
+        },
+        {
+          "id": "credit-alert",
+          "title": "Flag identity fraud with both credit bureaus",
+          "detail": "Contact Equifax Canada and TransUnion Canada. Ask each about a fraud alert so lenders can check with you before opening new accounts.",
+          "sources": ["finance"]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "checklist": {
+      "name": "Canadian Centre for Cyber Security · Digital disruption checklist",
+      "url": "https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist"
+    },
+    "disruption": {
+      "name": "Canadian Centre for Cyber Security · Preparing for a digital disruption",
+      "url": "https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009"
+    },
+    "notice": {
+      "name": "Privacy Commissioner of Canada · Breach notifications",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/information-and-advice-for-individuals/gd_bn_201909/"
+    },
+    "finance": {
+      "name": "Financial Consumer Agency of Canada · Protecting financial information",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/protect-financial-information-data-breach.html"
+    },
+    "sin": {
+      "name": "Service Canada · SIN fraud and data breaches",
+      "url": "https://www.canada.ca/en/employment-social-development/services/sin/fraud-data-breaches.html"
+    },
+    "fraud": {
+      "name": "Canadian Anti-Fraud Centre · Steps for victims",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/victim-victime-eng.htm"
+    },
+    "report": {
+      "name": "Canadian Anti-Fraud Centre · Report by phone or online",
+      "url": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "csv": "https://cybersecuritynews.ca/breaches/data.csv",
+  "tracker": "https://cybersecuritynews.ca/breaches",
+  "opc": "https://www.priv.gc.ca/en/rss/news/",
+  "opcKeywords": ["breach", "cyberattack", "cyber attack", "cyber-attack", "ransomware", "hacked", "unauthorized access", "stolen data", "phishing"],
+  "opcLimit": 12,
+  "maxBytes": 8000000,
+  "timeoutSeconds": 25,
+  "approvedRemovals": []
+}

@@ -1,3 +1,5 @@
+from collections import Counter
+from html import escape, unescape
 import json
 from pathlib import Path
 import re
@@ -5,8 +7,12 @@ import shutil
 import sys
 import tempfile
 import unittest
+from urllib.parse import parse_qsl
+from xml.etree import ElementTree
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build import ROOT, build, metadata
+import trends
 
 
 class BuildTests(unittest.TestCase):
@@ -14,9 +20,26 @@ class BuildTests(unittest.TestCase):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
-        shutil.copytree(ROOT / "web", self.root / "web")
-        shutil.copyfile(ROOT / "tool.json", self.root / "tool.json")
-        shutil.copyfile(ROOT / "README.md", self.root / "README.md")
+        for folder in ("web", "data", "editorial"):
+            shutil.copytree(ROOT / folder, self.root / folder)
+        for filename in ("tool.json", "README.md", "presets.json", "sources.json"):
+            shutil.copyfile(ROOT / filename, self.root / filename)
+        self.dist = self.root / "dist"
+
+    def read(self, filename):
+        return json.loads((self.root / filename).read_text(encoding="utf-8"))
+
+    def write(self, filename, data):
+        (self.root / filename).write_text(json.dumps(data), encoding="utf-8")
+
+    def page(self, route=""):
+        return (self.dist / route / "index.html").read_text(encoding="utf-8")
+
+    def payload(self, route=""):
+        page = self.page(route)
+        match = re.search(r'<script type="application/json" id="payload">(.*?)</script>', page, re.S)
+        self.assertIsNotNone(match)
+        return json.loads(match[1])
 
     def edit(self, **changes):
         tool = json.loads((self.root / "tool.json").read_text())
@@ -29,10 +52,16 @@ class BuildTests(unittest.TestCase):
         build(self.root)
         page = (self.root / "dist/index.html").read_text()
         self.assertIn('&lt;img', page)
-        self.assertNotIn('<img', page)
+        self.assertNotIn('<img src=x', page)
         self.assertNotIn('{{', page)
         self.assertIn('href="./style.css"', page)
         self.assertFalse((self.root / "dist/private.txt").exists())
+        self.assertFalse((self.dist / "editorial").exists())
+        self.assertFalse((self.dist / "presets.json").exists())
+        self.assertFalse((self.dist / "sources.json").exists())
+        for name in ("latest.json", "status.json", "opc.json"):
+            self.assertEqual((self.root / "data" / name).read_bytes(),
+                             (self.dist / "data" / name).read_bytes())
         self.assertTrue((self.root / "dist/.nojekyll").exists())
 
     def test_reporting_is_scoped_to_initialized_coolcode_tools(self):
@@ -57,6 +86,7 @@ class BuildTests(unittest.TestCase):
         route = self.root / "dist/remove-duplicate-cities/index.html"
         self.assertFalse(route.exists())
         entry = self.root / "web/index.html"
+        entry.write_text(entry.read_text().replace("<!-- content -->", "<!-- common-use-links -->"))
         entry.write_text(re.sub(r"<title>.*?</title>", "<title>Custom search title · CoolCode</title>",
                                 entry.read_text(), count=1, flags=re.S))
         shutil.copytree(ROOT / "examples/common-pages", self.root / "common-pages")
@@ -75,6 +105,9 @@ class BuildTests(unittest.TestCase):
         self.assertIn("Vancouver\nHalifax\nCharlottetown</textarea>", page)
 
     def test_rejects_invalid_common_page_paths_and_collisions(self):
+        self.edit(id="example", url="/example/", source="https://github.com/jsdyer/example")
+        entry = self.root / "web/index.html"
+        entry.write_text(entry.read_text().replace("<!-- content -->", "<!-- common-use-links -->"))
         directory = self.root / "common-pages"
         directory.mkdir()
         manifest = directory / "manifest.json"
@@ -89,6 +122,7 @@ class BuildTests(unittest.TestCase):
             build(self.root)
 
     def test_navigation_on_nested_pages_is_independent_of_counting(self):
+        self.edit(id="example", url="/example/", source="https://github.com/another-owner/example")
         folder = self.root / "web" / "records"
         folder.mkdir()
         for name, markup in {
@@ -112,6 +146,129 @@ class BuildTests(unittest.TestCase):
             self.assertNotIn("tool-metrics.js", text)
         self.assertIn('referrerpolicy="no-referrer"', (out / "index.html").read_text())
         self.assertNotIn("tool-finder.js", (out.parent / "index.html").read_text())
+
+    def test_printable_checklist_has_all_items_sources_and_working_shortcuts(self):
+        build(self.root)
+        doc = self.read("editorial/protect.json")
+        page = self.page("protect")
+        steps = [item for section in doc["sections"] for item in section["items"]]
+        self.assertCountEqual(re.findall(r'id="step-([^"]+)"', page), [s["id"] for s in steps])
+        for section in doc["sections"]:
+            self.assertIn(f'href="#{section["id"]}"', page)
+            self.assertIn(f'<section id="{section["id"]}"', page)
+        for item in steps:
+            self.assertIn(escape(item["detail"]), page)
+            for key in item["sources"]:
+                self.assertIn(f'href="{escape(doc["sources"][key]["url"])}"', page)
+        self.assertIn("small bills", page)
+        self.assertIn("encrypted external drive", page)
+        self.assertIn("digital-disruption-checklist.pdf", page)
+        self.assertIn('id="print"', page)
+        self.assertNotIn("checked", re.search(r'<input [^>]*id="remember"[^>]*>', page)[0])
+
+    def test_case_pages_link_real_records_sources_and_response_steps(self):
+        build(self.root)
+        records = {r["id"]: r for r in self.read("data/latest.json")["records"]}
+        cases = self.read("editorial/cases.json")
+        root = "https://coolcode.ca/breachledger/"
+        sitemap = ElementTree.parse(self.dist / "sitemap.xml")
+        locations = [t.text for t in sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+        routes = ["", "protect/", "trends/"] + [f'cases/{c["id"]}/' for c in cases]
+        self.assertCountEqual(locations, [root + path for path in routes])
+        for case in cases:
+            path = f'cases/{case["id"]}/'
+            page = self.page(path)
+            self.assertIn(f'href="./{path}"', self.page())
+            self.assertIn(f'rel="canonical" href="{root + path}"', page)
+            self.assertIn('src="../../app.mjs"', page)
+            self.assertIn('href="../../protect/#notice"', page)
+            self.assertIn('href="../../protect/#fraud"', page)
+            self.assertIn(escape(case["summary"]), page)
+            self.assertIn(escape(case["action"]), page)
+            for key in case["records"]:
+                self.assertIn(escape(records[key]["url"]), page)
+            for link in case["links"]:
+                self.assertIn(f'href="{escape(link["url"])}"', page)
+            self.assertEqual(re.findall(r'<time datetime="([^"]+)"', page),
+                             [step["date"] for step in reversed(case["timeline"])])
+
+    def test_school_guidance_keeps_roles_and_unknown_coverage_separate(self):
+        build(self.root)
+        case = self.payload("cases/powerschool")
+        roles = {(group["id"], role["id"]): role for group in case["groups"] for role in group["roles"]}
+        self.assertIn("health card", roles["toronto", "recent-student"]["summary"])
+        self.assertIn("250", roles["cape-breton", "staff-before"]["summary"])
+        self.assertIn("ruled out", roles["cape-breton", "staff-after"]["summary"])
+        self.assertIn("unknown", roles["other", "other"]["summary"])
+        self.assertNotEqual(roles["toronto", "recent-student"]["source"],
+                            roles["cape-breton", "staff-before"]["source"])
+
+    def test_new_presets_and_checklist_items_survive_without_trusting_html(self):
+        cfg = self.read("presets.json")
+        cfg["pageSize"] = 17
+        cfg["features"]["mcmaster"] = "Campus & staff"
+        alias = "Test </script><script>untrusted()</script>"
+        cfg["searchTerms"]["mcmaster"] = [alias]
+        self.write("presets.json", cfg)
+        guide = self.read("editorial/protect.json")
+        guide["sections"][0]["items"].append(dict(id="extra-test", title="Extra test",
+            detail="Test <printed> copies", sources=["checklist"]))
+        self.write("editorial/protect.json", guide)
+        build(self.root)
+        home = self.payload()
+        self.assertEqual(home["pageSize"], 17)
+        self.assertIn(alias, next(c["terms"] for c in home["cases"] if c["id"] == "mcmaster"))
+        self.assertNotIn(alias, self.page())
+        self.assertIn("Campus &amp; staff", self.page())
+        self.assertIn('id="step-extra-test"', self.page("protect"))
+        self.assertIn("Test &lt;printed&gt; copies", self.page("protect"))
+
+    def test_bad_editorial_references_cannot_replace_the_last_good_site(self):
+        build(self.root)
+        original = self.page("protect")
+        for target, key, value in [
+            ("item", "sources", ["unlisted-source"]),
+            ("source", "url", "javascript:example()"),
+            ("role", "source", "missing-board"),
+            ("event", "source", "missing-notice"),
+            ("link", "url", "https://user:password@example.org"),
+            ("case", "records", ["absent-record"]),
+            ("case", "ai", "unreviewed"),
+        ]:
+            with self.subTest(target=target, key=key):
+                guide = self.read("editorial/protect.json")
+                cases = self.read("editorial/cases.json")
+                case = next(c for c in cases if c["id"] == "powerschool")
+                objects = dict(item=guide["sections"][0]["items"][0], source=guide["sources"]["checklist"],
+                               role=case["groups"][0]["roles"][0], event=case["timeline"][0],
+                               link=case["links"][0], case=case)
+                objects[target][key] = value
+                self.write("editorial/protect.json", guide)
+                self.write("editorial/cases.json", cases)
+                with self.assertRaises(ValueError):
+                    build(self.root)
+                self.assertEqual(self.page("protect"), original)
+                for name in ("protect.json", "cases.json"):
+                    shutil.copyfile(ROOT / "editorial" / name, self.root / "editorial" / name)
+
+    def test_chart_links_count_the_same_records_as_search(self):
+        build(self.root)
+        dataset = self.read("data/latest.json")
+        records = dataset["records"]
+        self.assertEqual(len(records), self.payload()["count"])
+        expected = Counter()
+        for record in records:
+            expected["year", record["disclosed"][:4]] += 1
+            expected["sector", record["sector"]] += 1
+            expected["region", record["province_or_territory"]] += 1
+        rows = re.findall(r'<a href="\.\./\?([^"]+)" class="bar-row">\s*<span>.*?</span><b>([\d,]+)</b>',
+                          self.page("trends"))
+        observed = {parse_qsl(unescape(q), strict_parsing=True)[0]: int(n.replace(",", "")) for q, n in rows}
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual(observed, expected)
+        dataset["unknownCount"] += 1
+        with self.assertRaisesRegex(ValueError, "totals"):
+            trends.render(dataset, None, [])
 
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")
