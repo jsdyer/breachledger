@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T09:29:34Z",
+  "checkedAt": "2026-12-19T23:33:56Z",
   "sourceCount": 458,
   "sourceUnknownCount": 249,
   "count": 458,
@@ -16,11 +16,11 @@
   "csvSha256": "310326245d22bccf3a333be23666eb3b03be50108498c79f5146caaa0cfbfba3",
   "delta": {
     "initial": false,
-    "added": 1,
+    "added": 0,
     "revised": 0,
     "removed": 0
   },
-  "opcStatus": "current",
+  "opcStatus": "retained",
   "opcCheckedAt": "2026-12-19T09:29:34Z",
   "opcCount": 12
 }
