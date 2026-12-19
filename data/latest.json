@@ -1,22 +1,24 @@
 {
-  "checkedAt": "2026-12-18T19:54:25Z",
-  "sourceCount": 457,
-  "sourceUnknownCount": 248,
-  "count": 457,
+  "checkedAt": "2026-12-19T09:29:34Z",
+  "sourceCount": 458,
+  "sourceUnknownCount": 249,
+  "count": 458,
   "knownCount": 209,
-  "unknownCount": 248,
+  "unknownCount": 249,
   "firstDisclosure": "2003-01-01",
   "lastDisclosure": "2026-12-17",
-  "sourceDate": "2026-12-17",
-  "recordsSha256": "8c68e25daf0858b4540ebe68b5b1ea2c115c7eeed59befc261c79deb7fb1bc16",
+  "sourceDate": "2026-12-18",
+  "recordsSha256": "894a78fff1fceb1c178a74a66d7d1bfa042da453dcd6d87bf5c18c9f5ca39c5b",
   "source": "https://cybersecuritynews.ca/breaches",
   "attribution": "CybersecurityNews.ca breach tracker",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
-  "csvSha256": "8d4d716456a1fa9ff4620018647250329407592b90de2cd02c61a4b0f119357a",
+  "csvSha256": "310326245d22bccf3a333be23666eb3b03be50108498c79f5146caaa0cfbfba3",
   "delta": {
     "initial": false,
-    "added": [],
+    "added": [
+      "willful-customer-details-accessed-through-email-design-provider"
+    ],
     "revised": [],
     "removed": []
   },
@@ -72,6 +74,23 @@
       "url": "https://cybersecuritynews.ca/breaches/government-alberta-personal-information-accessed-it-systems-breach",
       "record_updated": "2026-12-17",
       "id": "government-alberta-personal-information-accessed-it-systems-breach"
+    },
+    {
+      "organization_incident": "Willful customer details accessed through an email design provider",
+      "disclosed": "2026-12-15",
+      "sector": "Professional services",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Willful, a Toronto-based online estate planning platform, told customers on December 15, 2026 that a breach at a third-party provider it used to design emails had exposed some of their information. Willful said it confirmed the access on December 4. Depending on the person: e-mail addresses, phone numbers, years of birth, number of children, pet names and the first names of people in estate plans, such as executors and beneficiaries. Willful said its own systems were not breached and that wills, power of attorney documents, passwords, payment details and Social Insurance Numbers were not compromised. It cut off the provider and reported the incident to regulators, including the Office of the Privacy Commissioner of Canada. The provider has not been named and the number of people affected has not been disclosed.",
+      "sources": [
+        "https://ca.news.yahoo.com/willful-says-customer-accessed-data-203918809.html",
+        "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/willful-customer-details-accessed-through-email-design-provider",
+      "record_updated": "2026-12-18",
+      "id": "willful-customer-details-accessed-through-email-design-provider"
     },
     {
       "organization_incident": "Indigo customer contact data accessed through reviews provider Yotpo",
