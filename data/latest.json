@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T10:58:02Z",
+  "checkedAt": "2026-12-21T17:26:37Z",
   "sourceCount": 460,
   "sourceUnknownCount": 251,
   "count": 460,
@@ -16,10 +16,7 @@
   "csvSha256": "ce918d18143ebdf2b0409ba39d10b77b8ed1df593aa26d86ca4fd3b8ea1096b4",
   "delta": {
     "initial": false,
-    "added": [
-      "casper-customer-names-emails-and-order-history-exposed-through-yotpo-breach",
-      "endy-customer-names-emails-and-order-history-exposed-through-yotpo-breach"
-    ],
+    "added": [],
     "revised": [],
     "removed": []
   },
