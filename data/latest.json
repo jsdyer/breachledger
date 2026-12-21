@@ -1,22 +1,25 @@
 {
-  "checkedAt": "2026-12-20T19:26:12Z",
-  "sourceCount": 458,
-  "sourceUnknownCount": 249,
-  "count": 458,
+  "checkedAt": "2026-12-21T10:58:02Z",
+  "sourceCount": 460,
+  "sourceUnknownCount": 251,
+  "count": 460,
   "knownCount": 209,
-  "unknownCount": 249,
+  "unknownCount": 251,
   "firstDisclosure": "2003-01-01",
   "lastDisclosure": "2026-12-17",
-  "sourceDate": "2026-12-18",
-  "recordsSha256": "894a78fff1fceb1c178a74a66d7d1bfa042da453dcd6d87bf5c18c9f5ca39c5b",
+  "sourceDate": "2026-12-20",
+  "recordsSha256": "6e725b0998cc5679aea849e9be8fcf9c26e7f65754cc76d8b635704a1ccb0c54",
   "source": "https://cybersecuritynews.ca/breaches",
   "attribution": "CybersecurityNews.ca breach tracker",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
-  "csvSha256": "310326245d22bccf3a333be23666eb3b03be50108498c79f5146caaa0cfbfba3",
+  "csvSha256": "ce918d18143ebdf2b0409ba39d10b77b8ed1df593aa26d86ca4fd3b8ea1096b4",
   "delta": {
     "initial": false,
-    "added": [],
+    "added": [
+      "casper-customer-names-emails-and-order-history-exposed-through-yotpo-breach",
+      "endy-customer-names-emails-and-order-history-exposed-through-yotpo-breach"
+    ],
     "revised": [],
     "removed": []
   },
@@ -37,6 +40,44 @@
       "url": "https://cybersecuritynews.ca/breaches/energir-customer-portal-breach",
       "record_updated": "2026-12-17",
       "id": "energir-customer-portal-breach"
+    },
+    {
+      "organization_incident": "Endy customer names, emails and order history exposed through Yotpo breach",
+      "disclosed": "2026-12-17",
+      "sector": "Retail",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Names, e-mail addresses and past order history of some customers of Toronto-based mattress retailer Endy, exposed through Yotpo, the e-commerce marketing and reviews platform used on Endy's website. Yotpo confirmed unauthorized access to its systems in an incident dated December 12, 2026. Endy e-mailed affected customers on December 17 and said passwords and credit card information were not compromised, advising customers to watch for unexpected emails, texts or calls asking for personal or payment details. The number of people affected has not been disclosed.",
+      "sources": [
+        "https://dailyhive.com/canada/endy-casper-canadian-companies-data-breaches",
+        "https://mobilesyrup.com/2026/12/18/casper-endy-indigo-latest-hit-by-data-breaches/",
+        "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/endy-customer-names-emails-and-order-history-exposed-through-yotpo-breach",
+      "record_updated": "2026-12-20",
+      "id": "endy-customer-names-emails-and-order-history-exposed-through-yotpo-breach"
+    },
+    {
+      "organization_incident": "Casper customer names, emails and order history exposed through Yotpo breach",
+      "disclosed": "2026-12-17",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Names, e-mail addresses and past order history of some customers of mattress brand Casper, including Canadian shoppers, exposed through Yotpo, the e-commerce marketing and reviews platform used on Casper's website. Yotpo confirmed unauthorized access to its systems in an incident dated December 12, 2026. Casper e-mailed affected customers on December 17 and said passwords and credit card information were not compromised. The number of people affected, including how many are in Canada, has not been disclosed.",
+      "sources": [
+        "https://dailyhive.com/canada/endy-casper-canadian-companies-data-breaches",
+        "https://mobilesyrup.com/2026/12/18/casper-endy-indigo-latest-hit-by-data-breaches/",
+        "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
+        "https://www.yotpo.com/blog/notice-of-security-incident/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/casper-customer-names-emails-and-order-history-exposed-through-yotpo-breach",
+      "record_updated": "2026-12-20",
+      "id": "casper-customer-names-emails-and-order-history-exposed-through-yotpo-breach"
     },
     {
       "organization_incident": "Sault Ste. Marie Police Service auction user names possibly accessed through website",
