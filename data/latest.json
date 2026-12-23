@@ -1,26 +1,277 @@
 {
-  "checkedAt": "2026-12-22T17:29:28Z",
-  "sourceCount": 460,
-  "sourceUnknownCount": 251,
-  "count": 460,
-  "knownCount": 209,
-  "unknownCount": 251,
+  "checkedAt": "2026-12-23T05:26:07Z",
+  "sourceCount": 549,
+  "sourceUnknownCount": 331,
+  "count": 549,
+  "knownCount": 218,
+  "unknownCount": 331,
   "firstDisclosure": "2003-01-01",
-  "lastDisclosure": "2026-12-17",
-  "sourceDate": "2026-12-20",
-  "recordsSha256": "6e725b0998cc5679aea849e9be8fcf9c26e7f65754cc76d8b635704a1ccb0c54",
+  "lastDisclosure": "2026-12-22",
+  "sourceDate": "2026-12-22",
+  "recordsSha256": "8affa9c129a259c03f9b19a7d883d8151b82b375fdcae184c3b79214453c0e8e",
   "source": "https://cybersecuritynews.ca/breaches",
   "attribution": "CybersecurityNews.ca breach tracker",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
-  "csvSha256": "ce918d18143ebdf2b0409ba39d10b77b8ed1df593aa26d86ca4fd3b8ea1096b4",
+  "csvSha256": "41bb473cb3320231c7d903b3e7f46a35024cd276871358b77a847d8dab6436b5",
   "delta": {
     "initial": false,
-    "added": [],
+    "added": [
+      "avee-health-patient-information-copied",
+      "bc-libraries-cooperative-user-data-taken-extortion-attempt",
+      "bell-technical-solutions-employee-and-customer-data-accessed",
+      "bitcoin-well-customer-data-exposed",
+      "black-mcdonald-ransomware-attack",
+      "busters-towing-cybersecurity-incident",
+      "canada-revenue-agency-accounts-hijacked-hr-block-filing-credentials",
+      "canadian-blood-services-network-intrusion",
+      "carepoint-health-patient-files-stolen",
+      "cbcradio-canada-account-holder-email-addresses-taken-email-provider",
+      "central-east-correctional-centre-security-systems-breach",
+      "cflx-community-radio-computer-data-taken",
+      "choc-fm-radio-station-ransomware-attack",
+      "city-fort-st-john-network-encrypted-and-data-taken",
+      "city-greater-sudbury-personal-data-published-mistake",
+      "city-north-bay-customer-accounts-phishing-breach",
+      "city-sault-ste-marie-property-tax-portal-data-taken-ransomware-incident",
+      "city-west-kelowna-servers-breached",
+      "city-winkler-cyberattack",
+      "city-woodstock-ransomware-attack",
+      "collingwood-general-and-marine-hospital-staff-information-copied",
+      "communauto-customer-records-downloaded-employee",
+      "conseil-scolaire-viamonde-student-and-staff-data-accessed",
+      "copper-mountain-mining-ransomware-attack",
+      "delta-school-district-deltalearns-website-breached",
+      "durham-district-school-board-cyberattack",
+      "empire-life-client-data-exposed-through-supplier-investorcom",
+      "empire-life-employee-email-accounts-breached",
+      "federated-co-operatives-cyberattack",
+      "flair-airlines-database-credentials-exposed-its-website",
+      "ganong-bros-ransomware-attack",
+      "garden-valley-school-division-cybersecurity-incident",
+      "gateway-casinos-ontario-ransomware-attack",
+      "government-nova-scotia-internal-system-accessed",
+      "halton-childrens-aid-society-ransomware-attack",
+      "health-pei-file-health-card-information-accessed-through-provider",
+      "home-hardware-ransomware-attack",
+      "homewood-health-client-data-offered-sale",
+      "huron-superior-catholic-district-school-board-ransomware-attack",
+      "imperial-oil-esso-and-mobil-gift-cards-compromised-through-provider",
+      "interior-health-employee-records-found-rcmp",
+      "kfla-public-health-ransomware-attack",
+      "kinsmen-foundation-saskatchewan-donor-data-accessed",
+      "lakewood-medical-centre-ransomware-attack",
+      "leons-furniture-cybersecurity-incident",
+      "les-libraires-customer-invoices-accessed",
+      "metrobus-internal-network-cybersecurity-incident",
+      "middlesex-london-health-unit-network-breach",
+      "moneris-merchant-applications-accessed",
+      "montreal-borough-anjou-computer-system-intrusion",
+      "national-capital-commission-website-database-accessed",
+      "nb-liquor-and-cannabis-nb-cyber-incident",
+      "neopharm-labs-employee-information-exposed-ransomware-attack",
+      "north-west-company-prepaid-card-information-potentially-accessed-through-provider",
+      "ontario-cannabis-store-orders-exposed-through-canada-post-tracking-tool",
+      "osstf-union-member-data-accessed-ransomware-attack",
+      "panasonic-canada-ransomware-attack",
+      "parkn-fly-customer-files-accessed",
+      "pc-plus-loyalty-accounts-accessed-and-points-stolen",
+      "phoenix-overpayment-reports-sent-wrong-federal-departments",
+      "phoenix-pay-system-exposed-federal-employees-information",
+      "pizza-pizza-online-checkout-information-potentially-accessed",
+      "region-waterloo-calendar-subscribers-email-addresses-exposed-through-website-vendor",
+      "renoworks-software-production-database-accessed",
+      "rocky-view-county-cybersecurity-incident",
+      "rural-municipality-gimli-cyberattack",
+      "simcoe-muskoka-district-health-unit-email-phishing-breach",
+      "sleeman-breweries-unauthorized-access",
+      "sleep-country-canada-customer-information-taken",
+      "somerset-west-community-health-centre-client-and-staff-data-taken",
+      "stelia-north-america-cybersecurity-incident",
+      "sunnybrook-health-sciences-centre-data-stolen",
+      "sunwing-check-system-hacked-through-supplier-airline-choice",
+      "tops-telecommunications-phone-systems-attacked",
+      "town-hinton-ransomware-attack",
+      "town-whitecourt-incident-involving-vendor",
+      "township-langley-website-calendar-subscribers-data-potentially-exposed",
+      "trevi-customer-contact-and-order-details-exposed-through-yotpo-breach",
+      "universite-de-sherbrooke-server-cyberattack",
+      "university-waterloo-email-server-breach",
+      "upper-canada-district-school-board-data-theft",
+      "ville-de-saint-pascal-cybersecurity-incident",
+      "waterloo-region-district-school-board-cyberattack",
+      "waterloo-regional-health-network-patient-reports-potentially-exposed-through-provider",
+      "wcb-nova-scotia-data-taken",
+      "wilderness-seaplanes-passenger-data-exposed-through-reservation-system-vendor",
+      "windsor-essex-childrens-aid-society-cyber-incident",
+      "yamaha-canada-music-data-theft",
+      "york-region-district-school-board-cyber-incident"
+    ],
     "revised": [],
     "removed": []
   },
   "records": [
+    {
+      "organization_incident": "City of Sault Ste. Marie property tax portal data taken in ransomware incident",
+      "disclosed": "2026-12-22",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Under investigation",
+      "summary": "The city said on December 22, 2026 that an unauthorized third party exploited a vulnerability in a Microsoft web server hosting Virtual City Hall, its online property tax service, and extracted personal information of some users. The city became aware of the incident on December 21. The information was in web server log files from 2019, 2021, 2022 and 2024. A notice to users says it may include login usernames, encrypted passwords, names, mailing addresses, telephone numbers and assessment roll numbers. The city said the attackers encrypted the information in the logs, left a ransomware message and threatened to publish the data. It has not said how many people are affected or which vulnerability was used. It reported the incident to the Information and Privacy Commissioner of Ontario and the Canadian Centre for Cyber Security.",
+      "sources": [
+        "https://saultstemarie.ca/city-takes-immediate-action-following-cybersecurity-incident/",
+        "https://www.sootoday.com/local-news/city-of-sault-ste-marie-hit-by-cybersecurity-breach-13163184"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-sault-ste-marie-property-tax-portal-data-taken-ransomware-incident",
+      "record_updated": "2026-12-22",
+      "id": "city-sault-ste-marie-property-tax-portal-data-taken-ransomware-incident"
+    },
+    {
+      "organization_incident": "Canadian Blood Services network intrusion",
+      "disclosed": "2026-12-22",
+      "sector": "Health care",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Canadian Blood Services said on December 22, 2026 that technical issues found on December 21 were caused by unauthorized access to its network. It took a number of systems offline, which made online appointment booking unavailable. Donor centres stayed open. The organization said it had no evidence that any information had been misused, and that its investigation was at an early stage. It has not said whether donor information was accessed or copied.",
+      "sources": [
+        "https://at.blood.ca/updates/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/canadian-blood-services-network-intrusion",
+      "record_updated": "2026-12-22",
+      "id": "canadian-blood-services-network-intrusion"
+    },
+    {
+      "organization_incident": "Township of Langley website calendar subscribers’ data potentially exposed",
+      "disclosed": "2026-12-20",
+      "sector": "Government",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "Under investigation",
+      "summary": "The Township of Langley said the company that hosted its website found unauthorized activity on the site’s digital calendar platform on November 3, 2026. First names, last names and email addresses of calendar email subscribers were potentially exposed. The township said it would email everyone who could be affected. It notified the Office of the Information and Privacy Commissioner for British Columbia and has since replaced the provider.",
+      "sources": [
+        "https://fraservalleytoday.ca/2026/12/20/cybersecurity-incident-in-langley/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/township-langley-website-calendar-subscribers-data-potentially-exposed",
+      "record_updated": "2026-12-22",
+      "id": "township-langley-website-calendar-subscribers-data-potentially-exposed"
+    },
+    {
+      "organization_incident": "Sleep Country Canada customer information taken",
+      "disclosed": "2026-12-19",
+      "sector": "Retail",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Sleep Country Canada told customers in December 2026 that certain personal information was taken in a security breach, CityNews reported. The number of people affected has not been confirmed in this record.",
+      "sources": [
+        "https://toronto.citynews.ca/2026/12/19/sleep-country-security-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/sleep-country-canada-customer-information-taken",
+      "record_updated": "2026-12-22",
+      "id": "sleep-country-canada-customer-information-taken"
+    },
+    {
+      "organization_incident": "Wilderness Seaplanes passenger data exposed through a reservation system vendor",
+      "disclosed": "2026-12-18",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Wilderness Seaplanes, based in Port Hardy, said its reservation system provider, Intelisys, was breached by hackers. The compromised information includes names, email addresses, phone numbers, home addresses and dates of birth tied to past and future reservations. The airline said it does not store customers’ credit card information.",
+      "sources": [
+        "https://cheknews.ca/wilderness-seaplanes-customers-affected-by-data-breach-involving-reservation-system-1370775/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/wilderness-seaplanes-passenger-data-exposed-through-reservation-system-vendor",
+      "record_updated": "2026-12-22",
+      "id": "wilderness-seaplanes-passenger-data-exposed-through-reservation-system-vendor"
+    },
+    {
+      "organization_incident": "Avee Health patient information copied",
+      "disclosed": "2026-12-18",
+      "sector": "Health care",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Avicenna Digital Health Corp., which operates as Avee Health, said patient information was accessed and copied from its systems without authorization on December 17, 2026. The information potentially affected may include names, contact details, dates of birth, health insurance information, prescription information and other information contained in medical records. The company restored its systems from backups and said affected people would receive specific notices.",
+      "sources": [
+        "https://www.avee.health/security-notice-dec-2026"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/avee-health-patient-information-copied",
+      "record_updated": "2026-12-22",
+      "id": "avee-health-patient-information-copied"
+    },
+    {
+      "organization_incident": "Trévi customer contact and order details exposed through Yotpo breach",
+      "disclosed": "2026-12-17",
+      "sector": "Retail",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Pool and spa retailer Trévi told customers on December 17, 2026 that contact and order-related details were exposed in the breach at its technology supplier Yotpo. The company said banking and government identification data were not taken and its own systems were not affected.",
+      "sources": [
+        "https://www.ipcrime.com/2026/12/20/canada-yotpo-indigo-trevi-endy-casper-customer-data-breach-december-2026"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/trevi-customer-contact-and-order-details-exposed-through-yotpo-breach",
+      "record_updated": "2026-12-22",
+      "id": "trevi-customer-contact-and-order-details-exposed-through-yotpo-breach"
+    },
+    {
+      "organization_incident": "Renoworks Software production database accessed",
+      "disclosed": "2026-12-17",
+      "sector": "Technology",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Renoworks Software said someone gained unauthorized access to a production environment and a database hosted on Amazon Web Services, starting no later than October 2, 2026. On December 8, a large volume of user files and project records was staged for removal. The company is treating that data as potentially taken, but has not verified whether any was transferred, what types of data are involved or how many people may be affected.",
+      "sources": [
+        "https://money.tmx.com/en/quote/RW/news/8086371368369577"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/renoworks-software-production-database-accessed",
+      "record_updated": "2026-12-22",
+      "id": "renoworks-software-production-database-accessed"
+    },
+    {
+      "organization_incident": "Leon’s Furniture cybersecurity incident",
+      "disclosed": "2026-12-17",
+      "sector": "Retail",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Leon’s Furniture Limited, which also owns The Brick, said it detected unauthorized activity in part of its IT environment on November 27, 2026. It took in-store and distribution centre systems offline, which disrupted Black Friday weekend sales. Systems were fully operational by December 1. The company said its investigation had found no evidence that customer personal information was accessed.",
+      "sources": [
+        "https://money.tmx.com/en/quote/LNF/news/6582566923939300"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/leons-furniture-cybersecurity-incident",
+      "record_updated": "2026-12-22",
+      "id": "leons-furniture-cybersecurity-incident"
+    },
+    {
+      "organization_incident": "Government of Nova Scotia internal system accessed",
+      "disclosed": "2026-12-17",
+      "sector": "Government",
+      "province_or_territory": "Nova Scotia",
+      "users_affected": null,
+      "cause": "Phishing",
+      "status": "Under investigation",
+      "summary": "The Nova Scotia government said an attacker posing as IT support misled a public-sector employee into clicking a link on November 30, 2026, and gained access to an internal government system. The province said the documents taken contained operational data and that, based on the investigation to date, no personal information was taken. Nova Scotia Health and IWK Health were still working to determine whether health information was accessed or copied. People claiming to represent a ransomware group contacted the government.",
+      "sources": [
+        "https://news.novascotia.ca/en/2026/12/17/government-responding-cyberattack"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/government-nova-scotia-internal-system-accessed",
+      "record_updated": "2026-12-22",
+      "id": "government-nova-scotia-internal-system-accessed"
+    },
     {
       "organization_incident": "Énergir customer portal breach",
       "disclosed": "2026-12-17",
@@ -94,6 +345,38 @@
       "id": "sault-ste-marie-police-service-auction-user-names-possibly-accessed-through-website"
     },
     {
+      "organization_incident": "Rocky View County cybersecurity incident",
+      "disclosed": "2026-12-16",
+      "sector": "Government",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Rocky View County said a cybersecurity incident affecting some of its IT systems began late on December 13, 2026. Mapping, building, tax and other online services were disrupted, and as of December 19 the county could not process payments in person or online. External specialists are investigating. The county’s notice does not say whether personal information was affected.",
+      "sources": [
+        "https://www.rockyview.ca/alerts/service-disruption"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/rocky-view-county-cybersecurity-incident",
+      "record_updated": "2026-12-22",
+      "id": "rocky-view-county-cybersecurity-incident"
+    },
+    {
+      "organization_incident": "Imperial Oil Esso and Mobil gift cards compromised through a provider",
+      "disclosed": "2026-12-16",
+      "sector": "Energy and utilities",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "Under investigation",
+      "summary": "Imperial Oil said on December 16, 2026 that a cybersecurity incident at its third-party gift card provider compromised some activated Esso and Mobil gift cards. Redemptions, new activations and online balance checks were suspended. Imperial said initial investigations found no sign that personal payment or customer contact information was compromised. It has not named the provider or said how many cards were affected.",
+      "sources": [
+        "https://www.cbc.ca/news/business/imperial-esso-mobil-giftcards-cybersecurity-incident-9.7465996"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/imperial-oil-esso-and-mobil-gift-cards-compromised-through-provider",
+      "record_updated": "2026-12-22",
+      "id": "imperial-oil-esso-and-mobil-gift-cards-compromised-through-provider"
+    },
+    {
       "organization_incident": "Government of Alberta personal information accessed in IT systems breach",
       "disclosed": "2026-12-16",
       "sector": "Government",
@@ -110,6 +393,22 @@
       "url": "https://cybersecuritynews.ca/breaches/government-alberta-personal-information-accessed-it-systems-breach",
       "record_updated": "2026-12-17",
       "id": "government-alberta-personal-information-accessed-it-systems-breach"
+    },
+    {
+      "organization_incident": "Busters Towing cybersecurity incident",
+      "disclosed": "2026-12-16",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Busters Towing, the City of Vancouver’s towing and impound contractor, told theBreaker on December 16, 2026 that it was aware of a cybersecurity incident and working to address it. It gave no further details. The company has not said what kind of attack it was or whether any information was affected.",
+      "sources": [
+        "https://bobmackin.substack.com/p/exclusive-busters-towing-confirms"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/busters-towing-cybersecurity-incident",
+      "record_updated": "2026-12-22",
+      "id": "busters-towing-cybersecurity-incident"
     },
     {
       "organization_incident": "Willful customer details accessed through an email design provider",
@@ -129,6 +428,22 @@
       "id": "willful-customer-details-accessed-through-email-design-provider"
     },
     {
+      "organization_incident": "Town of Whitecourt incident involving a vendor",
+      "disclosed": "2026-12-15",
+      "sector": "Government",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "Under investigation",
+      "summary": "The Town of Whitecourt said a cybersecurity incident involving a third-party vendor was detected on December 11, 2026. The town disabled its programs and applications, which stopped online payments and delayed December utility bills. Water, utilities and emergency services were not affected. The town said it did not yet know whether any data was affected.",
+      "sources": [
+        "https://www.ctvnews.ca/edmonton/article/cybersecurity-incident-leaves-whitecourts-online-services-offline/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/town-whitecourt-incident-involving-vendor",
+      "record_updated": "2026-12-22",
+      "id": "town-whitecourt-incident-involving-vendor"
+    },
+    {
       "organization_incident": "Indigo customer contact data accessed through reviews provider Yotpo",
       "disclosed": "2026-12-15",
       "sector": "Retail",
@@ -146,6 +461,70 @@
       "id": "indigo-customer-contact-data-accessed-through-reviews-provider-yotpo"
     },
     {
+      "organization_incident": "Region of Waterloo calendar subscribers’ email addresses exposed through a website vendor",
+      "disclosed": "2026-12-14",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": 19000,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "The Region of Waterloo told people who had signed up for its online calendar that their information may have been exposed in a breach at iCreate, the vendor that ran the platform. The region’s notice first referred to names and email addresses. Its later statement said the breach was limited to usernames and email addresses. About 19,000 people were affected, according to published reports.",
+      "sources": [
+        "https://www.cbc.ca/news/canada/kitchener-waterloo/data-breach-calendar-region-waterloo-9.7461065"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/region-waterloo-calendar-subscribers-email-addresses-exposed-through-website-vendor",
+      "record_updated": "2026-12-22",
+      "id": "region-waterloo-calendar-subscribers-email-addresses-exposed-through-website-vendor"
+    },
+    {
+      "organization_incident": "The North West Company prepaid card information potentially accessed through a provider",
+      "disclosed": "2026-12-14",
+      "sector": "Retail",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "The North West Company said an unauthorized person gained access to the system behind its We Financial prepaid card website and mobile app (WeGo), which a third-party provider operates. Contact information, card details and certain account and transaction information of registered users may have been accessed. PINs are not stored in the service. Possible unauthorized activity was found on a small number of accounts, and those cards were blocked. The provider notified the company on December 8, 2026.",
+      "sources": [
+        "https://money.tmx.com/en/quote/NWC/news/5335376804819958"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/north-west-company-prepaid-card-information-potentially-accessed-through-provider",
+      "record_updated": "2026-12-22",
+      "id": "north-west-company-prepaid-card-information-potentially-accessed-through-provider"
+    },
+    {
+      "organization_incident": "Moneris merchant applications accessed",
+      "disclosed": "2026-12-14",
+      "sector": "Finance and insurance",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Payment processor Moneris said in December 2026 that it had identified unauthorized access to a limited number of applications used by employees and a small portion of merchants and partners. It took its portals offline as a precaution. Moneris told CHCH News that certain merchant information and a very limited amount of consumer payment card and contact information were obtained by an unauthorized third party. It said its core payment processing was not affected.",
+      "sources": [
+        "https://www.chch.com/chch-news/prolonged-disruptions-at-moneris-expose-local-need-to-improve-cybersecurity/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/moneris-merchant-applications-accessed",
+      "record_updated": "2026-12-22",
+      "id": "moneris-merchant-applications-accessed"
+    },
+    {
+      "organization_incident": "City of West Kelowna servers breached",
+      "disclosed": "2026-12-14",
+      "sector": "Government",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The City of West Kelowna said a cybersecurity breach using AI tools reached its web servers and its internal network and application servers. It shut down the affected servers, taking its mapping, development application, property tax and utility billing services offline. The city said there was no indication that data or personal information had been compromised.",
+      "sources": [
+        "https://www.westkelownacity.ca/news/posts/west-kelowna-s-online-services-impacted-due-to-cybersecurity-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-west-kelowna-servers-breached",
+      "record_updated": "2026-12-22",
+      "id": "city-west-kelowna-servers-breached"
+    },
+    {
       "organization_incident": "Flair Airlines passenger records accessed through a booking system vendor",
       "disclosed": "2026-12-13",
       "sector": "Transportation and logistics",
@@ -160,6 +539,22 @@
       "url": "https://cybersecuritynews.ca/breaches/flair-airlines-passenger-records-accessed-through-booking-system-vendor",
       "record_updated": "2026-12-15",
       "id": "flair-airlines-passenger-records-accessed-through-booking-system-vendor"
+    },
+    {
+      "organization_incident": "CBC/Radio-Canada account holder email addresses taken from an email provider",
+      "disclosed": "2026-12-11",
+      "sector": "Other",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "Confirmed",
+      "summary": "CBC/Radio-Canada said a malicious actor gained access on December 2, 2026 to an email delivery provider it uses to send messages to account holders. The attacker retrieved a limited number of email addresses and sent phishing emails. The broadcaster said its own systems were not breached.",
+      "sources": [
+        "https://broadcastdialogue.com/cbc-radio-canada-confirms-email-breach-and-phishing-campaign/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/cbcradio-canada-account-holder-email-addresses-taken-email-provider",
+      "record_updated": "2026-12-22",
+      "id": "cbcradio-canada-account-holder-email-addresses-taken-email-provider"
     },
     {
       "organization_incident": "McMaster University personal information posted online",
@@ -212,6 +607,22 @@
       "id": "cmha-across-manitoba-client-records-copied"
     },
     {
+      "organization_incident": "WCB Nova Scotia data taken",
+      "disclosed": "2026-12-09",
+      "sector": "Government",
+      "province_or_territory": "Nova Scotia",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The Workers’ Compensation Board of Nova Scotia said it became aware of a data breach on December 8, 2026. On December 15 it confirmed that data, including some personal information, was taken from part of its IT environment. It is still determining what the files contain and said it would notify affected people once that work is complete. Its systems remained operational.",
+      "sources": [
+        "https://www.wcb.ns.ca/news/2026/wcb-nova-scotia-advises-data-breach"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/wcb-nova-scotia-data-taken",
+      "record_updated": "2026-12-22",
+      "id": "wcb-nova-scotia-data-taken"
+    },
+    {
       "organization_incident": "Staples Canada online store (staples.ca) breached",
       "disclosed": "2026-12-08",
       "sector": "Retail",
@@ -227,6 +638,22 @@
       "url": "https://cybersecuritynews.ca/breaches/staples-canada-online-store-staplesca-breached",
       "record_updated": "2026-12-15",
       "id": "staples-canada-online-store-staplesca-breached"
+    },
+    {
+      "organization_incident": "Collingwood General and Marine Hospital staff information copied",
+      "disclosed": "2026-12-08",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Collingwood General and Marine Hospital said an unauthorized individual gained access to a portion of its internal document management system on November 25, 2026. Information was copied, including personal information of some hospital team members. The hospital said it had not identified any personal health information among the copied files. It notified the Information and Privacy Commissioner of Ontario.",
+      "sources": [
+        "https://cgmh.on.ca/news-article/cybersecurity-incident"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/collingwood-general-and-marine-hospital-staff-information-copied",
+      "record_updated": "2026-12-22",
+      "id": "collingwood-general-and-marine-hospital-staff-information-copied"
     },
     {
       "organization_incident": "Nestlé global data breach (Canadian impact not confirmed)",
@@ -279,6 +706,22 @@
       "id": "interac-administrative-reporting-tools-accessed"
     },
     {
+      "organization_incident": "Université de Sherbrooke server cyberattack",
+      "disclosed": "2026-12-04",
+      "sector": "Education",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The Université de Sherbrooke said a cyberattack detected on November 27, 2026 targeted a single server. It suspended or limited several IT services as a precaution and asked some people to change their passwords. On December 8 it said the incident was contained and there was no indication so far that confidential data was compromised.",
+      "sources": [
+        "https://ici.radio-canada.ca/article/info/2305451/udes-cyberattaque-informatique-services-prevention"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/universite-de-sherbrooke-server-cyberattack",
+      "record_updated": "2026-12-22",
+      "id": "universite-de-sherbrooke-server-cyberattack"
+    },
+    {
       "organization_incident": "IRCC employee access-card system breach",
       "disclosed": "2026-12-04",
       "sector": "Government",
@@ -294,6 +737,54 @@
       "url": "https://cybersecuritynews.ca/breaches/ircc-employee-access-card-system-breach",
       "record_updated": "2026-12-15",
       "id": "ircc-employee-access-card-system-breach"
+    },
+    {
+      "organization_incident": "Bitcoin Well customer data exposed",
+      "disclosed": "2026-12-04",
+      "sector": "Finance and insurance",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Bitcoin Well said an attacker accessed some of its cloud infrastructure and databases on December 3, 2026. Exposed customer data included names, addresses, phone numbers, ID types and ID numbers. The company said bitcoin transaction history and addresses were not exposed and no customer funds were lost. About 1.56 bitcoin, worth roughly $100,000, was taken from the company’s own holdings.",
+      "sources": [
+        "https://www.thenewswire.com/press-releases/1k6WF5GXd-bitcoin-well-announces-cyber-security-incident.html"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/bitcoin-well-customer-data-exposed",
+      "record_updated": "2026-12-22",
+      "id": "bitcoin-well-customer-data-exposed"
+    },
+    {
+      "organization_incident": "TOPS Telecommunications phone systems attacked",
+      "disclosed": "2026-12-03",
+      "sector": "Telecommunications",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "Under investigation",
+      "summary": "TOPS Telecommunications of Kelowna said an attack on November 29 and 30, 2026 exploited a previously undisclosed vulnerability in a vendor’s phone system software. It disrupted phone service for business customers in the Thompson-Okanagan region. The company said AI agents carried out the attack, which is its own assessment. No theft of customer data has been reported.",
+      "sources": [
+        "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/tops-telecommunications-phone-systems-attacked",
+      "record_updated": "2026-12-22",
+      "id": "tops-telecommunications-phone-systems-attacked"
+    },
+    {
+      "organization_incident": "Les libraires customer invoices accessed",
+      "disclosed": "2026-12-03",
+      "sector": "Retail",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Unpatched vulnerability",
+      "status": "People notified",
+      "summary": "Les libraires, a cooperative of independent Quebec bookstores, said an unauthorized third party accessed some invoices on leslibraires.ca between December 2 and 3, 2026. They relate to orders placed before May 2023 from accounts that are still active. Names, email addresses, phone numbers, billing and delivery addresses, book titles and order notes may have been viewed or copied. Credit card numbers and passwords were not accessible. The cooperative fixed the vulnerability and notified the Quebec and federal privacy regulators. Its notice is undated, so the date shown is when the incident was discovered.",
+      "sources": [
+        "https://www.leslibraires.ca/cybersecurite-decembre-2026"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/les-libraires-customer-invoices-accessed",
+      "record_updated": "2026-12-22",
+      "id": "les-libraires-customer-invoices-accessed"
     },
     {
       "organization_incident": "The Globe and Mail subscriber contact data accessed",
@@ -328,6 +819,22 @@
       "url": "https://cybersecuritynews.ca/breaches/doordash-canadian-customer-contact-data-exposed",
       "record_updated": "2026-12-06",
       "id": "doordash-canadian-customer-contact-data-exposed"
+    },
+    {
+      "organization_incident": "Pizza Pizza online checkout information potentially accessed",
+      "disclosed": "2026-11-30",
+      "sector": "Retail",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Pizza Pizza told customers that an outside party may have accessed checkout information from orders placed on pizzapizza.ca and pizza73.com between October 28 and November 23, 2026. It may have included payment card numbers, expiry dates, security codes, names, mailing and email addresses and phone numbers. The company said it found no unauthorized access to its customer databases or stored account passwords.",
+      "sources": [
+        "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/pizza-pizza-notifies-customers-of-breach-possibly-affecting-checkout-info/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/pizza-pizza-online-checkout-information-potentially-accessed",
+      "record_updated": "2026-12-22",
+      "id": "pizza-pizza-online-checkout-information-potentially-accessed"
     },
     {
       "organization_incident": "Global Affairs Canada export permit system (NEXCOL) breached",
@@ -433,6 +940,22 @@
       "id": "bell-canada-enterprise-customer-data-stolen"
     },
     {
+      "organization_incident": "Ville de Saint-Pascal cybersecurity incident",
+      "disclosed": "2026-11-18",
+      "sector": "Government",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The Quebec town of Saint-Pascal said a cybersecurity incident on November 10, 2026 affected its servers, with minor effects on services. It hired specialists and informed police. The town said nothing in the investigation so far indicated a data leak.",
+      "sources": [
+        "https://leplacoteux.com/incident-de-cybersecurite-a-la-ville-de-saint-pascal/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/ville-de-saint-pascal-cybersecurity-incident",
+      "record_updated": "2026-12-22",
+      "id": "ville-de-saint-pascal-cybersecurity-incident"
+    },
+    {
       "organization_incident": "KPMG Canada client tax documents accessed",
       "disclosed": "2026-11-18",
       "sector": "Finance and insurance",
@@ -448,6 +971,22 @@
       "url": "https://cybersecuritynews.ca/breaches/kpmg-canada-client-tax-documents-accessed",
       "record_updated": "2026-11-22",
       "id": "kpmg-canada-client-tax-documents-accessed"
+    },
+    {
+      "organization_incident": "Sunnybrook Health Sciences Centre data stolen",
+      "disclosed": "2026-11-12",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Sunnybrook Health Sciences Centre in Toronto said it was alerted on October 29, 2026 to unauthorized access to a portion of its network. It confirmed that data was stolen, including some personal health information. The hospital was still identifying who was affected and what was taken. It reported the incident to police and the Information and Privacy Commissioner of Ontario. Patient care continued without interruption.",
+      "sources": [
+        "https://sunnybrook.ca/2026/11/cyber-investigation/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/sunnybrook-health-sciences-centre-data-stolen",
+      "record_updated": "2026-12-22",
+      "id": "sunnybrook-health-sciences-centre-data-stolen"
     },
     {
       "organization_incident": "oxio customer data exposed through an account management vendor",
@@ -550,6 +1089,22 @@
       "url": "https://cybersecuritynews.ca/breaches/bay-street-law-firms-breached-phishing-campaign",
       "record_updated": "2026-11-22",
       "id": "bay-street-law-firms-breached-phishing-campaign"
+    },
+    {
+      "organization_incident": "Garden Valley School Division cybersecurity incident",
+      "disclosed": "2026-10-30",
+      "sector": "Education",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Garden Valley School Division in Winkler said network disruptions that began on October 25, 2026 were caused by a cybersecurity incident. It took systems offline and hired outside experts. It was still assessing whether any data was compromised and said it would notify people if personal information was affected.",
+      "sources": [
+        "https://pembinavalleyonline.com/articles/garden-valley-school-division-confirms-cybersecurity-incident"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/garden-valley-school-division-cybersecurity-incident",
+      "record_updated": "2026-12-22",
+      "id": "garden-valley-school-division-cybersecurity-incident"
     },
     {
       "organization_incident": "Hydro-Québec customer accounts accessed with reused passwords",
@@ -671,6 +1226,54 @@
       "id": "canadian-mennonite-university-tax-records-stolen"
     },
     {
+      "organization_incident": "Health PEI file with health card information accessed through a provider",
+      "disclosed": "2026-09-28",
+      "sector": "Health care",
+      "province_or_territory": "Prince Edward Island",
+      "users_affected": 234000,
+      "cause": "Supplier or third party",
+      "status": "Confirmed",
+      "summary": "Health PEI said an unauthorized person accessed a file, created in 2011, in an incident at a company that provides services to it. The file included names, birth dates, death dates, genders, personal health numbers and Medicare eligibility information. It may cover people who had a provincial health card in or before 2011, and non-residents who received health services in the province between 2008 and 2011. Up to 234,000 people may be affected, CityNews reported. Health PEI said it believed the risk of misuse was low.",
+      "sources": [
+        "https://www.ctvnews.ca/atlantic/prince-edward-island/article/health-pei-says-unauthorized-person-accessed-file-from-2011-in-cybersecurity-incident/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/health-pei-file-health-card-information-accessed-through-provider",
+      "record_updated": "2026-12-22",
+      "id": "health-pei-file-health-card-information-accessed-through-provider"
+    },
+    {
+      "organization_incident": "Lakewood Medical Centre ransomware attack",
+      "disclosed": "2026-09-23",
+      "sector": "Health care",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "People notified",
+      "summary": "Lakewood Medical Centre in Winnipeg said ransomware affected a server on or about September 8, 2026. The server held an older electronic medical record system. The clinic found unauthorized access to certain patient information. It may have included names, Manitoba health numbers, medical history, clinical notes, diagnoses, medications and test information.",
+      "sources": [
+        "https://www.lakewoodmedical.ca/lakewoodnews"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/lakewood-medical-centre-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "lakewood-medical-centre-ransomware-attack"
+    },
+    {
+      "organization_incident": "National Capital Commission website database accessed",
+      "disclosed": "2026-09-22",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "The National Capital Commission said an unauthorized party accessed information in its website database. It confirmed the breach on August 28, 2026. The affected information may include names, email addresses, mailing addresses and telephone numbers submitted through the website. The commission said it was not aware of any misuse.",
+      "sources": [
+        "https://ncc-ccn.gc.ca/news/notice-of-privacy-breach"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/national-capital-commission-website-database-accessed",
+      "record_updated": "2026-12-22",
+      "id": "national-capital-commission-website-database-accessed"
+    },
+    {
       "organization_incident": "Burnaby School District ransomware attack",
       "disclosed": "2026-09-21",
       "sector": "Education",
@@ -686,6 +1289,22 @@
       "url": "https://cybersecuritynews.ca/breaches/burnaby-school-district-ransomware-attack",
       "record_updated": "2026-11-22",
       "id": "burnaby-school-district-ransomware-attack"
+    },
+    {
+      "organization_incident": "Metrobus internal network cybersecurity incident",
+      "disclosed": "2026-09-18",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "Newfoundland and Labrador",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Metrobus, the public transit service in St. John’s, said it identified a cybersecurity incident on its internal network on September 15, 2026. It knocked out the vehicle location system that feeds real-time bus information. Bus service was not affected. The full impact was still being assessed.",
+      "sources": [
+        "https://ntv.ca/news/metrobus-reports-cybersecurity-incident-on-its-internal-network/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/metrobus-internal-network-cybersecurity-incident",
+      "record_updated": "2026-12-22",
+      "id": "metrobus-internal-network-cybersecurity-incident"
     },
     {
       "organization_incident": "Nipigon District Memorial Hospital patient files stolen",
@@ -722,6 +1341,22 @@
       "id": "telus-customer-accounts-taken-over"
     },
     {
+      "organization_incident": "Communauto customer records downloaded by an employee",
+      "disclosed": "2026-09-14",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Insider",
+      "status": "People notified",
+      "summary": "Car-sharing company Communauto said an employee used an unauthorized script to access and download customer records on the night of September 3 to 4, 2026. About 2 per cent of members were affected. The information included names, addresses and driver’s licence numbers. Passwords and payment information were not affected. Police seized the employee’s computer equipment.",
+      "sources": [
+        "https://www.lapresse.ca/actualites/2026-09-14/2-des-usagers-seraient-concernes/fuite-de-donnees-personnelles-evitee-de-justesse-chez-communauto.php"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/communauto-customer-records-downloaded-employee",
+      "record_updated": "2026-12-22",
+      "id": "communauto-customer-records-downloaded-employee"
+    },
+    {
       "organization_incident": "Ontario court files taken in the C-Track breach",
       "disclosed": "2026-09-02",
       "sector": "Government",
@@ -756,6 +1391,22 @@
       "id": "idscannet-breach-exposing-canadian-identity-document-scans"
     },
     {
+      "organization_incident": "Neopharm Labs employee information exposed in ransomware attack",
+      "disclosed": "2026-08-31",
+      "sector": "Health care",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "People notified",
+      "summary": "Neopharm Labs, a testing laboratory in Blainville, detected unauthorized activity in parts of its IT systems on July 15, 2026. It told current and former employees that the information affected may include contact details, payroll information and T4 slips, banking information, social insurance numbers, benefits information and medical or leave-related information. Published summaries of its notice say the attack was ransomware and that stolen data was posted online.",
+      "sources": [
+        "https://www.mass.gov/doc/2026-1673-neopharm-labs-inc/download"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/neopharm-labs-employee-information-exposed-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "neopharm-labs-employee-information-exposed-ransomware-attack"
+    },
+    {
       "organization_incident": "Eastlink cyberattack",
       "disclosed": "2026-08-29",
       "sector": "Telecommunications",
@@ -772,6 +1423,38 @@
       "url": "https://cybersecuritynews.ca/breaches/eastlink-cyberattack",
       "record_updated": "2026-12-06",
       "id": "eastlink-cyberattack"
+    },
+    {
+      "organization_incident": "Delta School District DeltaLearns website breached",
+      "disclosed": "2026-08-28",
+      "sector": "Education",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "The Delta School District told parents on August 28, 2026 about a cyberattack on its DeltaLearns.ca website, which it took offline on August 10. Personal information submitted through forms on the site may have been exposed.",
+      "sources": [
+        "https://www.delta-optimist.com/local-news/delta-school-district-reports-website-cyber-attack-12721085"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/delta-school-district-deltalearns-website-breached",
+      "record_updated": "2026-12-22",
+      "id": "delta-school-district-deltalearns-website-breached"
+    },
+    {
+      "organization_incident": "Windsor-Essex Children’s Aid Society cyber incident",
+      "disclosed": "2026-08-27",
+      "sector": "Non-profit",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The Windsor-Essex Children’s Aid Society said it discovered a cyber incident on August 6, 2026. It notified police and the Information and Privacy Commissioner of Ontario. At the time of its statement, investigators had not determined whether any data was accessed or removed.",
+      "sources": [
+        "https://www.cbc.ca/news/canada/windsor/windsor-essex-childrens-aid-society-cyber-incident-9.7323100"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/windsor-essex-childrens-aid-society-cyber-incident",
+      "record_updated": "2026-12-22",
+      "id": "windsor-essex-childrens-aid-society-cyber-incident"
     },
     {
       "organization_incident": "Commission de la construction du Québec cyberattack",
@@ -856,6 +1539,22 @@
       "id": "health-sciences-centre-winnipeg-ransomware-attack"
     },
     {
+      "organization_incident": "CFLX community radio computer data taken",
+      "disclosed": "2026-08-06",
+      "sector": "Other",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Confirmed",
+      "summary": "CFLX 95.5, a community radio station in Sherbrooke, told Radio-Canada that its computer data was stolen in a cyberattack in early August 2026. It was the second attack on the station in less than a year. The report does not say whether personal information was affected.",
+      "sources": [
+        "https://ici.radio-canada.ca/nouvelle/2273979/cyberattaque-radio-cflx-deuxieme"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/cflx-community-radio-computer-data-taken",
+      "record_updated": "2026-12-22",
+      "id": "cflx-community-radio-computer-data-taken"
+    },
+    {
       "organization_incident": "Coinkite website hack",
       "disclosed": "2026-07-30",
       "sector": "Technology",
@@ -872,6 +1571,22 @@
       "url": "https://cybersecuritynews.ca/breaches/coinkite-website-hack",
       "record_updated": "2026-12-06",
       "id": "coinkite-website-hack"
+    },
+    {
+      "organization_incident": "Montreal borough of Anjou computer system intrusion",
+      "disclosed": "2026-07-28",
+      "sector": "Government",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The Montreal borough of Anjou said on July 28, 2026 that an intrusion into its computer system had disrupted operations, including phone services, since the previous Thursday. It hired a specialized firm to investigate and filed a complaint with Montreal police. The notice does not say whether personal information was affected.",
+      "sources": [
+        "https://montreal.ca/communiques-de-presse/larrondissement-danjou-touche-par-une-intrusion-dans-son-systeme-informatique"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/montreal-borough-anjou-computer-system-intrusion",
+      "record_updated": "2026-12-22",
+      "id": "montreal-borough-anjou-computer-system-intrusion"
     },
     {
       "organization_incident": "Colliers cyberattack",
@@ -940,6 +1655,22 @@
       "id": "loyalist-college-ransomware-attack"
     },
     {
+      "organization_incident": "City of Winkler cyberattack",
+      "disclosed": "2026-07-08",
+      "sector": "Government",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The City of Winkler said a cybersecurity incident in early July 2026 led it to isolate systems, lock down its phone and payment services and close city hall and other offices. It called in outside experts and police. At the time, the city had not determined whether employee, customer, utility or tax information was compromised.",
+      "sources": [
+        "https://www.pembinavalleyonline.com/articles/-winkler-cybersecurity-incident-prompts-phone-and-payment-system-lockdown"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-winkler-cyberattack",
+      "record_updated": "2026-12-22",
+      "id": "city-winkler-cyberattack"
+    },
+    {
       "organization_incident": "City of Belleville personal data published by mistake",
       "disclosed": "2026-07-07",
       "sector": "Government",
@@ -955,6 +1686,22 @@
       "url": "https://cybersecuritynews.ca/breaches/city-belleville-personal-data-published-mistake",
       "record_updated": "2026-12-06",
       "id": "city-belleville-personal-data-published-mistake"
+    },
+    {
+      "organization_incident": "Sleeman Breweries unauthorized access",
+      "disclosed": "2026-06-24",
+      "sector": "Other",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Sapporo Holdings, the Japanese owner of Guelph-based Sleeman Breweries, disclosed suspected unauthorized access to the brewer’s systems in June 2026. It shut down affected systems while it investigated. The disclosure did not say whether personal information was affected.",
+      "sources": [
+        "https://thecyberexpress.com/japan-cyberattacks-expose-hidden-risks/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/sleeman-breweries-unauthorized-access",
+      "record_updated": "2026-12-22",
+      "id": "sleeman-breweries-unauthorized-access"
     },
     {
       "organization_incident": "London Hydro customer portal breach",
@@ -1006,6 +1753,38 @@
       "id": "mount-royal-university-ransomware-attack"
     },
     {
+      "organization_incident": "Central East Correctional Centre security systems breach",
+      "disclosed": "2026-06-17",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Staff at the Central East Correctional Centre in Lindsay identified a breach related to its security systems on June 1, 2026. Servers were taken offline and operations were scaled back. Ontario Provincial Police were investigating. The Solicitor General’s office said the affected servers did not contain inmate information.",
+      "sources": [
+        "https://www.kawartha411.ca/2026/06/17/opp-investigating-server-security-systems-breach-at-lindsay-jail/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/central-east-correctional-centre-security-systems-breach",
+      "record_updated": "2026-12-22",
+      "id": "central-east-correctional-centre-security-systems-breach"
+    },
+    {
+      "organization_incident": "Kinsmen Foundation of Saskatchewan donor data accessed",
+      "disclosed": "2026-05-20",
+      "sector": "Non-profit",
+      "province_or_territory": "Saskatchewan",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "The Kinsmen Foundation, the charity behind Telemiracle, warned donors that unauthorized access to its systems may have exposed names, email addresses, phone numbers, home addresses and donation amounts. It said credit card and cheque processing systems were not affected. In August 2026, CTV News reported that the breach was more widespread than first thought.",
+      "sources": [
+        "https://www.ctvnews.ca/saskatoon/article/think-before-you-click-the-link-kinsmen-warns-hackers-nabbed-donor-data/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/kinsmen-foundation-saskatchewan-donor-data-accessed",
+      "record_updated": "2026-12-22",
+      "id": "kinsmen-foundation-saskatchewan-donor-data-accessed"
+    },
+    {
       "organization_incident": "Canvas (Instructure) breach at Canadian universities",
       "disclosed": "2026-05-01",
       "sector": "Education",
@@ -1023,6 +1802,22 @@
       "id": "canvas-instructure-breach-canadian-universities"
     },
     {
+      "organization_incident": "Somerset West Community Health Centre client and staff data taken",
+      "disclosed": "2026-04-30",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Somerset West Community Health Centre in Ottawa said an unauthorized third party accessed its systems and encrypted some file servers, and that personal and health information was taken. For clients of some programs it may include names, birth dates, addresses, driver’s licence and OHIP numbers, diagnoses, medications and test results. Former employees from 2021 onward may also be affected. The centre said there was no unauthorized access to its electronic medical records system. Its notice is undated, so the date shown is when the incident was discovered.",
+      "sources": [
+        "https://www.swchc.on.ca/cyber-incident"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/somerset-west-community-health-centre-client-and-staff-data-taken",
+      "record_updated": "2026-12-22",
+      "id": "somerset-west-community-health-centre-client-and-staff-data-taken"
+    },
+    {
       "organization_incident": "Alberta list of electors published online",
       "disclosed": "2026-04-30",
       "sector": "Government",
@@ -1038,6 +1833,38 @@
       "url": "https://cybersecuritynews.ca/breaches/alberta-list-electors-published-online",
       "record_updated": "2026-11-22",
       "id": "alberta-list-electors-published-online"
+    },
+    {
+      "organization_incident": "Stelia North America cybersecurity incident",
+      "disclosed": "2026-04-28",
+      "sector": "Other",
+      "province_or_territory": "Nova Scotia",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Stelia North America, an Airbus Atlantic subsidiary based in Nova Scotia, confirmed in April 2026 that it had detected a cybersecurity incident and isolated affected systems. It said the incident was contained to its own IT environment and that it was investigating claims made online by a third party. The Rhysida ransomware group had claimed to have stolen data. The company did not confirm that claim.",
+      "sources": [
+        "https://www.comparitech.com/news/stelia-aerospace-confirms-cyber-attack-on-north-american-systems-2-07-million-ransom-issued/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/stelia-north-america-cybersecurity-incident",
+      "record_updated": "2026-12-22",
+      "id": "stelia-north-america-cybersecurity-incident"
+    },
+    {
+      "organization_incident": "Rural Municipality of Gimli cyberattack",
+      "disclosed": "2026-04-28",
+      "sector": "Government",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Resolved",
+      "summary": "The Rural Municipality of Gimli said in April 2026 that a cybersecurity incident had affected its systems and left it unable to process bill payments. Systems were later restored. The municipality said the investigation found no evidence that residents’ personal or financial data was affected or misused.",
+      "sources": [
+        "https://mbnews101.ca/express-weekly/gimli-says-no-evidence-of-misuse-of-residents-data-from-cyberattack/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/rural-municipality-gimli-cyberattack",
+      "record_updated": "2026-12-22",
+      "id": "rural-municipality-gimli-cyberattack"
     },
     {
       "organization_incident": "Canada Life benefits data breach",
@@ -1106,6 +1933,22 @@
       "id": "westport-fuel-systems-network-intrusion"
     },
     {
+      "organization_incident": "CarePoint Health patient files stolen",
+      "disclosed": "2026-03-19",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "CarePoint Health in Mississauga confirmed that files with patient information were stolen after a threat actor contacted it on March 19, 2026. Depending on the program, exposed details may include names, addresses, phone numbers, health card numbers, birth dates, and service, assessment and clinical plan information. The organization reported the incident to police and the Information and Privacy Commissioner of Ontario. Its notice is undated, so the date shown is when it became aware of the incident.",
+      "sources": [
+        "https://www.carepointhealth.ca/cyber-alert"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/carepoint-health-patient-files-stolen",
+      "record_updated": "2026-12-22",
+      "id": "carepoint-health-patient-files-stolen"
+    },
+    {
       "organization_incident": "Freedom Mobile customer data accessed through a subcontractor (January 2026)",
       "disclosed": "2026-03-18",
       "sector": "Telecommunications",
@@ -1158,6 +2001,38 @@
       "id": "loblaw-customer-data-breach"
     },
     {
+      "organization_incident": "Middlesex-London Health Unit network breach",
+      "disclosed": "2026-03-06",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Confirmed",
+      "summary": "The Middlesex-London Health Unit said it discovered a cybersecurity incident on March 5, 2026 that took down phone lines and many software systems. It reported the incident to the Information and Privacy Commissioner of Ontario, the health ministry and police. A later public notice, no longer available at its original address, said an unauthorized party deployed malware and downloaded files containing personal health information.",
+      "sources": [
+        "https://www.healthunit.com/news/middlesex-london-health-unit-investigating-cybersecurity-incident/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/middlesex-london-health-unit-network-breach",
+      "record_updated": "2026-12-22",
+      "id": "middlesex-london-health-unit-network-breach"
+    },
+    {
+      "organization_incident": "Waterloo Regional Health Network patient reports potentially exposed through a provider",
+      "disclosed": "2026-02-20",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Waterloo Regional Health Network said a security incident at Ontario Health’s third-party network service provider affected its connection to Health Report Manager, which sends reports to patients’ doctors. Clinical information of up to 150,000 people who received care between April 2025 and January 2026 was potentially exposed. The network said it believed the likelihood that health information was affected was low. Its own systems were not affected.",
+      "sources": [
+        "https://www.wrhn.ca/news-stories/notice-of-security-incident"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/waterloo-regional-health-network-patient-reports-potentially-exposed-through-provider",
+      "record_updated": "2026-12-22",
+      "id": "waterloo-regional-health-network-patient-reports-potentially-exposed-through-provider"
+    },
+    {
       "organization_incident": "Eastern Townships School Board files published after cyberattack",
       "disclosed": "2026-02-17",
       "sector": "Education",
@@ -1189,6 +2064,22 @@
       "url": "https://cybersecuritynews.ca/breaches/canada-goose-customer-transaction-records-leaked",
       "record_updated": "2026-12-06",
       "id": "canada-goose-customer-transaction-records-leaked"
+    },
+    {
+      "organization_incident": "CHOC FM radio station ransomware attack",
+      "disclosed": "2026-02-15",
+      "sector": "Other",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Confirmed",
+      "summary": "CHOC FM 88.7 in Pont-Rouge went off the air after an attack on the evening of February 14, 2026 encrypted its computer systems. The station lost its audio files and found a message telling it to contact the attackers to recover its data. It later resumed regular operations. No theft of personal information was reported.",
+      "sources": [
+        "https://lactualite.com/actualites/la-station-de-radio-choc-fm-est-paralysee-par-une-cyberattaque/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/choc-fm-radio-station-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "choc-fm-radio-station-ransomware-attack"
     },
     {
       "organization_incident": "Ardene cyber incident",
@@ -1593,6 +2484,54 @@
       "id": "brunswick-health-group-patient-data-stolen"
     },
     {
+      "organization_incident": "Ganong Bros. ransomware attack",
+      "disclosed": "2025-03-13",
+      "sector": "Other",
+      "province_or_territory": "New Brunswick",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Under investigation",
+      "summary": "The St. Stephen chocolate maker found the attack on February 22, 2025. Production was disrupted and later restored. When the attack was reported, the company was still checking whether personal information was involved. The Play ransomware group listed Ganong as a victim.",
+      "sources": [
+        "https://chco.tv/ganong-in-st-stephen-hit-by-ransomware-cyber-attack/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/ganong-bros-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "ganong-bros-ransomware-attack"
+    },
+    {
+      "organization_incident": "City of Fort St. John network encrypted and data taken",
+      "disclosed": "2025-02-28",
+      "sector": "Government",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The city found on February 25, 2025 that an intruder had encrypted part of its network. On March 6 it said early evidence suggested a small subset of its data was taken, and that it was checking whether sensitive personal information was involved. Water, wastewater and emergency services were not affected.",
+      "sources": [
+        "https://www.fortstjohn.ca/local-government/news-and-notices/latest-news/cyber-incident-update-0"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-fort-st-john-network-encrypted-and-data-taken",
+      "record_updated": "2026-12-22",
+      "id": "city-fort-st-john-network-encrypted-and-data-taken"
+    },
+    {
+      "organization_incident": "Town of Hinton ransomware attack",
+      "disclosed": "2025-02-25",
+      "sector": "Government",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Resolved",
+      "summary": "An intruder got into the Alberta town's servers in a ransomware attack that began disrupting services on February 13, 2025. An outside investigation found no evidence that sensitive town or resident information was taken. The town said it did not pay.",
+      "sources": [
+        "https://www.hinton.ca/CivicSend/ViewMessage/Message/256459"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/town-hinton-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "town-hinton-ransomware-attack"
+    },
+    {
       "organization_incident": "Rainbow District School Board student and staff data stolen",
       "disclosed": "2025-02-07",
       "sector": "Education",
@@ -1608,6 +2547,22 @@
       "url": "https://cybersecuritynews.ca/breaches/rainbow-district-school-board-student-and-staff-data-stolen",
       "record_updated": "2026-12-15",
       "id": "rainbow-district-school-board-student-and-staff-data-stolen"
+    },
+    {
+      "organization_incident": "NB Liquor and Cannabis NB cyber incident",
+      "disclosed": "2025-01-09",
+      "sector": "Retail",
+      "province_or_territory": "New Brunswick",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Resolved",
+      "summary": "NB Liquor shut down its systems after finding anomalies on January 7, 2025. Its stores closed, then took only cash until January 19. The investigation found that an internal directory of business email addresses and phone numbers was accessed, but no personal or financial information. The corporation said it was not ransomware.",
+      "sources": [
+        "https://ctvnews.ca/atlantic/new-brunswick/article/no-personal-financial-information-accessed-in-cyber-event-nb-liquor"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/nb-liquor-and-cannabis-nb-cyber-incident",
+      "record_updated": "2026-12-22",
+      "id": "nb-liquor-and-cannabis-nb-cyber-incident"
     },
     {
       "organization_incident": "PowerSchool breach at Canadian school boards",
@@ -1627,6 +2582,22 @@
       "id": "powerschool-breach-canadian-school-boards"
     },
     {
+      "organization_incident": "Upper Canada District School Board data theft",
+      "disclosed": "2025-01-06",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Attackers stole information on current and former staff, students, parents and donors. For employees dating back to 1999 it includes social insurance numbers, bank account numbers and dates of birth. The eastern Ontario board said the attack was not linked to the PowerSchool breach.",
+      "sources": [
+        "https://www.ctvnews.ca/ottawa/brockville/article/personal-info-including-banking-details-exposed-in-ucdsb-data-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/upper-canada-district-school-board-data-theft",
+      "record_updated": "2026-12-22",
+      "id": "upper-canada-district-school-board-data-theft"
+    },
+    {
       "organization_incident": "Pembina Trails School Division ransomware attack",
       "disclosed": "2024-12-02",
       "sector": "Education",
@@ -1644,6 +2615,38 @@
       "id": "pembina-trails-school-division-ransomware-attack"
     },
     {
+      "organization_incident": "Conseil scolaire Viamonde student and staff data accessed",
+      "disclosed": "2024-11-19",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "The French-language public school board said a cyberattack that disrupted its phones and internet also breached personal information of all its students and of staff who worked there between 2002 and 2024.",
+      "sources": [
+        "https://www.cbc.ca/lite/story/1.7386640"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/conseil-scolaire-viamonde-student-and-staff-data-accessed",
+      "record_updated": "2026-12-22",
+      "id": "conseil-scolaire-viamonde-student-and-staff-data-accessed"
+    },
+    {
+      "organization_incident": "Canada Revenue Agency accounts hijacked with H&R Block filing credentials",
+      "disclosed": "2024-10-28",
+      "sector": "Government",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Stolen credentials",
+      "status": "Confirmed",
+      "summary": "Fraudsters used H&R Block Canada's filing credentials to get into hundreds of taxpayers' accounts during the 2024 tax season, change direct deposit details and claim false refunds. The agency said it lost $6.6 million. H&R Block said its own systems were not compromised and that the taxpayers were not its clients.",
+      "sources": [
+        "https://www.insauga.com/hackers-steal-6-6-m-through-false-caanda-revenue-agency-tax-returns/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/canada-revenue-agency-accounts-hijacked-hr-block-filing-credentials",
+      "record_updated": "2026-12-22",
+      "id": "canada-revenue-agency-accounts-hijacked-hr-block-filing-credentials"
+    },
+    {
       "organization_incident": "Calgary Public Library ransomware attack",
       "disclosed": "2024-10-11",
       "sector": "Government",
@@ -1659,6 +2662,22 @@
       "url": "https://cybersecuritynews.ca/breaches/calgary-public-library-ransomware-attack",
       "record_updated": "2026-12-15",
       "id": "calgary-public-library-ransomware-attack"
+    },
+    {
+      "organization_incident": "Park'N Fly customer files accessed",
+      "disclosed": "2024-08-26",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "Across Canada",
+      "users_affected": 1000000,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Park'N Fly said a third party got into its network through unauthorized remote VPN access between July 11 and 13, 2024, and reached about one million customer files. They may include names, email and mailing addresses, and Aeroplan and CAA numbers. The company said no passwords or payment card details were taken.",
+      "sources": [
+        "https://toronto.ctvnews.ca/park-n-fly-data-breach-included-personal-information-of-1m-canadian-customers-company-says-1.7014541"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/parkn-fly-customer-files-accessed",
+      "record_updated": "2026-12-22",
+      "id": "parkn-fly-customer-files-accessed"
     },
     {
       "organization_incident": "AutoCanada ransomware attack exposes employee data",
@@ -1692,6 +2711,54 @@
       "url": "https://cybersecuritynews.ca/breaches/quebec-ministry-cybersecurity-and-digital-affairs-public-servant-documents-taken-out",
       "record_updated": "2026-12-08",
       "id": "quebec-ministry-cybersecurity-and-digital-affairs-public-servant-documents-taken-out"
+    },
+    {
+      "organization_incident": "Halton Children's Aid Society ransomware attack",
+      "disclosed": "2024-08-02",
+      "sector": "Non-profit",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Confirmed",
+      "summary": "Ransomware encrypted the society's servers in February 2022. It argued that it did not have to notify anyone because no data was taken. Ontario's privacy commissioner disagreed and ordered it to post a public notice.",
+      "sources": [
+        "https://www.ipc.on.ca/en/cases-of-note/cyberattack-response-duty-notify-individuals-under-phipa-and-cyfsa"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/halton-childrens-aid-society-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "halton-childrens-aid-society-ransomware-attack"
+    },
+    {
+      "organization_incident": "Simcoe Muskoka District Health Unit email phishing breach",
+      "disclosed": "2024-07-05",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Phishing",
+      "status": "People notified",
+      "summary": "A phishing email in July 2022 gave an attacker one hour of access to an employee's email account. It held about 20,000 emails, including about 1,000 with personal health information. Ontario's privacy commissioner ruled in July 2024 that the health unit should have notified people sooner.",
+      "sources": [
+        "https://www.ipc.on.ca/en/cases-of-note/cyberattack-response-duty-notify-individuals-under-phipa-and-cyfsa"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/simcoe-muskoka-district-health-unit-email-phishing-breach",
+      "record_updated": "2026-12-22",
+      "id": "simcoe-muskoka-district-health-unit-email-phishing-breach"
+    },
+    {
+      "organization_incident": "Federated Co-operatives cyberattack",
+      "disclosed": "2024-06-27",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "A cyberattack shut down internal systems, websites and cardlock fuel stations at Co-op locations across Western Canada and left some grocery shelves short. On July 9, 2024, the co-operative said it was investigating online claims that its data had been copied. It had earlier said there was no evidence that consumer data was compromised.",
+      "sources": [
+        "https://ccentral.ca/federated-co-op-investigating-potential-data-leak-after-cyberattack-june"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/federated-co-operatives-cyberattack",
+      "record_updated": "2026-12-22",
+      "id": "federated-co-operatives-cyberattack"
     },
     {
       "organization_incident": "Toronto District School Board ransomware attack",
@@ -1779,6 +2846,22 @@
       "id": "british-columbia-government-e-mail-accounts-breached-suspected-state-actor"
     },
     {
+      "organization_incident": "BC Libraries Cooperative user data taken in extortion attempt",
+      "disclosed": "2024-04-29",
+      "sector": "Non-profit",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Unpatched vulnerability",
+      "status": "People notified",
+      "summary": "Someone exploited a known vulnerability in a new server and took email addresses and phone numbers of library users in British Columbia, then demanded payment on April 19, 2024. The co-operative did not pay. It said no passwords or message contents were taken.",
+      "sources": [
+        "https://fipa.bc.ca/b-c-library-co-op-seals-leak-after-hacker-obtained-data-demanded-ransom/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/bc-libraries-cooperative-user-data-taken-extortion-attempt",
+      "record_updated": "2026-12-22",
+      "id": "bc-libraries-cooperative-user-data-taken-extortion-attempt"
+    },
+    {
       "organization_incident": "London Drugs ransomware attack",
       "disclosed": "2024-04-28",
       "sector": "Retail",
@@ -1864,6 +2947,22 @@
       "url": "https://cybersecuritynews.ca/breaches/town-huntsville-ransomware-attack",
       "record_updated": "2026-12-08",
       "id": "town-huntsville-ransomware-attack"
+    },
+    {
+      "organization_incident": "Interior Health employee records found by RCMP",
+      "disclosed": "2024-03-07",
+      "sector": "Health care",
+      "province_or_territory": "British Columbia",
+      "users_affected": 20000,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Police found a document with more than 20,000 names, including current and former Interior Health employees who worked there between 2003 and 2009. It held dates of birth, social insurance numbers, home addresses and phone numbers. The health authority said it could not confirm where the information came from. No patient information was included.",
+      "sources": [
+        "https://www.interiorhealth.ca/media/2024-03-07/interior-health-looking-contact-employees-2003-2009"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/interior-health-employee-records-found-rcmp",
+      "record_updated": "2026-12-22",
+      "id": "interior-health-employee-records-found-rcmp"
     },
     {
       "organization_incident": "FINTRAC cyber incident (2024)",
@@ -2021,6 +3120,22 @@
       "id": "catalx-privacy-breach"
     },
     {
+      "organization_incident": "York Region District School Board cyber incident",
+      "disclosed": "2023-11-08",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "A cyberattack on November 8, 2023 took down the board's network. The board confirmed in December that data was compromised and sent notices to the people affected in June 2024. It said no family or student financial information was accessed.",
+      "sources": [
+        "https://www2.yrdsb.ca/cyber-incident-update"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/york-region-district-school-board-cyber-incident",
+      "record_updated": "2026-12-22",
+      "id": "york-region-district-school-board-cyber-incident"
+    },
+    {
       "organization_incident": "Toronto Public Library ransomware attack",
       "disclosed": "2023-10-28",
       "sector": "Government",
@@ -2089,6 +3204,22 @@
       "id": "federal-relocation-contractors-bgrs-and-sirva-breached"
     },
     {
+      "organization_incident": "Flair Airlines database credentials exposed on its website",
+      "disclosed": "2023-09-26",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Misconfiguration",
+      "status": "Confirmed",
+      "summary": "Cybernews researchers found that files on flyflair.com had exposed database and email credentials for at least seven months. One of the databases could be reached from the internet, which put passenger information at risk. The researchers did not report that anyone had used the credentials.",
+      "sources": [
+        "https://securityaffairs.com/151512/data-breach/canadian-flair-airlines-data-leak.html"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/flair-airlines-database-credentials-exposed-its-website",
+      "record_updated": "2026-12-22",
+      "id": "flair-airlines-database-credentials-exposed-its-website"
+    },
+    {
       "organization_incident": "BORN Ontario pregnancy and newborn registry (MOVEit) breach",
       "disclosed": "2023-09-25",
       "sector": "Health care",
@@ -2122,6 +3253,22 @@
       "url": "https://cybersecuritynews.ca/breaches/air-canada-employee-records-accessed",
       "record_updated": "2026-12-06",
       "id": "air-canada-employee-records-accessed"
+    },
+    {
+      "organization_incident": "City of North Bay customer accounts phishing breach",
+      "disclosed": "2023-09-13",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": 300,
+      "cause": "Phishing",
+      "status": "People notified",
+      "summary": "A phishing attack gave an intruder access to the city's accounts receivable data. The city said it exposed the names and outstanding balances of about 300 customers and nothing else.",
+      "sources": [
+        "https://www.ctvnews.ca/northern-ontario/article/private-info-of-300-people-breached-in-municipal-phishing-attack-in-north-bay/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-north-bay-customer-accounts-phishing-breach",
+      "record_updated": "2026-12-22",
+      "id": "city-north-bay-customer-accounts-phishing-breach"
     },
     {
       "organization_incident": "Commission des services électriques de Montréal ransomware attack",
@@ -2175,6 +3322,22 @@
       "id": "municipality-county-kings-cyberattack"
     },
     {
+      "organization_incident": "Yamaha Canada Music data theft",
+      "disclosed": "2023-07-20",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "The company said a cyberattack led to unauthorized access and data theft, and that it was notifying the people affected and offering credit monitoring. The BlackByte and Akira ransomware groups each listed it as a victim. It did not say whether the attack involved ransomware.",
+      "sources": [
+        "https://therecord.media/yamaha-confirms-cyberattack-after-multiple-ransomware-gangs-claim"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/yamaha-canada-music-data-theft",
+      "record_updated": "2026-12-22",
+      "id": "yamaha-canada-music-data-theft"
+    },
+    {
       "organization_incident": "Suncor Energy and Petro-Canada cyberattack",
       "disclosed": "2023-06-25",
       "sector": "Energy and utilities",
@@ -2210,6 +3373,38 @@
       "id": "nova-scotia-government-moveit-breach"
     },
     {
+      "organization_incident": "University of Waterloo email server breach",
+      "disclosed": "2023-05-30",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Resolved",
+      "summary": "The RCMP warned the university of an attack in progress on May 30, 2023, and staff cut off its on-campus Microsoft Exchange email server before the ransomware attack was completed. The university said more than 99.9 per cent of its email users were on a separate cloud service.",
+      "sources": [
+        "https://uwaterloo.ca/daily-bulletin/2023-06-06"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/university-waterloo-email-server-breach",
+      "record_updated": "2026-12-22",
+      "id": "university-waterloo-email-server-breach"
+    },
+    {
+      "organization_incident": "Empire Life client data exposed through supplier InvestorCOM",
+      "disclosed": "2023-05-25",
+      "sector": "Finance and insurance",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Information on some segregated fund and mutual fund clients was compromised in a breach at InvestorCOM, a Toronto company that sends out policyholder documents. The breach traced back to Fortra's file transfer software and also affected Mackenzie Investments. Empire Life offered three years of credit monitoring.",
+      "sources": [
+        "https://www.advisor.ca/investments/products/data-breach-victims-include-empire-life/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/empire-life-client-data-exposed-through-supplier-investorcom",
+      "record_updated": "2026-12-22",
+      "id": "empire-life-client-data-exposed-through-supplier-investorcom"
+    },
+    {
       "organization_incident": "Canadian Nurses Association data stolen and leaked",
       "disclosed": "2023-05-23",
       "sector": "Non-profit",
@@ -2243,6 +3438,38 @@
       "url": "https://cybersecuritynews.ca/breaches/yellow-pages-canada-cyberattack",
       "record_updated": "2026-12-06",
       "id": "yellow-pages-canada-cyberattack"
+    },
+    {
+      "organization_incident": "Gateway Casinos Ontario ransomware attack",
+      "disclosed": "2023-04-21",
+      "sector": "Retail",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "People notified",
+      "summary": "Ransomware closed all 14 of Gateway's Ontario casinos from April 16, 2023. The first reopened on April 29. In June 2023 the company told current and former employees that their personal information had likely been stolen.",
+      "sources": [
+        "https://www.casino.org/news/gateway-casinos-warn-employees-information-compromised/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/gateway-casinos-ontario-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "gateway-casinos-ontario-ransomware-attack"
+    },
+    {
+      "organization_incident": "Black & McDonald ransomware attack",
+      "disclosed": "2023-03-08",
+      "sector": "Professional services",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Confirmed",
+      "summary": "Ransomware hit the Toronto engineering company, which works on military bases and power plants. The Department of National Defence said it was told on February 10, 2023, and had no evidence of any effect on its operations or security. The company did not comment publicly.",
+      "sources": [
+        "https://therecord.media/canada-national-defence-black-mcdonald-ransomware"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/black-mcdonald-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "black-mcdonald-ransomware-attack"
     },
     {
       "organization_incident": "TELUS employee data and source code offered for sale",
@@ -2364,6 +3591,22 @@
       "id": "okanagan-college-ransomware-attack"
     },
     {
+      "organization_incident": "Copper Mountain Mining ransomware attack",
+      "disclosed": "2022-12-29",
+      "sector": "Other",
+      "province_or_territory": "British Columbia",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Resolved",
+      "summary": "Ransomware hit the company's mine near Princeton, B.C., and its corporate office on December 27, 2022. The company shut its mill as a precaution and was back at full production on January 4, 2023. It did not report any stolen data.",
+      "sources": [
+        "https://prnewswire.com/news-releases/copper-mountain-mining-subject-to-ransomware-attack-and-implements-risk-management-systems-and-protocols-301711194.html"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/copper-mountain-mining-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "copper-mountain-mining-ransomware-attack"
+    },
+    {
       "organization_incident": "SickKids ransomware attack",
       "disclosed": "2022-12-18",
       "sector": "Health care",
@@ -2379,6 +3622,22 @@
       "url": "https://cybersecuritynews.ca/breaches/sickkids-ransomware-attack",
       "record_updated": "2026-11-03",
       "id": "sickkids-ransomware-attack"
+    },
+    {
+      "organization_incident": "Huron-Superior Catholic District School Board ransomware attack",
+      "disclosed": "2022-12-15",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "People notified",
+      "summary": "A ransomware attack closed schools in the Sault Ste. Marie area. The board later confirmed that social insurance numbers and banking information of staff employed from 2019 to 2022 were stolen, along with students' dates of birth, health card numbers, photographs and citizenship status.",
+      "sources": [
+        "https://www.sootoday.com/local-news/students-private-info-stolen-during-huron-superior-cyberattack-6971861"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/huron-superior-catholic-district-school-board-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "huron-superior-catholic-district-school-board-ransomware-attack"
     },
     {
       "organization_incident": "Amnesty International Canada breach linked to China",
@@ -2398,6 +3657,22 @@
       "id": "amnesty-international-canada-breach-linked-china"
     },
     {
+      "organization_incident": "Durham District School Board cyberattack",
+      "disclosed": "2022-11-27",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Resolved",
+      "summary": "An attack found on November 25, 2022 knocked out phones, email and online classes. Malware encrypted personal and other information on the board's network, which was largely restored from backups. The board's investigation found no evidence that student or employee personal information was accessed or stolen.",
+      "sources": [
+        "https://www.ddsb.ca/news/posts/cyber-incident-final-update/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/durham-district-school-board-cyberattack",
+      "record_updated": "2026-12-22",
+      "id": "durham-district-school-board-cyberattack"
+    },
+    {
       "organization_incident": "Coinsquare customer database breach",
       "disclosed": "2022-11-25",
       "sector": "Finance and insurance",
@@ -2413,6 +3688,22 @@
       "url": "https://cybersecuritynews.ca/breaches/coinsquare-customer-database-breach",
       "record_updated": "2026-11-03",
       "id": "coinsquare-customer-database-breach"
+    },
+    {
+      "organization_incident": "OSSTF union member data accessed in ransomware attack",
+      "disclosed": "2022-11-23",
+      "sector": "Non-profit",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "People notified",
+      "summary": "An intruder accessed and encrypted the Ontario Secondary School Teachers' Federation's systems between May 25 and 30, 2022. In November the union began telling current and retired members that personal information, such as addresses and social insurance numbers, was compromised. It did not say how many people were affected.",
+      "sources": [
+        "https://toronto.ctvnews.ca/osstf-victim-of-ransomware-attack-notifies-members-of-personal-data-compromised-1.6165983"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/osstf-union-member-data-accessed-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "osstf-union-member-data-accessed-ransomware-attack"
     },
     {
       "organization_incident": "City of Westmount cyberattack claimed by LockBit",
@@ -2466,6 +3757,38 @@
       "id": "maple-leaf-foods-cyberattack"
     },
     {
+      "organization_incident": "Bell Technical Solutions employee and customer data accessed",
+      "disclosed": "2022-09-15",
+      "sector": "Telecommunications",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Bell said company and employee information was accessed at Bell Technical Solutions, its installation subsidiary in Ontario and Quebec, along with the names, addresses and phone numbers of customers who had booked technician visits. The Hive ransomware group claimed the attack. Bell would not say whether it was ransomware.",
+      "sources": [
+        "https://therecord.media/canadian-police-investigating-ransomware-attack-on-bell-subsidiary-after-employee-data-stolen"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/bell-technical-solutions-employee-and-customer-data-accessed",
+      "record_updated": "2026-12-22",
+      "id": "bell-technical-solutions-employee-and-customer-data-accessed"
+    },
+    {
+      "organization_incident": "Waterloo Region District School Board cyberattack",
+      "disclosed": "2022-07-20",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": 70000,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Attackers reached payroll and benefits files with the names, birthdates, banking information and social insurance numbers of all current and past employees back to 1970. Information on 70,000 students enrolled between 2006 and 2013 was also taken. The number shown counts students only.",
+      "sources": [
+        "https://www.wrdsb.ca/blog/2022/08/12/waterloo-region-district-school-board-notification-of-impact-of-cyber-incident/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/waterloo-region-district-school-board-cyberattack",
+      "record_updated": "2026-12-22",
+      "id": "waterloo-region-district-school-board-cyberattack"
+    },
+    {
       "organization_incident": "Scarborough Health Network patient data breach",
       "disclosed": "2022-05-25",
       "sector": "Health care",
@@ -2499,6 +3822,22 @@
       "id": "ikea-canada-internal-data-breach"
     },
     {
+      "organization_incident": "Sunwing check-in system hacked through supplier Airline Choice",
+      "disclosed": "2022-04-19",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "Resolved",
+      "summary": "A cyberattack on Airline Choice, the U.S. company that runs Sunwing's check-in system, delayed flights for days and stranded passengers from April 17, 2022. Staff checked in travellers by hand. Neither company reported that passenger data was taken.",
+      "sources": [
+        "https://www.ctvnews.ca/calgary/article/chaos-confusion-continues-for-sunwing-passengers-after-data-security-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/sunwing-check-system-hacked-through-supplier-airline-choice",
+      "record_updated": "2026-12-22",
+      "id": "sunwing-check-system-hacked-through-supplier-airline-choice"
+    },
+    {
       "organization_incident": "Quebec Treasury Board Secretariat candidate data breach",
       "disclosed": "2022-04-13",
       "sector": "Government",
@@ -2513,6 +3852,22 @@
       "url": "https://cybersecuritynews.ca/breaches/quebec-treasury-board-secretariat-candidate-data-breach",
       "record_updated": "2026-12-08",
       "id": "quebec-treasury-board-secretariat-candidate-data-breach"
+    },
+    {
+      "organization_incident": "Panasonic Canada ransomware attack",
+      "disclosed": "2022-04-05",
+      "sector": "Technology",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Confirmed",
+      "summary": "A phishing attack on February 2, 2022 led to a Conti ransomware attack. On April 5 the group published about 2.5 GB of company data, including invoices, agreements and banking information that some customers and suppliers had provided. Panasonic Canada said it did not pay.",
+      "sources": [
+        "https://wifihifi.com/panasonic-canada-victim-of-cyber-attack/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/panasonic-canada-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "panasonic-canada-ransomware-attack"
     },
     {
       "organization_incident": "Global Affairs Canada cyber incident (2022)",
@@ -2598,6 +3953,38 @@
       "id": "oshawa-city-fire-services-records-sent-wrong-people"
     },
     {
+      "organization_incident": "Homewood Health client data offered for sale",
+      "disclosed": "2021-07-28",
+      "sector": "Health care",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The mental health and employee assistance provider confirmed it was hacked in early 2021 after its files were offered on Marketo, a site that sells stolen data. Employers and agencies in British Columbia, Alberta and Ontario were told that their information may have been compromised.",
+      "sources": [
+        "https://www.ctvnews.ca/edmonton/article/albertans-personal-data-up-for-sale-after-hackers-extort-health-company/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/homewood-health-client-data-offered-sale",
+      "record_updated": "2026-12-22",
+      "id": "homewood-health-client-data-offered-sale"
+    },
+    {
+      "organization_incident": "KFL&A Public Health ransomware attack",
+      "disclosed": "2021-06-01",
+      "sector": "Health care",
+      "province_or_territory": "Ontario",
+      "users_affected": 8000,
+      "cause": "Ransomware",
+      "status": "Confirmed",
+      "summary": "Ransomware encrypted more than 8,000 patient records at the Kingston-area health unit in June 2021. It paid a ransom and said all important data was recovered. The investigation found no evidence that information was taken. Ontario's privacy commissioner ruled that its public notice did not give enough detail.",
+      "sources": [
+        "https://www.ipc.on.ca/en/cases-of-note/cyberattack-response-duty-notify-individuals-under-phipa-and-cyfsa"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/kfla-public-health-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "kfla-public-health-ransomware-attack"
+    },
+    {
       "organization_incident": "Canada Post shipping data (Commport supplier) breach",
       "disclosed": "2021-05-26",
       "sector": "Transportation and logistics",
@@ -2649,6 +4036,22 @@
       "url": "https://cybersecuritynews.ca/breaches/durham-region-file-transfer-accellion-breach",
       "record_updated": "2026-12-06",
       "id": "durham-region-file-transfer-accellion-breach"
+    },
+    {
+      "organization_incident": "Home Hardware ransomware attack",
+      "disclosed": "2021-04-02",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Confirmed",
+      "summary": "Home Hardware confirmed that an intruder reached parts of its corporate data after the DarkSide ransomware group posted confidential documents. The company said the attack did not appear to affect dealers' store systems or consumer payment data.",
+      "sources": [
+        "https://hardlines.ca/gp_dailynews/home-hardware-targeted-by-ransomware/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/home-hardware-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "home-hardware-ransomware-attack"
     },
     {
       "organization_incident": "Canadian Firearms Program supplier ransomware attack",
@@ -3069,6 +4472,22 @@
       "id": "quebec-teachers-database-icare-breach"
     },
     {
+      "organization_incident": "Phoenix overpayment reports sent to the wrong federal departments",
+      "disclosed": "2020-02-17",
+      "sector": "Government",
+      "province_or_territory": "Across Canada",
+      "users_affected": 69087,
+      "cause": "Insider",
+      "status": "Resolved",
+      "summary": "On February 4, 2020, Public Services and Procurement Canada sent departments reports listing other departments' employees who had been overpaid by the Phoenix pay system. The federal privacy commissioner said human error exposed pay information of 69,087 public servants and that the department broke the Privacy Act.",
+      "sources": [
+        "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-federal-institutions/2020-21/pa_20210331_pspc"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/phoenix-overpayment-reports-sent-wrong-federal-departments",
+      "record_updated": "2026-12-22",
+      "id": "phoenix-overpayment-reports-sent-wrong-federal-departments"
+    },
+    {
       "organization_incident": "eHealth Saskatchewan ransomware attack",
       "disclosed": "2020-01-10",
       "sector": "Health care",
@@ -3153,6 +4572,22 @@
       "url": "https://cybersecuritynews.ca/breaches/mazankowski-alberta-heart-institute-stolen-computer",
       "record_updated": "2026-12-06",
       "id": "mazankowski-alberta-heart-institute-stolen-computer"
+    },
+    {
+      "organization_incident": "City of Woodstock ransomware attack",
+      "disclosed": "2019-09-23",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Resolved",
+      "summary": "A virus blocked the Ontario city's access to email and most of its files. Officials said it looked like ransomware but that no demand had been received at the time. The city restored its systems from backups over the following weeks and did not believe personal or financial information was compromised.",
+      "sources": [
+        "https://globalnews.ca/news/5941624/cyberattack-woodstock"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-woodstock-ransomware-attack",
+      "record_updated": "2026-12-22",
+      "id": "city-woodstock-ransomware-attack"
     },
     {
       "organization_incident": "Yves Rocher Canada customer data exposed (Aliznet)",
@@ -3269,6 +4704,22 @@
       "url": "https://cybersecuritynews.ca/breaches/nanaimo-regional-general-hospital-employee-snooping",
       "record_updated": "2026-12-06",
       "id": "nanaimo-regional-general-hospital-employee-snooping"
+    },
+    {
+      "organization_incident": "Ontario Cannabis Store orders exposed through Canada Post tracking tool",
+      "disclosed": "2018-11-07",
+      "sector": "Retail",
+      "province_or_territory": "Ontario",
+      "users_affected": 4500,
+      "cause": "Supplier or third party",
+      "status": "Resolved",
+      "summary": "Someone used Canada Post's delivery tracking tool to see details of about 4,500 Ontario Cannabis Store orders, including postal codes, delivery dates and who signed for the package. Canada Post said the person reported it and deleted the data without sharing it further.",
+      "sources": [
+        "https://www.leafly.com/news/canada/ontario-cannabis-store-customers-privacy-breach"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/ontario-cannabis-store-orders-exposed-through-canada-post-tracking-tool",
+      "record_updated": "2026-12-22",
+      "id": "ontario-cannabis-store-orders-exposed-through-canada-post-tracking-tool"
     },
     {
       "organization_incident": "Town of Midland ransomware attack",
@@ -3893,6 +5344,22 @@
       "id": "cheo-employee-shared-patient-records-students"
     },
     {
+      "organization_incident": "PC Plus loyalty accounts accessed and points stolen",
+      "disclosed": "2017-02-08",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Stolen credentials",
+      "status": "Resolved",
+      "summary": "Loblaw said attackers used usernames and passwords stolen from other websites to get into PC Plus members' accounts and take their points. The company reset every member's password and repaid stolen points. It did not say how many accounts were affected.",
+      "sources": [
+        "https://www.moneysense.ca/news/loblaw-resets-passwords-pc-plus-accounts/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/pc-plus-loyalty-accounts-accessed-and-points-stolen",
+      "record_updated": "2026-12-22",
+      "id": "pc-plus-loyalty-accounts-accessed-and-points-stolen"
+    },
+    {
       "organization_incident": "Sarnia General Hospital records thrown out without shredding",
       "disclosed": "2017-02-01",
       "sector": "Health care",
@@ -4054,6 +5521,22 @@
       "url": "https://cybersecuritynews.ca/breaches/spasurgica-misconfigured-system-exposed-data",
       "record_updated": "2026-12-06",
       "id": "spasurgica-misconfigured-system-exposed-data"
+    },
+    {
+      "organization_incident": "City of Greater Sudbury personal data published by mistake",
+      "disclosed": "2016-12-15",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Misconfiguration",
+      "status": "People notified",
+      "summary": "The city posted two summaries of freedom of information requests on its website without removing personal information. One named a client of Ontario Works. The other covered 86 requests and in some cases showed names and dates of birth. The city reported itself to the province's privacy commissioner.",
+      "sources": [
+        "https://www.greatersudbury.ca/city-hall/news-and-public-notices/2016/statement-from-the-city-of-greater-sudbury-regarding-privacy-breaches/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-greater-sudbury-personal-data-published-mistake",
+      "record_updated": "2026-12-22",
+      "id": "city-greater-sudbury-personal-data-published-mistake"
     },
     {
       "organization_incident": "Veterans Affairs Canada records sent to the wrong people",
@@ -4370,6 +5853,22 @@
       "id": "sgi-canada-employee-snooping"
     },
     {
+      "organization_incident": "Phoenix pay system exposed federal employees' information",
+      "disclosed": "2016-07-19",
+      "sector": "Government",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Misconfiguration",
+      "status": "Confirmed",
+      "summary": "The federal privacy commissioner found at least 11 breaches in the government's Phoenix pay system. Employees could see other public servants' names, employee numbers and, in some cases, salary information. The commissioner blamed inadequate testing, coding errors and poor monitoring.",
+      "sources": [
+        "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-federal-institutions/2016-17/pa_20170608_pspc"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/phoenix-pay-system-exposed-federal-employees-information",
+      "record_updated": "2026-12-22",
+      "id": "phoenix-pay-system-exposed-federal-employees-information"
+    },
+    {
       "organization_incident": "King's University College records sent to the wrong people",
       "disclosed": "2016-07-16",
       "sector": "Education",
@@ -4412,6 +5911,22 @@
       "url": "https://cybersecuritynews.ca/breaches/university-regina-cyberattack",
       "record_updated": "2026-12-06",
       "id": "university-regina-cyberattack"
+    },
+    {
+      "organization_incident": "Empire Life employee email accounts breached",
+      "disclosed": "2016-06-17",
+      "sector": "Finance and insurance",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Phishing",
+      "status": "People notified",
+      "summary": "A phishing attack gave an intruder temporary access to the email accounts of 10 employees at the insurer. Customer information that may have been viewed includes fund values, dates of birth, addresses, social insurance numbers and medical information from applications and claims.",
+      "sources": [
+        "https://www.insurancebusinessmag.com/ca/news/breaking-news/major-canadian-insurer-hacked-44352.aspx"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/empire-life-employee-email-accounts-breached",
+      "record_updated": "2026-12-22",
+      "id": "empire-life-employee-email-accounts-breached"
     },
     {
       "organization_incident": "VerticalScope forum network breach",
