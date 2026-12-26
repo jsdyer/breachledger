@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T17:26:34Z",
+  "checkedAt": "2026-12-26T19:31:28Z",
   "sourceCount": 550,
   "sourceUnknownCount": 332,
   "count": 550,
@@ -16,9 +16,7 @@
   "csvSha256": "6b88d0253b3bd91af26c3eebe54bd83ac0bcbda0ce54872afb12f1fc5cd50cb1",
   "delta": {
     "initial": false,
-    "added": [
-      "rogers-system-holding-internet-and-tv-customer-information-accessed"
-    ],
+    "added": [],
     "revised": [],
     "removed": []
   },
