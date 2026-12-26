@@ -1,26 +1,44 @@
 {
-  "checkedAt": "2026-12-26T10:26:23Z",
-  "sourceCount": 549,
-  "sourceUnknownCount": 331,
-  "count": 549,
+  "checkedAt": "2026-12-26T17:26:34Z",
+  "sourceCount": 550,
+  "sourceUnknownCount": 332,
+  "count": 550,
   "knownCount": 218,
-  "unknownCount": 331,
+  "unknownCount": 332,
   "firstDisclosure": "2003-01-01",
-  "lastDisclosure": "2026-12-22",
-  "sourceDate": "2026-12-22",
-  "recordsSha256": "8affa9c129a259c03f9b19a7d883d8151b82b375fdcae184c3b79214453c0e8e",
+  "lastDisclosure": "2026-12-26",
+  "sourceDate": "2026-12-26",
+  "recordsSha256": "fc9e496bae5cb2e18a2ac08f7bbafcd80c35c4540dd7eca1ce98878c9c4847bb",
   "source": "https://cybersecuritynews.ca/breaches",
   "attribution": "CybersecurityNews.ca breach tracker",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
-  "csvSha256": "41bb473cb3320231c7d903b3e7f46a35024cd276871358b77a847d8dab6436b5",
+  "csvSha256": "6b88d0253b3bd91af26c3eebe54bd83ac0bcbda0ce54872afb12f1fc5cd50cb1",
   "delta": {
     "initial": false,
-    "added": [],
+    "added": [
+      "rogers-system-holding-internet-and-tv-customer-information-accessed"
+    ],
     "revised": [],
     "removed": []
   },
   "records": [
+    {
+      "organization_incident": "Rogers system holding internet and TV customer information accessed",
+      "disclosed": "2026-12-26",
+      "sector": "Telecommunications",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Confirmed",
+      "summary": "Rogers said a third party gained unauthorized access to an internal system used by employees serving internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador. Names, addresses, email addresses, phone numbers and account numbers may have been accessed. Rogers said financial information, dates of birth and passwords were not included. It found the incident on Dec. 20, 2026, and has engaged law enforcement. How many customers, how long the access lasted and how it happened were not disclosed.",
+      "sources": [
+        "https://www.cjme.com/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/rogers-system-holding-internet-and-tv-customer-information-accessed",
+      "record_updated": "2026-12-26",
+      "id": "rogers-system-holding-internet-and-tv-customer-information-accessed"
+    },
     {
       "organization_incident": "City of Sault Ste. Marie property tax portal data taken in ransomware incident",
       "disclosed": "2026-12-22",
