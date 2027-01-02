@@ -1,26 +1,136 @@
 {
-  "checkedAt": "2027-01-02T17:30:18Z",
-  "sourceCount": 550,
-  "sourceUnknownCount": 332,
-  "count": 550,
-  "knownCount": 218,
-  "unknownCount": 332,
+  "checkedAt": "2027-01-02T20:10:56Z",
+  "sourceCount": 573,
+  "sourceUnknownCount": 353,
+  "count": 573,
+  "knownCount": 220,
+  "unknownCount": 353,
   "firstDisclosure": "2003-01-01",
-  "lastDisclosure": "2026-12-26",
-  "sourceDate": "2026-12-26",
-  "recordsSha256": "fc9e496bae5cb2e18a2ac08f7bbafcd80c35c4540dd7eca1ce98878c9c4847bb",
+  "lastDisclosure": "2026-12-31",
+  "sourceDate": "2027-01-02",
+  "recordsSha256": "aba334dd5db735232a54953eae5e92882718f27debb5654fc07ec8a4c3652e13",
   "source": "https://cybersecuritynews.ca/breaches",
   "attribution": "CybersecurityNews.ca breach tracker",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "adaptation": "Normalized public CSV. Whitespace and missing causes standardized, only distinct HTTPS citations retained.",
-  "csvSha256": "6b88d0253b3bd91af26c3eebe54bd83ac0bcbda0ce54872afb12f1fc5cd50cb1",
+  "csvSha256": "9c7064d7c7c836fe009ccd83d974642cd98d487695f92bde90ff14445ebf4397",
   "delta": {
     "initial": false,
-    "added": [],
-    "revised": [],
+    "added": [
+      "alcoa-canada-employee-and-retiree-social-insurance-numbers-exposed",
+      "altitude-sports-customers-warned-possible-data-exposure",
+      "avmax-employee-contractor-and-customer-records-accessed",
+      "bc-ferries-website-flaw-exposed-three-customers-names",
+      "bell-mts-customer-email-accounts-accessed-through-outside-provider",
+      "bow-valley-college-student-and-employee-data-likely-taken-provider-thesis-sm",
+      "city-cambridge-calendar-subscribers-names-and-emails-potentially-exposed",
+      "city-winnipeg-officials-email-account-hijacked-payment-fraud-attempt-2024",
+      "durham-region-calendar-users-information-exposed-through-icreate-breach",
+      "econofitness-members-warned-possible-data-exposure",
+      "hellofresh-customer-contact-and-order-details-accessed",
+      "ikea-canada-product-reviewers-details-taken-through-yotpo-breach",
+      "laura-and-melanie-lyne-customer-order-details-exposed-through-yotpo-breach",
+      "patagonia-customer-details-and-order-history-accessed-through-yotpo-breach",
+      "plaud-customer-recordings-transcripts-and-ai-summaries-accessed",
+      "pointclickcare-security-incident-takes-care-home-records-offline",
+      "sqdc-online-store-offline-after-incident-supplier-orckestra",
+      "theatre-francais-de-toronto-patron-contact-details-potentially-accessed",
+      "travel-manitoba-master-angler-app-user-accounts-accessed",
+      "university-windsor-claims-unauthorized-access-personal-information",
+      "valvo-electrical-supply-ransomware-attack",
+      "workers-compensation-board-manitoba-personal-information-shared-attackers",
+      "xacte-medical-billing-platform-offline-after-cybersecurity-incident"
+    ],
+    "revised": [
+      "government-alberta-personal-information-accessed-it-systems-breach"
+    ],
     "removed": []
   },
   "records": [
+    {
+      "organization_incident": "University of Windsor claims of unauthorized access to personal information",
+      "disclosed": "2026-12-31",
+      "sector": "Education",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "The University of Windsor said on December 31, 2026 that it was investigating claims of unauthorized access to, and disclosure of, personal information it holds. It said the claims had yet to be validated. Outside experts and law enforcement are involved. The UWinsite Student system, used for course registration and grades, was taken offline as a precaution. The university has not said what information or how many people could be involved.",
+      "sources": [
+        "https://windsorite.ca/2026/12/uwindsor-investigating-potential-cybersecurity-incident/",
+        "https://www.uwindsor.ca/news/2026-12-31/university-investigating-claims-unauthorized-access"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/university-windsor-claims-unauthorized-access-personal-information",
+      "record_updated": "2027-01-02",
+      "id": "university-windsor-claims-unauthorized-access-personal-information"
+    },
+    {
+      "organization_incident": "Plaud customer recordings, transcripts and AI summaries accessed",
+      "disclosed": "2026-12-31",
+      "sector": "Technology",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Plaud, which makes AI voice recorders, said an unauthorized party accessed audio recordings, transcripts and AI summaries belonging to some customers in its cloud storage. It found the activity on December 15, 2026 and determined on December 31 which workspaces were affected. Canadians are among the customers who were emailed, iPhone in Canada reported. Plaud said it had no evidence of misuse. It has not said how many customers are affected, how the access happened or, so far, which files were reached.",
+      "sources": [
+        "https://security.plaud.ai/notice",
+        "https://www.iphoneincanada.ca/2027/01/01/plaud-data-breach-recordings-transcripts/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/plaud-customer-recordings-transcripts-and-ai-summaries-accessed",
+      "record_updated": "2027-01-02",
+      "id": "plaud-customer-recordings-transcripts-and-ai-summaries-accessed"
+    },
+    {
+      "organization_incident": "Workers Compensation Board of Manitoba personal information shared by attackers",
+      "disclosed": "2026-12-30",
+      "sector": "Government",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Confirmed",
+      "summary": "The Workers Compensation Board of Manitoba said it identified a cyberattack on December 27, 2026 and took services offline. On December 30 it said it believed personal information was involved, and on December 31 it confirmed that the attackers had shared personal information without permission. It has not said what types of information were shared or how many people are affected. It will contact those people directly and is arranging free credit monitoring. Winnipeg police and the RCMP were told.",
+      "sources": [
+        "https://www.ctvnews.ca/winnipeg/article/workers-compensation-board-of-manitoba-hit-by-cyberattack/",
+        "https://www.wcb.mb.ca/an-update-from-wcb-manitoba/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/workers-compensation-board-manitoba-personal-information-shared-attackers",
+      "record_updated": "2027-01-02",
+      "id": "workers-compensation-board-manitoba-personal-information-shared-attackers"
+    },
+    {
+      "organization_incident": "SQDC online store offline after incident at supplier Orckestra",
+      "disclosed": "2026-12-30",
+      "sector": "Retail",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "Under investigation",
+      "summary": "The Société québécoise du cannabis (SQDC), Quebec's public cannabis retailer, suspended its online services after a cybersecurity incident at an outside technology supplier. Its website had been unavailable since December 27, 2026. Radio-Canada and La Presse identified the supplier as Orckestra, which also runs the online store of Sports Experts. That site went down the same day, and the retailer cited technical difficulties. The SQDC said systems it manages directly were not affected. It has not said whether customer information was compromised.",
+      "sources": [
+        "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web",
+        "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-de-la-sqdc-et-de-sports-experts-mis-hors-service.php"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/sqdc-online-store-offline-after-incident-supplier-orckestra",
+      "record_updated": "2027-01-02",
+      "id": "sqdc-online-store-offline-after-incident-supplier-orckestra"
+    },
+    {
+      "organization_incident": "City of Winnipeg official's email account hijacked in payment fraud attempt (2024)",
+      "disclosed": "2026-12-29",
+      "sector": "Government",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Confirmed",
+      "summary": "An intruder gained access to the City of Winnipeg email system in December 2024 and used the account of an official in the land development branch to send developers false banking details, according to police court documents reported by CBC News on December 29, 2026. A hidden rule moved the developers' messages to a folder that the official did not use. Police were told on January 22, 2025. To the official's knowledge, no developer paid. The city and Winnipeg police did not respond to CBC before publication. The report does not say how the intruder got in.",
+      "sources": [
+        "https://ca.news.yahoo.com/hacker-used-city-winnipeg-email-100000988.html"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-winnipeg-officials-email-account-hijacked-payment-fraud-attempt-2024",
+      "record_updated": "2027-01-02",
+      "id": "city-winnipeg-officials-email-account-hijacked-payment-fraud-attempt-2024"
+    },
     {
       "organization_incident": "Rogers system holding internet and TV customer information accessed",
       "disclosed": "2026-12-26",
@@ -38,6 +148,122 @@
       "id": "rogers-system-holding-internet-and-tv-customer-information-accessed"
     },
     {
+      "organization_incident": "PointClickCare security incident takes care home records offline",
+      "disclosed": "2026-12-25",
+      "sector": "Technology",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "PointClickCare of Mississauga, Ontario, whose software holds health records for care homes in Canada and the United States, took its Senior Care platform offline on December 25, 2026 after detecting suspicious activity. It confirmed a security incident on December 26 and brought the platform back late that day, with other services returning over the following days. Its notices did not mention ransomware or data theft. The company has not said whether residents' information was accessed or how many homes were affected.",
+      "sources": [
+        "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/",
+        "https://status.pointclickcare.com/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/pointclickcare-security-incident-takes-care-home-records-offline",
+      "record_updated": "2027-01-02",
+      "id": "pointclickcare-security-incident-takes-care-home-records-offline"
+    },
+    {
+      "organization_incident": "Travel Manitoba Master Angler app user accounts accessed",
+      "disclosed": "2026-12-24",
+      "sector": "Government",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Travel Manitoba told users of the Master Angler fishing app on December 24, 2026 that its servers were breached on December 10. Names, addresses, email addresses and passwords were accessed, and possibly fishing photos that were already public. The app does not hold financial data. Travel Manitoba called the breach untargeted and said a limited number of applications were affected. The app is offline until early 2027, and users were urged to change the password anywhere else they use it. The Manitoba ombudsman was notified.",
+      "sources": [
+        "https://ca.news.yahoo.com/master-angler-app-involved-security-152309073.html"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/travel-manitoba-master-angler-app-user-accounts-accessed",
+      "record_updated": "2027-01-02",
+      "id": "travel-manitoba-master-angler-app-user-accounts-accessed"
+    },
+    {
+      "organization_incident": "HelloFresh customer contact and order details accessed",
+      "disclosed": "2026-12-24",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Meal kit company HelloFresh said unauthorized actors used AI-powered methods to gain access to some customer information across all of its brands. It discovered the incident on December 21, 2026 and announced it on December 24. Names, mailing and billing addresses, email addresses, telephone numbers and order information may be included. The company said full payment details and passwords were not exposed. HelloFresh delivers in Canada and is emailing affected customers, but it has not said how many Canadians are among them.",
+      "sources": [
+        "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+        "https://www.cp24.com/news/canada/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/hellofresh-customer-contact-and-order-details-accessed",
+      "record_updated": "2027-01-02",
+      "id": "hellofresh-customer-contact-and-order-details-accessed"
+    },
+    {
+      "organization_incident": "IKEA Canada product reviewers' details taken through Yotpo breach",
+      "disclosed": "2026-12-23",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "IKEA Canada told customers on December 23, 2026 that information was accessed and downloaded without authorization from Yotpo, the outside company that manages its product reviews. People who submitted a review in 2024 or earlier may be affected. The information includes the name or nickname used, the email address and details of the order linked to the reviewed product. IKEA said there was no indication that passwords or payment information were compromised. It has not said how many Canadian customers are affected.",
+      "sources": [
+        "https://www.bnnbloomberg.ca/business/company-news/2026/12/23/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/",
+        "https://www.iphoneincanada.ca/2026/12/24/ikea-canada-product-review-data-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/ikea-canada-product-reviewers-details-taken-through-yotpo-breach",
+      "record_updated": "2027-01-02",
+      "id": "ikea-canada-product-reviewers-details-taken-through-yotpo-breach"
+    },
+    {
+      "organization_incident": "Éconofitness members warned of possible data exposure",
+      "disclosed": "2026-12-23",
+      "sector": "Other",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Quebec gym chain Éconofitness emailed customers just before Christmas 2026 to say that their personal information may have been compromised in a cybersecurity incident, CKAJ radio reported. It was one of several businesses that sent such notices in Quebec that week, about incidents between November 28 and December 12. Published reports do not say what information was involved, how many people were affected or how it happened.",
+      "sources": [
+        "https://ckaj.org/cyberattaques-la-liste-des-detaillants-sallonge/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/econofitness-members-warned-possible-data-exposure",
+      "record_updated": "2027-01-02",
+      "id": "econofitness-members-warned-possible-data-exposure"
+    },
+    {
+      "organization_incident": "Bow Valley College student and employee data likely taken from provider Thesis SM",
+      "disclosed": "2026-12-23",
+      "sector": "Education",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Bow Valley College in Calgary said an unauthorized third party likely obtained personal information of current and former students and employees from the student information system run by its supplier, Thesis SM, between December 11 and 13, 2026. It may include names, dates of birth, gender, contact details, staff and provincial student numbers and, for some people, social insurance numbers. Passwords, banking information and credit card details have not been identified as affected. The college said there was no indication that its own systems were compromised. It has not given a number.",
+      "sources": [
+        "https://ca.news.yahoo.com/bow-valley-college-cybersecurity-incident-215750118.html",
+        "https://www.bowvalleycollege.ca/bow-valley-college-system-outage"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/bow-valley-college-student-and-employee-data-likely-taken-provider-thesis-sm",
+      "record_updated": "2027-01-02",
+      "id": "bow-valley-college-student-and-employee-data-likely-taken-provider-thesis-sm"
+    },
+    {
+      "organization_incident": "Altitude Sports customers warned of possible data exposure",
+      "disclosed": "2026-12-23",
+      "sector": "Retail",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Montreal outdoor and sporting goods retailer Altitude Sports emailed customers just before Christmas 2026 to say that their personal information may have been compromised in a cybersecurity incident, CKAJ radio reported. It was one of several retailers that sent such notices in Quebec that week, about incidents between November 28 and December 12. Published reports do not say what information was involved, how many people were affected or how it happened.",
+      "sources": [
+        "https://ckaj.org/cyberattaques-la-liste-des-detaillants-sallonge/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/altitude-sports-customers-warned-possible-data-exposure",
+      "record_updated": "2027-01-02",
+      "id": "altitude-sports-customers-warned-possible-data-exposure"
+    },
+    {
       "organization_incident": "City of Sault Ste. Marie property tax portal data taken in ransomware incident",
       "disclosed": "2026-12-22",
       "sector": "Government",
@@ -53,6 +279,22 @@
       "url": "https://cybersecuritynews.ca/breaches/city-sault-ste-marie-property-tax-portal-data-taken-ransomware-incident",
       "record_updated": "2026-12-22",
       "id": "city-sault-ste-marie-property-tax-portal-data-taken-ransomware-incident"
+    },
+    {
+      "organization_incident": "City of Cambridge calendar subscribers' names and emails potentially exposed",
+      "disclosed": "2026-12-22",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "The City of Cambridge, Ontario, told residents in December 2026 that the iCreate calendar service on its former website was accessed without authorization on November 3. First names, last names and email addresses of people who signed up for calendar updates may have been accessed. The provider, GHD, notified the city on November 13. The city reported the incident to the Information and Privacy Commissioner of Ontario. The same platform was behind breaches at the Region of Waterloo and Durham Region.",
+      "sources": [
+        "https://www.ctvnews.ca/kitchener/article/cambridge-confirms-some-residents-may-be-impacted-by-icreate-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/city-cambridge-calendar-subscribers-names-and-emails-potentially-exposed",
+      "record_updated": "2027-01-02",
+      "id": "city-cambridge-calendar-subscribers-names-and-emails-potentially-exposed"
     },
     {
       "organization_incident": "Canadian Blood Services network intrusion",
@@ -87,6 +329,22 @@
       "id": "township-langley-website-calendar-subscribers-data-potentially-exposed"
     },
     {
+      "organization_incident": "BC Ferries website flaw exposed three customers' names",
+      "disclosed": "2026-12-20",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "British Columbia",
+      "users_affected": 3,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "BC Ferries told Global News in December 2026 that a security issue on its website led to unauthorized access to information linked to three bookings. It said only the first and last names of three customers were accessed and that the issue had been resolved. The customers were being contacted, and the province's privacy commissioner was being notified. Separately, the company turned off booking in its mobile app on December 18 because of a security vulnerability.",
+      "sources": [
+        "https://globalnews.ca/news/12200184/bc-ferries-mobile-app-security-vulnerability/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/bc-ferries-website-flaw-exposed-three-customers-names",
+      "record_updated": "2027-01-02",
+      "id": "bc-ferries-website-flaw-exposed-three-customers-names"
+    },
+    {
       "organization_incident": "Sleep Country Canada customer information taken",
       "disclosed": "2026-12-19",
       "sector": "Retail",
@@ -117,6 +375,23 @@
       "url": "https://cybersecuritynews.ca/breaches/wilderness-seaplanes-passenger-data-exposed-through-reservation-system-vendor",
       "record_updated": "2026-12-22",
       "id": "wilderness-seaplanes-passenger-data-exposed-through-reservation-system-vendor"
+    },
+    {
+      "organization_incident": "Patagonia customer details and order history accessed through Yotpo breach",
+      "disclosed": "2026-12-18",
+      "sector": "Retail",
+      "province_or_territory": "Across Canada",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Outdoor clothing company Patagonia emailed customers in December 2026 to say that names, email addresses, order history and country of residence were accessed in the breach at its product review provider, Yotpo. It said Yotpo confirmed that no passwords or payment card details were involved. Canadian customers were among those notified, according to CBC News reporting cited by iPhone in Canada. The number of Canadians affected has not been disclosed.",
+      "sources": [
+        "https://thecircuitry.to/brief/4ca11ac7-5856-446e-b58d-c0216c101f48",
+        "https://www.iphoneincanada.ca/2026/12/24/ikea-canada-product-review-data-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/patagonia-customer-details-and-order-history-accessed-through-yotpo-breach",
+      "record_updated": "2027-01-02",
+      "id": "patagonia-customer-details-and-order-history-accessed-through-yotpo-breach"
     },
     {
       "organization_incident": "Avee Health patient information copied",
@@ -254,6 +529,39 @@
       "id": "casper-customer-names-emails-and-order-history-exposed-through-yotpo-breach"
     },
     {
+      "organization_incident": "Xacte medical billing platform offline after cybersecurity incident",
+      "disclosed": "2026-12-16",
+      "sector": "Health care",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "Under investigation",
+      "summary": "Xacte, a platform that thousands of Quebec doctors and clinics use to bill the provincial health insurance board (RAMQ), blocked access to its service in mid-December 2026 after a cybersecurity incident. A notice from a partner company first listed the outage on December 16. Xacte said an outside firm was investigating the source and extent of the incident. RAMQ said its own systems were not compromised. Xacte has not said whether patient or physician information was accessed.",
+      "sources": [
+        "https://canadaoutages.ca/incidents/xacte-platform-outage-2026-12-16/",
+        "https://www.lapresse.ca/affaires/2026-12-23/piratage-de-moneris/une-panne-qui-tombe-mal-pour-des-milliers-de-commercants.php"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/xacte-medical-billing-platform-offline-after-cybersecurity-incident",
+      "record_updated": "2027-01-02",
+      "id": "xacte-medical-billing-platform-offline-after-cybersecurity-incident"
+    },
+    {
+      "organization_incident": "Valvo Electrical Supply ransomware attack",
+      "disclosed": "2026-12-16",
+      "sector": "Retail",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Ransomware",
+      "status": "Confirmed",
+      "summary": "Valvo Electrical Supply, an Edmonton electrical parts business, told CTV News that ransomware encrypted its emails and the files on its server a couple of weeks before December 16, 2026. The attackers threatened to publish its information and telephoned for three days in a row. The company contacted Edmonton police and did not negotiate. Its general manager said no customers' personal information was compromised.",
+      "sources": [
+        "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/16/what-its-like-to-experience-a-cyberattack-as-told-by-a-canadian-small-business-gm/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/valvo-electrical-supply-ransomware-attack",
+      "record_updated": "2027-01-02",
+      "id": "valvo-electrical-supply-ransomware-attack"
+    },
+    {
       "organization_incident": "Sault Ste. Marie Police Service auction user names possibly accessed through website",
       "disclosed": "2026-12-16",
       "sector": "Government",
@@ -307,17 +615,19 @@
       "disclosed": "2026-12-16",
       "sector": "Government",
       "province_or_territory": "Alberta",
-      "users_affected": null,
+      "users_affected": 350000,
       "cause": "Not disclosed",
       "status": "Confirmed",
-      "summary": "Names, addresses, birthdates, provincial health-care numbers and social insurance numbers belonging to some Albertans were stolen from provincial government systems and posted online, the province confirmed on December 17, 2026. The attackers reached several systems, including a training system that held a mix of real and invented records. About 500 GB of data was taken. The province says it has no evidence that health information beyond health-care numbers was accessed. It does not yet know how many people are affected and says it will contact them directly. The Canadian Centre for Cyber Security alerted the province on December 12. A group calling itself Azur Group claimed the theft, but the province has not named those responsible. Privacy commissioner Diane McLeod said on December 17 that her office had not received formal notice.",
+      "summary": "Names, addresses, birthdates, provincial health-care numbers and social insurance numbers belonging to some Albertans were stolen from provincial government systems and posted online, the province confirmed on December 17, 2026. It estimates that up to about 350,000 people are affected, a figure that could change as duplicate and invented records are removed. Attackers reached several systems, including an Alberta Wildfire system and a training system that mixed real and invented records, and took about 500 GB of data. As of December 31 the province could not say how they got into its network. It said it would begin mailing notices in the coming days and offer credit monitoring to those affected. It has said there is no evidence that health information beyond health-care numbers was accessed. The Canadian Centre for Cyber Security alerted the province on December 12. A group calling itself Azur Group claimed the theft, but the province has not named those responsible. The privacy commissioner said on December 17 that her office had not received formal notice.",
       "sources": [
         "https://ca.news.yahoo.com/sin-health-care-numbers-breached-213451985.html",
+        "https://globalnews.ca/news/12211591/alberta-cyberattack-nate-glubish/",
         "https://www.bnnbloomberg.ca/business/technology/2026/12/17/alberta-to-provide-details-on-cybersecurity-breach/",
+        "https://www.cp24.com/news/canada/2027/01/01/alberta-cyberattack-data-breach-notifications-to-begin-in-coming-days/",
         "https://www.ctvnews.ca/edmonton/article/province-confirms-cybersecurity-breach-hours-after-smith-says-alberta-at-the-forefront-of-patching/"
       ],
       "url": "https://cybersecuritynews.ca/breaches/government-alberta-personal-information-accessed-it-systems-breach",
-      "record_updated": "2026-12-17",
+      "record_updated": "2027-01-02",
       "id": "government-alberta-personal-information-accessed-it-systems-breach"
     },
     {
@@ -451,6 +761,22 @@
       "id": "city-west-kelowna-servers-breached"
     },
     {
+      "organization_incident": "Avmax employee, contractor and customer records accessed",
+      "disclosed": "2026-12-14",
+      "sector": "Transportation and logistics",
+      "province_or_territory": "Alberta",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Calgary aviation company Avmax said in a notice dated December 14, 2026 that there had been unauthorized access to certain company records in November. The records may include historical T4 slips, personal identification information, employment records, certain financial information and customer information. It told anyone who received a T4 from Avmax for the 2016 to 2025 tax years to assume that it was exposed. The company reported the incident to the Office of the Privacy Commissioner of Canada. It did not say how the access happened or how many people are affected.",
+      "sources": [
+        "https://www.avmax.com/_files/ugd/82b8f8_704bb2567b4f4a1dbd23d1fadbed5bff.pdf"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/avmax-employee-contractor-and-customer-records-accessed",
+      "record_updated": "2027-01-02",
+      "id": "avmax-employee-contractor-and-customer-records-accessed"
+    },
+    {
       "organization_incident": "Flair Airlines passenger records accessed through a booking system vendor",
       "disclosed": "2026-12-13",
       "sector": "Transportation and logistics",
@@ -517,6 +843,23 @@
       "id": "lcbo-online-ordering-breach-2026"
     },
     {
+      "organization_incident": "Laura and Melanie Lyne customer order details exposed through Yotpo breach",
+      "disclosed": "2026-12-10",
+      "sector": "Retail",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Clothing retailers Laura and Melanie Lyne posted notices saying that their product review provider, Yotpo, told them on December 10, 2026 of unauthorized access to its systems. Customer names, email addresses, telephone numbers and some purchase information, such as order numbers and product details, may have been accessed. Yotpo confirmed that payment information and passwords were not. The notices are undated and do not give a number of customers.",
+      "sources": [
+        "https://laura.ca/pages/yotpoincident",
+        "https://melanielyne.com/pages/yotpoincident"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/laura-and-melanie-lyne-customer-order-details-exposed-through-yotpo-breach",
+      "record_updated": "2027-01-02",
+      "id": "laura-and-melanie-lyne-customer-order-details-exposed-through-yotpo-breach"
+    },
+    {
       "organization_incident": "CMHA Across Manitoba client records copied",
       "disclosed": "2026-12-10",
       "sector": "Non-profit",
@@ -547,6 +890,22 @@
       "url": "https://cybersecuritynews.ca/breaches/wcb-nova-scotia-data-taken",
       "record_updated": "2026-12-22",
       "id": "wcb-nova-scotia-data-taken"
+    },
+    {
+      "organization_incident": "Durham Region calendar users' information exposed through iCreate breach",
+      "disclosed": "2026-12-09",
+      "sector": "Government",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Durham Region said an unauthorized party used an application vulnerability to reach the servers and databases of iCreate Calendar, a GHD Digital service once used on its websites. GHD found the activity on November 3, 2026 and told the region on November 13. Names, email addresses, calendar user IDs, event registrations, hashed passwords for some accounts and, for people who paid through it, the transaction date, amount and card type may be involved. Full card numbers, expiry dates and security codes were not stored there. The region's notice was last updated on December 9. It gives no number.",
+      "sources": [
+        "https://www.durham.ca/regional-government/departments/corporate-services/icreate/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/durham-region-calendar-users-information-exposed-through-icreate-breach",
+      "record_updated": "2027-01-02",
+      "id": "durham-region-calendar-users-information-exposed-through-icreate-breach"
     },
     {
       "organization_incident": "Staples Canada online store (staples.ca) breached",
@@ -747,6 +1106,39 @@
       "id": "doordash-canadian-customer-contact-data-exposed"
     },
     {
+      "organization_incident": "Alcoa Canada employee and retiree social insurance numbers exposed",
+      "disclosed": "2026-12-03",
+      "sector": "Other",
+      "province_or_territory": "Quebec",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "Aluminum producer Alcoa sent letters to employees and retirees in Quebec saying that their names and social insurance numbers were exposed in an intrusion it detected on March 25. One letter was dated November 23, 2026, according to Le Journal de Québec. The company offered 12 months of credit monitoring and said it had found no sign of misuse. The president of the Baie-Comeau employees' union told Le Manic that 1,000 employees in Canada were affected. Alcoa said it had contained the incident and notified police, but did not confirm a number.",
+      "sources": [
+        "https://www.ipcrime.com/2026/12/03/alcoa-quebec-becancour-employee-retiree-sin-breach-notices/",
+        "https://www.lemanic.ca/2026/12/04/fuite-de-donnees-chez-alcoa-une-personne-touchee-a-baie-comeau/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/alcoa-canada-employee-and-retiree-social-insurance-numbers-exposed",
+      "record_updated": "2027-01-02",
+      "id": "alcoa-canada-employee-and-retiree-social-insurance-numbers-exposed"
+    },
+    {
+      "organization_incident": "Théâtre français de Toronto patron contact details potentially accessed",
+      "disclosed": "2026-11-30",
+      "sector": "Non-profit",
+      "province_or_territory": "Ontario",
+      "users_affected": null,
+      "cause": "Not disclosed",
+      "status": "People notified",
+      "summary": "The Théâtre français de Toronto told subscribers that a cybersecurity incident affected some of its systems on November 26, 2026. Names, email addresses and telephone numbers of patrons may have been viewed. The theatre said its ticketing system and payment information were not affected. It warned patrons about messages that appear to come from the theatre or from a group calling itself Wall Street Ransom. Toronto police were notified. The number of people affected was not disclosed.",
+      "sources": [
+        "https://ici.radio-canada.ca/article/info/2304007/toronto-theatre-francais-cyberattaque-tft"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/theatre-francais-de-toronto-patron-contact-details-potentially-accessed",
+      "record_updated": "2027-01-02",
+      "id": "theatre-francais-de-toronto-patron-contact-details-potentially-accessed"
+    },
+    {
       "organization_incident": "Pizza Pizza online checkout information potentially accessed",
       "disclosed": "2026-11-30",
       "sector": "Retail",
@@ -831,6 +1223,23 @@
       "url": "https://cybersecuritynews.ca/breaches/1password-customer-account-data-and-source-code-stolen",
       "record_updated": "2026-12-15",
       "id": "1password-customer-account-data-and-source-code-stolen"
+    },
+    {
+      "organization_incident": "Bell MTS customer email accounts accessed through an outside provider",
+      "disclosed": "2026-11-22",
+      "sector": "Telecommunications",
+      "province_or_territory": "Manitoba",
+      "users_affected": null,
+      "cause": "Supplier or third party",
+      "status": "People notified",
+      "summary": "Bell MTS said a cyberattack on the outside company that runs its residential and small business email service caused lockouts and password resets in Manitoba in the week of November 17, 2026. On November 26 it said the provider believed that an unauthorized party had accessed email accounts and taken data for a small subset of its Manitoba subscribers. Those customers were offered four years of credit monitoring. Bell said the attack was separate from the November 17 breach of its own internal systems. It did not give a number.",
+      "sources": [
+        "https://www.ctvnews.ca/winnipeg/article/small-subset-of-email-users-had-data-stolen-during-bell-mts-cyberattack/",
+        "https://www.iphoneincanada.ca/2026/11/23/bell-mts-email-hack-virgin-plus-data-breach/"
+      ],
+      "url": "https://cybersecuritynews.ca/breaches/bell-mts-customer-email-accounts-accessed-through-outside-provider",
+      "record_updated": "2027-01-02",
+      "id": "bell-mts-customer-email-accounts-accessed-through-outside-provider"
     },
     {
       "organization_incident": "Staples Canada print website (Staples Print) breached",
